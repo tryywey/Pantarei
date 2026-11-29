@@ -12,3 +12,7 @@ journeymap/**
 CustomSkinLoader/caches/**
 CustomSkinLoader/*.log
 CustomSkinLoader/CustomSkinAPIPlus-ClientID
+
+sync.ps1
+
+sync.ps1

@@ -9,3 +9,5 @@ logs/**
 crash-reports/**
 xaero/**
 journeymap/**
+
+sync.ps1
