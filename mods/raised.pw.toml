@@ -1,0 +1,13 @@
+name = "Raised"
+filename = "raised-neoforge-1.21.1-6.0.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "cd4b283d812a0da65258e711172f562809a2914c"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8951296
+project-id = 570368

@@ -1,0 +1,19 @@
+{
+  "structures": true,
+  "trees": true,
+  "waterFeatures": true,
+  "foliage": true,
+  "detailByDistance": true,
+  "continuous": false,
+  "debug": false,
+  "serverGeneration": true,
+  "serverSeeds": {},
+  "realChunks": false,
+  "realChunkRadius": 48,
+  "renderDistance": 12,
+  "distantReach": 1874999,
+  "extendedDistance": false,
+  "coarseLevels": 11,
+  "fillRadius": 256,
+  "threads": 2
+}

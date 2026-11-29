@@ -1,0 +1,6 @@
+wither_spawn_animation:no_w	inventory_particles:no_w/fallback/standard_0.png	0	0	8	8
+wither_spawn_animation:no_w	inventory_particles:no_w/fallback/standard_1.png	8	0	8	8
+wither_spawn_animation:no_w	inventory_particles:no_w/fallback/standard_2.png	16	0	8	8
+wither_spawn_animation:no_w	inventory_particles:no_w/fallback/standard_3.png	24	0	8	8
+wither_spawn_animation:no_w	inventory_particles:no_w/fallback/standard_4.png	32	0	8	8
+wither_spawn_animation:no_w	inventory_particles:no_w/fallback/standard_5.png	40	0	8	8

@@ -1,0 +1,13 @@
+name = "Simple Blood"
+filename = "simpleblood-neoforge-1.3.1-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "8171b595987bf127565ef01db5a016f48119758b"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9491792
+project-id = 1477030

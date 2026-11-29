@@ -1,0 +1,14 @@
+﻿.DS_Store
+Thumbs.db
+desktop.ini
+mods/.index/**
+options.txt
+servers.dat
+saves/**
+logs/**
+crash-reports/**
+xaero/**
+journeymap/**
+CustomSkinLoader/caches/**
+CustomSkinLoader/*.log
+CustomSkinLoader/CustomSkinAPIPlus-ClientID

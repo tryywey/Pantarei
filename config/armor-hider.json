@@ -1,0 +1,2376 @@
+{
+  "configVersion": 15,
+  "helmetOpacity": 1.0,
+  "chestOpacity": 0.0,
+  "legsOpacity": 0.0,
+  "bootsOpacity": 0.0,
+  "helmetGlint": true,
+  "chestGlint": true,
+  "legsGlint": true,
+  "bootsGlint": true,
+  "enableCombatDetection": false,
+  "opacityAffectingElytra": false,
+  "elytraOpacity": 1.0,
+  "elytraInFlight": true,
+  "elytraGlint": true,
+  "opacityAffectingHatOrSkull": false,
+  "affectAccessories": false,
+  "affectHeadAccessory": true,
+  "affectChestAccessory": true,
+  "affectLegsAccessory": true,
+  "affectFeetAccessory": true,
+  "disableArmorHider": false,
+  "disableArmorHiderForOthers": false,
+  "usePlayerSettingsWhenUndeterminable": true,
+  "offHandOpacity": 1.0,
+  "exclusionItems": {
+    "items": {
+      "HEAD": {
+        "minecraft:leather_helmet": {
+          "displayName": "Leather Helmet",
+          "shouldIgnore": false
+        },
+        "minecraft:chainmail_helmet": {
+          "displayName": "Chainmail Helmet",
+          "shouldIgnore": false
+        },
+        "minecraft:iron_helmet": {
+          "displayName": "Iron Helmet",
+          "shouldIgnore": false
+        },
+        "minecraft:golden_helmet": {
+          "displayName": "Golden Helmet",
+          "shouldIgnore": false
+        },
+        "minecraft:diamond_helmet": {
+          "displayName": "Diamond Helmet",
+          "shouldIgnore": false
+        },
+        "minecraft:netherite_helmet": {
+          "displayName": "Netherite Helmet",
+          "shouldIgnore": false
+        },
+        "minecraft:turtle_helmet": {
+          "displayName": "Turtle Helmet",
+          "shouldIgnore": false
+        },
+        "aeronautics:aviators_goggles": {
+          "displayName": "Aviator\u0027s Goggles",
+          "shouldIgnore": false
+        },
+        "create:goggles": {
+          "displayName": "Engineer\u0027s Goggles",
+          "shouldIgnore": false
+        }
+      },
+      "CHEST": {
+        "minecraft:leather_chestplate": {
+          "displayName": "Leather Chestplate",
+          "shouldIgnore": false
+        },
+        "minecraft:chainmail_chestplate": {
+          "displayName": "Chainmail Chestplate",
+          "shouldIgnore": false
+        },
+        "minecraft:iron_chestplate": {
+          "displayName": "Iron Chestplate",
+          "shouldIgnore": false
+        },
+        "minecraft:golden_chestplate": {
+          "displayName": "Golden Chestplate",
+          "shouldIgnore": false
+        },
+        "minecraft:diamond_chestplate": {
+          "displayName": "Diamond Chestplate",
+          "shouldIgnore": false
+        },
+        "minecraft:netherite_chestplate": {
+          "displayName": "Netherite Chestplate",
+          "shouldIgnore": false
+        },
+        "minecraft:elytra": {
+          "displayName": "Elytra",
+          "shouldIgnore": false
+        },
+        "create:netherite_backtank": {
+          "displayName": "Netherite Backtank",
+          "shouldIgnore": false
+        },
+        "minecraft:netherite_helmet": {
+          "displayName": "Netherite Helmet",
+          "shouldIgnore": false
+        },
+        "aeronautics:aviators_goggles": {
+          "displayName": "Aviator\u0027s Goggles",
+          "shouldIgnore": false
+        },
+        "create:copper_backtank": {
+          "displayName": "Copper Backtank",
+          "shouldIgnore": false
+        }
+      },
+      "LEGS": {
+        "minecraft:leather_leggings": {
+          "displayName": "Leather Leggings",
+          "shouldIgnore": false
+        },
+        "minecraft:chainmail_leggings": {
+          "displayName": "Chainmail Leggings",
+          "shouldIgnore": false
+        },
+        "minecraft:iron_leggings": {
+          "displayName": "Iron Leggings",
+          "shouldIgnore": false
+        },
+        "minecraft:golden_leggings": {
+          "displayName": "Golden Leggings",
+          "shouldIgnore": false
+        },
+        "minecraft:diamond_leggings": {
+          "displayName": "Diamond Leggings",
+          "shouldIgnore": false
+        },
+        "minecraft:netherite_leggings": {
+          "displayName": "Netherite Leggings",
+          "shouldIgnore": false
+        },
+        "minecraft:netherite_chestplate": {
+          "displayName": "Netherite Chestplate",
+          "shouldIgnore": false
+        },
+        "minecraft:diamond_chestplate": {
+          "displayName": "Diamond Chestplate",
+          "shouldIgnore": false
+        },
+        "aeronautics:aviators_goggles": {
+          "displayName": "Aviator\u0027s Goggles",
+          "shouldIgnore": false
+        }
+      },
+      "FEET": {
+        "minecraft:leather_boots": {
+          "displayName": "Leather Boots",
+          "shouldIgnore": false
+        },
+        "minecraft:chainmail_boots": {
+          "displayName": "Chainmail Boots",
+          "shouldIgnore": false
+        },
+        "minecraft:iron_boots": {
+          "displayName": "Iron Boots",
+          "shouldIgnore": false
+        },
+        "minecraft:golden_boots": {
+          "displayName": "Golden Boots",
+          "shouldIgnore": false
+        },
+        "minecraft:diamond_boots": {
+          "displayName": "Diamond Boots",
+          "shouldIgnore": false
+        },
+        "minecraft:netherite_boots": {
+          "displayName": "Netherite Boots",
+          "shouldIgnore": false
+        },
+        "minecraft:netherite_leggings": {
+          "displayName": "Netherite Leggings",
+          "shouldIgnore": false
+        },
+        "minecraft:diamond_chestplate": {
+          "displayName": "Diamond Chestplate",
+          "shouldIgnore": false
+        },
+        "aeronautics:aviators_goggles": {
+          "displayName": "Aviator\u0027s Goggles",
+          "shouldIgnore": false
+        }
+      },
+      "OFFHAND": {
+        "minecraft:shield": {
+          "displayName": "Shield",
+          "shouldIgnore": false
+        },
+        "minecraft:spyglass": {
+          "displayName": "Spyglass",
+          "shouldIgnore": false
+        },
+        "minecraft:coal": {
+          "displayName": "Coal",
+          "shouldIgnore": false
+        },
+        "minecraft:torch": {
+          "displayName": "Torch",
+          "shouldIgnore": false
+        },
+        "minecraft:goat_horn": {
+          "displayName": "Goat Horn",
+          "shouldIgnore": false
+        },
+        "cgs:launcher": {
+          "displayName": "Launcher",
+          "shouldIgnore": false
+        },
+        "cgs:tank_lava": {
+          "displayName": "Lava Container",
+          "shouldIgnore": false
+        },
+        "create:netherite_backtank": {
+          "displayName": "Netherite Backtank",
+          "shouldIgnore": false
+        },
+        "cgs:shotgun": {
+          "displayName": "Shotgun",
+          "shouldIgnore": false
+        },
+        "minecraft:soul_lantern": {
+          "displayName": "Portable Light",
+          "shouldIgnore": false
+        },
+        "minecraft:netherite_boots": {
+          "displayName": "Netherite Boots",
+          "shouldIgnore": false
+        },
+        "minecraft:nether_star": {
+          "displayName": "Nether Star",
+          "shouldIgnore": false
+        },
+        "minecraft:wind_charge": {
+          "displayName": "Wind Charge",
+          "shouldIgnore": false
+        },
+        "minecraft:popped_chorus_fruit": {
+          "displayName": "Dragon\u0027s Eye",
+          "shouldIgnore": false
+        },
+        "minecraft:end_crystal": {
+          "displayName": "End Crystal",
+          "shouldIgnore": false
+        },
+        "aeronautics:aviators_goggles": {
+          "displayName": "Aviator\u0027s Goggles",
+          "shouldIgnore": false
+        },
+        "create:rose_quartz": {
+          "displayName": "Rose Quartz",
+          "shouldIgnore": false
+        },
+        "minecraft:diamond_boots": {
+          "displayName": "Diamond Boots",
+          "shouldIgnore": false
+        },
+        "create:sand_paper": {
+          "displayName": "Sand Paper",
+          "shouldIgnore": false
+        },
+        "create:schematic": {
+          "displayName": "Schematic",
+          "shouldIgnore": false
+        },
+        "create:polished_cut_tuff_slab": {
+          "displayName": "Polished Cut Tuff Slab",
+          "shouldIgnore": false
+        },
+        "create:polished_cut_tuff": {
+          "displayName": "Polished Cut Tuff",
+          "shouldIgnore": false
+        },
+        "create:extendo_grip": {
+          "displayName": "Extendo Grip",
+          "shouldIgnore": false
+        },
+        "minecraft:diamond_axe": {
+          "displayName": "Diamond Axe",
+          "shouldIgnore": false
+        },
+        "minecraft:cooked_porkchop": {
+          "displayName": "Cooked Porkchop 祐祐祐祐",
+          "shouldIgnore": false
+        },
+        "powergrid:multimeter": {
+          "displayName": "Multimeter",
+          "shouldIgnore": false
+        },
+        "create:copper_backtank": {
+          "displayName": "Copper Backtank",
+          "shouldIgnore": false
+        },
+        "create:stressometer": {
+          "displayName": "Stressometer",
+          "shouldIgnore": false
+        },
+        "createaddition:diamond_grit_sandpaper": {
+          "displayName": "Diamond Grit Sandpaper",
+          "shouldIgnore": false
+        },
+        "minecraft:charcoal": {
+          "displayName": "Charcoal",
+          "shouldIgnore": false
+        }
+      },
+      "MAINHAND": {
+        "create:andesite_casing": {
+          "displayName": "Andesite Casing",
+          "shouldIgnore": false
+        },
+        "minecraft:acacia_sapling": {
+          "displayName": "Acacia Sapling",
+          "shouldIgnore": false
+        },
+        "regions_unexplored:socotra_sapling": {
+          "displayName": "Socotra Sapling",
+          "shouldIgnore": false
+        },
+        "regions_unexplored:socotra_planks": {
+          "displayName": "Socotra Planks",
+          "shouldIgnore": false
+        },
+        "regions_unexplored:socotra_boat": {
+          "displayName": "Socotra Boat",
+          "shouldIgnore": false
+        },
+        "chipped:polished_tuff": {
+          "displayName": "Polished Tuff",
+          "shouldIgnore": false
+        },
+        "minecraft:fire_charge": {
+          "displayName": "Fire Charge",
+          "shouldIgnore": false
+        },
+        "minecraft:birch_sapling": {
+          "displayName": "Birch Sapling",
+          "shouldIgnore": false
+        },
+        "supplementaries:ash": {
+          "displayName": "Ash",
+          "shouldIgnore": false
+        },
+        "minecraft:bee_nest": {
+          "displayName": "Bee Nest",
+          "shouldIgnore": false
+        },
+        "regions_unexplored:silt_grass_block": {
+          "displayName": "Silt Grass Block",
+          "shouldIgnore": false
+        },
+        "minecraft:pointed_dripstone": {
+          "displayName": "Pointed Dripstone",
+          "shouldIgnore": false
+        },
+        "minecraft:elytra": {
+          "displayName": "Elytra",
+          "shouldIgnore": false
+        },
+        "minecraft:moss_block": {
+          "displayName": "Moss Block",
+          "shouldIgnore": false
+        },
+        "regions_unexplored:mossy_stone": {
+          "displayName": "Mossy Stone",
+          "shouldIgnore": false
+        },
+        "minecraft:diamond_shovel": {
+          "displayName": "Diamond Shovel",
+          "shouldIgnore": false
+        },
+        "create:wrench": {
+          "displayName": "Wrench",
+          "shouldIgnore": false
+        },
+        "create:polished_rose_quartz": {
+          "displayName": "Polished Rose Quartz",
+          "shouldIgnore": false
+        },
+        "create:encased_chain_drive": {
+          "displayName": "Encased Chain Drive",
+          "shouldIgnore": false
+        },
+        "create:basin": {
+          "displayName": "Basin",
+          "shouldIgnore": false
+        },
+        "create:iron_sheet": {
+          "displayName": "Iron Sheet",
+          "shouldIgnore": false
+        },
+        "create:mechanical_saw": {
+          "displayName": "Mechanical Saw",
+          "shouldIgnore": false
+        },
+        "create:andesite_alloy": {
+          "displayName": "Andesite Alloy",
+          "shouldIgnore": false
+        },
+        "create:belt_connector": {
+          "displayName": "Mechanical Belt",
+          "shouldIgnore": false
+        },
+        "create:depot": {
+          "displayName": "Depot",
+          "shouldIgnore": false
+        },
+        "create:deployer": {
+          "displayName": "Deployer",
+          "shouldIgnore": false
+        },
+        "create:transmitter": {
+          "displayName": "Transmitter",
+          "shouldIgnore": false
+        },
+        "minecraft:glass_bottle": {
+          "displayName": "Glass Bottle",
+          "shouldIgnore": false
+        },
+        "minecraft:redstone": {
+          "displayName": "Redstone Dust",
+          "shouldIgnore": false
+        },
+        "create:rose_quartz": {
+          "displayName": "Rose Quartz",
+          "shouldIgnore": false
+        },
+        "create:sand_paper": {
+          "displayName": "Sand Paper",
+          "shouldIgnore": false
+        },
+        "create:brass_funnel": {
+          "displayName": "Brass Funnel",
+          "shouldIgnore": false
+        },
+        "minecraft:flint": {
+          "displayName": "Flint",
+          "shouldIgnore": false
+        },
+        "create:filter": {
+          "displayName": "List Filter",
+          "shouldIgnore": false
+        },
+        "create:attribute_filter": {
+          "displayName": "Attribute Filter",
+          "shouldIgnore": false
+        },
+        "minecraft:barrel": {
+          "displayName": "Barrel",
+          "shouldIgnore": false
+        },
+        "create:andesite_funnel": {
+          "displayName": "Andesite Funnel",
+          "shouldIgnore": false
+        },
+        "minecraft:polished_tuff": {
+          "displayName": "Polished Tuff",
+          "shouldIgnore": false
+        },
+        "supplementaries:gold_trapdoor": {
+          "displayName": "Gold Trapdoor",
+          "shouldIgnore": false
+        },
+        "minecraft:iron_trapdoor": {
+          "displayName": "Iron Trapdoor",
+          "shouldIgnore": false
+        },
+        "simulated:incomplete_engine_assembly": {
+          "displayName": "Incomplete Engine Assembly",
+          "shouldIgnore": false
+        },
+        "simulated:engine_assembly": {
+          "displayName": "Engine Assembly",
+          "shouldIgnore": false
+        },
+        "create:encased_fan": {
+          "displayName": "Encased Fan",
+          "shouldIgnore": false
+        },
+        "create_connected:fan_blasting_catalyst": {
+          "displayName": "Fan Blasting Catalyst",
+          "shouldIgnore": false
+        },
+        "minecraft:smooth_stone": {
+          "displayName": "Smooth Stone",
+          "shouldIgnore": false
+        },
+        "minecraft:charcoal": {
+          "displayName": "Charcoal",
+          "shouldIgnore": false
+        },
+        "create:super_glue": {
+          "displayName": "Super Glue",
+          "shouldIgnore": false
+        },
+        "minecraft:spruce_wood": {
+          "displayName": "Spruce Wood",
+          "shouldIgnore": false
+        },
+        "simulated:red_portable_engine": {
+          "displayName": "Red Portable Engine",
+          "shouldIgnore": false
+        },
+        "minecraft:golden_carrot": {
+          "displayName": "Golden Carrot 祐祐祐",
+          "shouldIgnore": false
+        },
+        "create:white_seat": {
+          "displayName": "White Seat",
+          "shouldIgnore": false
+        },
+        "minecraft:red_bed": {
+          "displayName": "Red Bed",
+          "shouldIgnore": false
+        },
+        "minecraft:gravel": {
+          "displayName": "Gravel",
+          "shouldIgnore": false
+        },
+        "minecraft:blast_furnace": {
+          "displayName": "Blast Furnace",
+          "shouldIgnore": false
+        },
+        "minecraft:bow": {
+          "displayName": "Bow",
+          "shouldIgnore": false
+        },
+        "minecraft:cobbled_deepslate": {
+          "displayName": "Cobbled Deepslate",
+          "shouldIgnore": false
+        },
+        "minecraft:cobblestone_slab": {
+          "displayName": "Cobblestone Slab",
+          "shouldIgnore": false
+        },
+        "minecraft:stone_bricks": {
+          "displayName": "Stone Bricks",
+          "shouldIgnore": false
+        },
+        "minecraft:spruce_planks": {
+          "displayName": "Spruce Planks",
+          "shouldIgnore": false
+        },
+        "minecraft:cracked_stone_bricks": {
+          "displayName": "Cracked Stone Bricks",
+          "shouldIgnore": false
+        },
+        "minecraft:bricks": {
+          "displayName": "Bricks",
+          "shouldIgnore": false
+        },
+        "minecraft:end_stone": {
+          "displayName": "End Stone",
+          "shouldIgnore": false
+        },
+        "minecraft:chiseled_stone_bricks": {
+          "displayName": "Chiseled Stone Bricks",
+          "shouldIgnore": false
+        },
+        "minecraft:slime_block": {
+          "displayName": "Slime Block",
+          "shouldIgnore": false
+        },
+        "sophisticatedbackpacks:diamond_backpack": {
+          "displayName": "Diamond Backpack",
+          "shouldIgnore": false
+        },
+        "minecraft:ladder": {
+          "displayName": "Ladder",
+          "shouldIgnore": false
+        },
+        "minecraft:emerald": {
+          "displayName": "Emerald",
+          "shouldIgnore": false
+        },
+        "minecraft:netherrack": {
+          "displayName": "Netherrack",
+          "shouldIgnore": false
+        },
+        "minecraft:spruce_button": {
+          "displayName": "Spruce Button",
+          "shouldIgnore": false
+        },
+        "minecraft:bundle": {
+          "displayName": "Bundle",
+          "shouldIgnore": false
+        },
+        "minecraft:paper": {
+          "displayName": "Paper",
+          "shouldIgnore": false
+        },
+        "minecraft:map": {
+          "displayName": "Empty Map",
+          "shouldIgnore": false
+        },
+        "minecraft:filled_map": {
+          "displayName": "Map",
+          "shouldIgnore": false
+        },
+        "minecraft:bread": {
+          "displayName": "Bread 祖祐祐",
+          "shouldIgnore": false
+        },
+        "minecraft:leather_leggings": {
+          "displayName": "Leather Pants",
+          "shouldIgnore": false
+        },
+        "minecraft:leather_chestplate": {
+          "displayName": "Leather Tunic",
+          "shouldIgnore": false
+        },
+        "minecraft:tripwire_hook": {
+          "displayName": "Tripwire Hook",
+          "shouldIgnore": false
+        },
+        "minecraft:burn_pottery_sherd": {
+          "displayName": "Burn Pottery Sherd",
+          "shouldIgnore": false
+        },
+        "minecraft:bowl": {
+          "displayName": "Bowl",
+          "shouldIgnore": false
+        },
+        "minecraft:red_carpet": {
+          "displayName": "Red Carpet",
+          "shouldIgnore": false
+        },
+        "create:smart_chute": {
+          "displayName": "Smart Chute",
+          "shouldIgnore": false
+        },
+        "minecraft:iron_nugget": {
+          "displayName": "Iron Nugget",
+          "shouldIgnore": false
+        },
+        "quality_equipment:reforge_gui_button": {
+          "displayName": "Reforge Item",
+          "shouldIgnore": false
+        },
+        "supplementaries:gravel_bricks": {
+          "displayName": "Gravel Bricks",
+          "shouldIgnore": false
+        },
+        "interiors:white_chair": {
+          "displayName": "White Chair",
+          "shouldIgnore": false
+        },
+        "create:redstone_link": {
+          "displayName": "Redstone Link",
+          "shouldIgnore": false
+        },
+        "create:analog_lever": {
+          "displayName": "Analog Lever",
+          "shouldIgnore": false
+        },
+        "minecraft:heavy_weighted_pressure_plate": {
+          "displayName": "Heavy Weighted Pressure Plate",
+          "shouldIgnore": false
+        },
+        "create:zinc_nugget": {
+          "displayName": "Zinc Nugget",
+          "shouldIgnore": false
+        },
+        "minecraft:bone_meal": {
+          "displayName": "Bone Meal",
+          "shouldIgnore": false
+        },
+        "minecraft:yellow_dye": {
+          "displayName": "Yellow Dye",
+          "shouldIgnore": false
+        },
+        "supplementaries:flint_block": {
+          "displayName": "Block of Flint",
+          "shouldIgnore": false
+        },
+        "minecraft:white_dye": {
+          "displayName": "White Dye",
+          "shouldIgnore": false
+        },
+        "minecraft:blue_dye": {
+          "displayName": "Blue Dye",
+          "shouldIgnore": false
+        },
+        "minecraft:light_blue_dye": {
+          "displayName": "Light Blue Dye",
+          "shouldIgnore": false
+        },
+        "create:schematic_and_quill": {
+          "displayName": "Schematic And Quill",
+          "shouldIgnore": false
+        },
+        "create:zinc_ore": {
+          "displayName": "Zinc Ore",
+          "shouldIgnore": false
+        },
+        "create_vibrant_vaults:vertical_item_vault": {
+          "displayName": "Vertical Item Vault",
+          "shouldIgnore": false
+        },
+        "create:mechanical_mixer": {
+          "displayName": "Mechanical Mixer",
+          "shouldIgnore": false
+        },
+        "create:blaze_burner": {
+          "displayName": "Blaze Burner",
+          "shouldIgnore": false
+        },
+        "createaddition:straw": {
+          "displayName": "Straw",
+          "shouldIgnore": false
+        },
+        "create:zinc_ingot": {
+          "displayName": "Zinc Ingot",
+          "shouldIgnore": false
+        },
+        "create:empty_schematic": {
+          "displayName": "Empty Schematic",
+          "shouldIgnore": false
+        },
+        "create:schematic_table": {
+          "displayName": "Schematic Table",
+          "shouldIgnore": false
+        },
+        "create:schematic": {
+          "displayName": "Schematic",
+          "shouldIgnore": false
+        },
+        "minecraft:obsidian": {
+          "displayName": "Obsidian",
+          "shouldIgnore": false
+        },
+        "create:rotation_speed_controller": {
+          "displayName": "Rotation Speed Controller",
+          "shouldIgnore": false
+        },
+        "minecraft:short_grass": {
+          "displayName": "Short Grass",
+          "shouldIgnore": false
+        },
+        "create:handheld_worldshaper": {
+          "displayName": "Creative Worldshaper",
+          "shouldIgnore": false
+        },
+        "dndecor:zinc_bricks": {
+          "displayName": "Zinc Bricks",
+          "shouldIgnore": false
+        },
+        "dndecor:zinc_sheet_metal": {
+          "displayName": "Zinc Sheet Metal",
+          "shouldIgnore": false
+        },
+        "dndecor:zinc_checker_tiles": {
+          "displayName": "Zinc Checker Tiles",
+          "shouldIgnore": false
+        },
+        "createdeco:zinc_sheet_metal": {
+          "displayName": "Zinc Sheet Metal",
+          "shouldIgnore": false
+        },
+        "create:scorchia_pillar": {
+          "displayName": "Scorchia Pillar",
+          "shouldIgnore": false
+        },
+        "dndecor:basalt_pillar": {
+          "displayName": "Basalt Pillar",
+          "shouldIgnore": false
+        },
+        "railways:gray_locometal_pillar": {
+          "displayName": "Gray Locometal Pillar",
+          "shouldIgnore": false
+        },
+        "additionaladditions:barometer": {
+          "displayName": "Barometer",
+          "shouldIgnore": false
+        },
+        "chipped:multimeter": {
+          "displayName": "Multimeter",
+          "shouldIgnore": false
+        },
+        "supplementaries:altimeter": {
+          "displayName": "Altimeter",
+          "shouldIgnore": false
+        },
+        "createdeco:andesite_catwalk": {
+          "displayName": "Andesite Catwalk",
+          "shouldIgnore": false
+        },
+        "railways:gray_riveted_locometal": {
+          "displayName": "Gray Riveted Locometal",
+          "shouldIgnore": false
+        },
+        "railways:gray_slashed_locometal": {
+          "displayName": "Gray Slashed Locometal",
+          "shouldIgnore": false
+        },
+        "dndecor:black_display_board": {
+          "displayName": "Black Display Board",
+          "shouldIgnore": false
+        },
+        "create:display_link": {
+          "displayName": "Display Link",
+          "shouldIgnore": false
+        },
+        "create:stockpile_switch": {
+          "displayName": "Threshold Switch",
+          "shouldIgnore": false
+        },
+        "minecraft:chain": {
+          "displayName": "Chain",
+          "shouldIgnore": false
+        },
+        "simulated:rope_coupling": {
+          "displayName": "Rope Coupling",
+          "shouldIgnore": false
+        },
+        "simulated:rope_connector": {
+          "displayName": "Rope Connector",
+          "shouldIgnore": false
+        },
+        "simulated:rope_winch": {
+          "displayName": "Rope Winch",
+          "shouldIgnore": false
+        },
+        "dndecor:beam": {
+          "displayName": "Beam",
+          "shouldIgnore": false
+        },
+        "create:package_frogport": {
+          "displayName": "Package Frogport",
+          "shouldIgnore": false
+        },
+        "createcasing:copper_chain_conveyor": {
+          "displayName": "Copper Chain Conveyor",
+          "shouldIgnore": false
+        },
+        "createdeco:andesite_catwalk_stairs": {
+          "displayName": "Andesite Catwalk Stairs",
+          "shouldIgnore": false
+        },
+        "createdeco:decal_radioactive": {
+          "displayName": "Radioactive Decal",
+          "shouldIgnore": false
+        },
+        "createcasing:brass_fluid_tank": {
+          "displayName": "Brass Fluid Tank",
+          "shouldIgnore": false
+        },
+        "createdeco:andesite_mesh_fence": {
+          "displayName": "Andesite Mesh Fence",
+          "shouldIgnore": false
+        },
+        "createdeco:zinc_mesh_fence": {
+          "displayName": "Zinc Mesh Fence",
+          "shouldIgnore": false
+        },
+        "createdeco:industrial_iron_ladder": {
+          "displayName": "Industrial Iron Ladder",
+          "shouldIgnore": false
+        },
+        "create:andesite_ladder": {
+          "displayName": "Andesite Ladder",
+          "shouldIgnore": false
+        },
+        "dndecor:gray_large_metal_girder": {
+          "displayName": "Gray Large Metal Girder",
+          "shouldIgnore": false
+        },
+        "create:weathered_iron_window": {
+          "displayName": "Weathered Iron Window",
+          "shouldIgnore": false
+        },
+        "dndecor:iron_sheet_metal": {
+          "displayName": "Iron Sheet Metal",
+          "shouldIgnore": false
+        },
+        "dndecor:white_sheet_metal": {
+          "displayName": "White Sheet Metal",
+          "shouldIgnore": false
+        },
+        "dndecor:industrial_sheet_metal": {
+          "displayName": "Industrial Sheet Metal",
+          "shouldIgnore": false
+        },
+        "create:polished_cut_tuff_stairs": {
+          "displayName": "Polished Cut Tuff Stairs",
+          "shouldIgnore": false
+        },
+        "create:polished_cut_tuff_slab": {
+          "displayName": "Polished Cut Tuff Slab",
+          "shouldIgnore": false
+        },
+        "create_connected:copycat_board": {
+          "displayName": "Copycat Board",
+          "shouldIgnore": false
+        },
+        "create:polished_cut_tuff": {
+          "displayName": "Polished Cut Tuff",
+          "shouldIgnore": false
+        },
+        "copycats:copycat_layer": {
+          "displayName": "Copycat Layer",
+          "shouldIgnore": false
+        },
+        "dndecor:industrial_plating_block": {
+          "displayName": "Block of Industrial Plating",
+          "shouldIgnore": false
+        },
+        "createdeco:andesite_hull": {
+          "displayName": "Andesite Train Hull",
+          "shouldIgnore": false
+        },
+        "createdeco:industrial_iron_hull": {
+          "displayName": "Industrial Iron Train Hull",
+          "shouldIgnore": false
+        },
+        "railways:smokestack_woodburner": {
+          "displayName": "Woodburner Smokestack",
+          "shouldIgnore": false
+        },
+        "dndecor:diagonal_girder": {
+          "displayName": "Diagonal Girder",
+          "shouldIgnore": false
+        },
+        "create:metal_girder": {
+          "displayName": "Metal Girder",
+          "shouldIgnore": false
+        },
+        "createdieselgenerators:andesite_girder": {
+          "displayName": "Andesite Girder",
+          "shouldIgnore": false
+        },
+        "createdeco:industrial_iron_sheet_metal": {
+          "displayName": "Industrial Iron Sheet Metal",
+          "shouldIgnore": false
+        },
+        "create:andesite_alloy_block": {
+          "displayName": "Block of Andesite Alloy",
+          "shouldIgnore": false
+        },
+        "dndecor:cut_weathered_limestone_bricks": {
+          "displayName": "Cut Weathered Limestone Bricks",
+          "shouldIgnore": false
+        },
+        "minecraft:polished_andesite": {
+          "displayName": "Polished Andesite",
+          "shouldIgnore": false
+        },
+        "chipped:polished_andesite": {
+          "displayName": "Polished Andesite",
+          "shouldIgnore": false
+        },
+        "create:cut_diorite_bricks": {
+          "displayName": "Cut Diorite Bricks",
+          "shouldIgnore": false
+        },
+        "dndecor:cut_weathered_limestone_slab": {
+          "displayName": "Cut Weathered Limestone Slab",
+          "shouldIgnore": false
+        },
+        "create_connected:copycat_slab": {
+          "displayName": "Copycat Slab",
+          "shouldIgnore": false
+        },
+        "create:chute": {
+          "displayName": "Chute",
+          "shouldIgnore": false
+        },
+        "chipped:weathered_tuff": {
+          "displayName": "Weathered Tuff",
+          "shouldIgnore": false
+        },
+        "create:chain_conveyor": {
+          "displayName": "Chain Conveyor",
+          "shouldIgnore": false
+        },
+        "minecraft:deepslate_tile_slab": {
+          "displayName": "Deepslate Tile Slab",
+          "shouldIgnore": false
+        },
+        "minecraft:cracked_deepslate_tiles": {
+          "displayName": "Cracked Deepslate Tiles",
+          "shouldIgnore": false
+        },
+        "minecraft:deepslate_tiles": {
+          "displayName": "Deepslate Tiles",
+          "shouldIgnore": false
+        },
+        "minecraft:cobbled_deepslate_stairs": {
+          "displayName": "Cobbled Deepslate Stairs",
+          "shouldIgnore": false
+        },
+        "minecraft:deepslate_brick_stairs": {
+          "displayName": "Deepslate Brick Stairs",
+          "shouldIgnore": false
+        },
+        "minecraft:polished_deepslate_stairs": {
+          "displayName": "Polished Deepslate Stairs",
+          "shouldIgnore": false
+        },
+        "minecraft:deepslate_tile_stairs": {
+          "displayName": "Deepslate Tile Stairs",
+          "shouldIgnore": false
+        },
+        "create_connected:copycat_stairs": {
+          "displayName": "Copycat Stairs",
+          "shouldIgnore": false
+        },
+        "minecraft:polished_deepslate_slab": {
+          "displayName": "Polished Deepslate Slab",
+          "shouldIgnore": false
+        },
+        "create:cut_deepslate_slab": {
+          "displayName": "Cut Deepslate Slab",
+          "shouldIgnore": false
+        },
+        "create:polished_cut_deepslate_slab": {
+          "displayName": "Polished Cut Deepslate Slab",
+          "shouldIgnore": false
+        },
+        "minecraft:cobbled_deepslate_slab": {
+          "displayName": "Cobbled Deepslate Slab",
+          "shouldIgnore": false
+        },
+        "chipped:rounded_deepslate_bricks": {
+          "displayName": "Rounded Deepslate Bricks",
+          "shouldIgnore": false
+        },
+        "minecraft:polished_deepslate": {
+          "displayName": "Polished Deepslate",
+          "shouldIgnore": false
+        },
+        "minecraft:cracked_deepslate_bricks": {
+          "displayName": "Cracked Deepslate Bricks",
+          "shouldIgnore": false
+        },
+        "minecraft:polished_basalt": {
+          "displayName": "Polished Basalt",
+          "shouldIgnore": false
+        },
+        "railways:smokestack_streamlined": {
+          "displayName": "Streamlined Smokestack",
+          "shouldIgnore": false
+        },
+        "createdeco:industrial_iron_mesh_fence": {
+          "displayName": "Industrial Iron Mesh Fence",
+          "shouldIgnore": false
+        },
+        "createdeco:industrial_iron_catwalk_railing": {
+          "displayName": "Industrial Iron Catwalk Railing",
+          "shouldIgnore": false
+        },
+        "createdeco:industrial_iron_bars": {
+          "displayName": "Industrial Iron Bars",
+          "shouldIgnore": false
+        },
+        "createdeco:zinc_catwalk_railing": {
+          "displayName": "Zinc Catwalk Railing",
+          "shouldIgnore": false
+        },
+        "chipped:rounded_tuff_bricks": {
+          "displayName": "Rounded Tuff Bricks",
+          "shouldIgnore": false
+        },
+        "create_vibrant_vaults:white_vertical_shipping_container": {
+          "displayName": "White Vertical Shipping Container",
+          "shouldIgnore": false
+        },
+        "create_vibrant_vaults:vertical_shipping_container": {
+          "displayName": "Vertical Shipping Container",
+          "shouldIgnore": false
+        },
+        "createdeco:gray_shipping_container": {
+          "displayName": "Gray Shipping Container",
+          "shouldIgnore": false
+        },
+        "create_vibrant_vaults:white_vertical_item_vault": {
+          "displayName": "White Vertical Item Vault",
+          "shouldIgnore": false
+        },
+        "dndecor:industrial_floor": {
+          "displayName": "Industrial Floor",
+          "shouldIgnore": false
+        },
+        "create:clipboard": {
+          "displayName": "Material Checklist",
+          "shouldIgnore": false
+        },
+        "createcasing:andesite_sheet": {
+          "displayName": "Andesite Alloy Sheet",
+          "shouldIgnore": false
+        },
+        "create:brass_ingot": {
+          "displayName": "Brass Ingot",
+          "shouldIgnore": false
+        },
+        "createcobblestone:mechanical_generator": {
+          "displayName": "Mechanical Generator",
+          "shouldIgnore": false
+        },
+        "minecraft:honey_bottle": {
+          "displayName": "Honey Bottle 祐祐祐",
+          "shouldIgnore": false
+        },
+        "create:honey_bucket": {
+          "displayName": "Honey Bucket",
+          "shouldIgnore": false
+        },
+        "create:limestone": {
+          "displayName": "Limestone",
+          "shouldIgnore": false
+        },
+        "create_connected:fan_splashing_catalyst": {
+          "displayName": "Fan Washing Catalyst",
+          "shouldIgnore": false
+        },
+        "copycats:copycat_slab": {
+          "displayName": "Copycat Slab",
+          "shouldIgnore": false
+        },
+        "copycats:copycat_stairs": {
+          "displayName": "Copycat Stairs",
+          "shouldIgnore": false
+        },
+        "minecraft:gold_nugget": {
+          "displayName": "Gold Nugget",
+          "shouldIgnore": false
+        },
+        "createaddition:zinc_sheet": {
+          "displayName": "Zinc Sheet",
+          "shouldIgnore": false
+        },
+        "create:raw_zinc": {
+          "displayName": "Raw Zinc",
+          "shouldIgnore": false
+        },
+        "create:spout": {
+          "displayName": "Spout",
+          "shouldIgnore": false
+        },
+        "dndecor:large_metal_girder": {
+          "displayName": "Large Metal Girder",
+          "shouldIgnore": false
+        },
+        "minecraft:blaze_powder": {
+          "displayName": "Blaze Powder",
+          "shouldIgnore": false
+        },
+        "minecraft:gunpowder": {
+          "displayName": "Gunpowder",
+          "shouldIgnore": false
+        },
+        "create:copper_nugget": {
+          "displayName": "Copper Nugget",
+          "shouldIgnore": false
+        },
+        "createaddition:electrum_ingot": {
+          "displayName": "Electrum Ingot",
+          "shouldIgnore": false
+        },
+        "create:yellow_seat": {
+          "displayName": "Yellow Seat",
+          "shouldIgnore": false
+        },
+        "create:stock_ticker": {
+          "displayName": "Stock Ticker",
+          "shouldIgnore": false
+        },
+        "minecraft:lead": {
+          "displayName": "Lead",
+          "shouldIgnore": false
+        },
+        "minecraft:oak_sign": {
+          "displayName": "Oak Sign",
+          "shouldIgnore": false
+        },
+        "create_connected:overstress_clutch": {
+          "displayName": "Overstress Clutch",
+          "shouldIgnore": false
+        },
+        "create_connected:parallel_gearbox": {
+          "displayName": "Parallel Gearbox",
+          "shouldIgnore": false
+        },
+        "create:crushing_wheel": {
+          "displayName": "Crushing Wheel",
+          "shouldIgnore": false
+        },
+        "create:pulp": {
+          "displayName": "Pulp",
+          "shouldIgnore": false
+        },
+        "create:cardboard": {
+          "displayName": "Cardboard",
+          "shouldIgnore": false
+        },
+        "create:cardboard_block": {
+          "displayName": "Block of Cardboard",
+          "shouldIgnore": false
+        },
+        "create:mechanical_crafter": {
+          "displayName": "Mechanical Crafter",
+          "shouldIgnore": false
+        },
+        "create:brass_casing": {
+          "displayName": "Brass Casing",
+          "shouldIgnore": false
+        },
+        "minecraft:diorite": {
+          "displayName": "Diorite",
+          "shouldIgnore": false
+        },
+        "minecraft:diamond_chestplate": {
+          "displayName": "Diamond Chestplate",
+          "shouldIgnore": false
+        },
+        "minecraft:diamond_leggings": {
+          "displayName": "Diamond Leggings",
+          "shouldIgnore": false
+        },
+        "minecraft:ghast_tear": {
+          "displayName": "Ghast Tear",
+          "shouldIgnore": false
+        },
+        "minecraft:quartz": {
+          "displayName": "Nether Quartz",
+          "shouldIgnore": false
+        },
+        "minecraft:golden_sword": {
+          "displayName": "Golden Sword",
+          "shouldIgnore": false
+        },
+        "farmersdelight:golden_knife": {
+          "displayName": "Golden Knife",
+          "shouldIgnore": false
+        },
+        "minecraft:spectral_arrow": {
+          "displayName": "Spectral Arrow",
+          "shouldIgnore": false
+        },
+        "minecraft:magenta_carpet": {
+          "displayName": "Magenta Carpet",
+          "shouldIgnore": false
+        },
+        "minecraft:amethyst_shard": {
+          "displayName": "Enderite Shard",
+          "shouldIgnore": false
+        },
+        "minecraft:pearlescent_froglight": {
+          "displayName": "Pearlescent Froglight",
+          "shouldIgnore": false
+        },
+        "minecraft:chorus_flower": {
+          "displayName": "Chorus Flower",
+          "shouldIgnore": false
+        },
+        "minecraft:golden_apple": {
+          "displayName": "Golden Apple §f祐祐§r",
+          "shouldIgnore": false
+        },
+        "minecraft:ender_chest": {
+          "displayName": "Ender Chest",
+          "shouldIgnore": false
+        },
+        "minecraft:end_stone_bricks": {
+          "displayName": "End Stone Bricks",
+          "shouldIgnore": false
+        },
+        "sophisticatedbackpacks:iron_backpack": {
+          "displayName": "Iron Backpack",
+          "shouldIgnore": false
+        },
+        "simulated:plunger_launcher": {
+          "displayName": "Plunger Launcher",
+          "shouldIgnore": false
+        },
+        "simulated:white_symmetric_sail": {
+          "displayName": "Symmetric Sail",
+          "shouldIgnore": false
+        },
+        "minecraft:netherite_pickaxe": {
+          "displayName": "Netherite Pickaxe",
+          "shouldIgnore": false
+        },
+        "regions_unexplored:hanging_earlight_fruit": {
+          "displayName": "Hanging Earlight Fruit",
+          "shouldIgnore": false
+        },
+        "simulated:iron_handle": {
+          "displayName": "Iron Handle",
+          "shouldIgnore": false
+        },
+        "minecraft:jungle_log": {
+          "displayName": "Jungle Log",
+          "shouldIgnore": false
+        },
+        "interiors:white_floor_chair": {
+          "displayName": "White Floor Chair",
+          "shouldIgnore": false
+        },
+        "create:brass_tunnel": {
+          "displayName": "Brass Tunnel",
+          "shouldIgnore": false
+        },
+        "vsfluidlink:hose_connector": {
+          "displayName": "Hose Connector",
+          "shouldIgnore": false
+        },
+        "simulated:docking_connector": {
+          "displayName": "Docking Connector",
+          "shouldIgnore": false
+        },
+        "create_connected:encased_chain_cogwheel": {
+          "displayName": "Encased Chain Cogwheel",
+          "shouldIgnore": false
+        },
+        "simulated:analog_transmission": {
+          "displayName": "Analog Transmission",
+          "shouldIgnore": false
+        },
+        "simulated:white_portable_engine": {
+          "displayName": "White Portable Engine",
+          "shouldIgnore": false
+        },
+        "create:creative_blaze_cake": {
+          "displayName": "Creative Blaze Cake",
+          "shouldIgnore": false
+        },
+        "simulated:swivel_bearing": {
+          "displayName": "Swivel Bearing",
+          "shouldIgnore": false
+        },
+        "aeronautics_utility_objects:universal_joint_rod": {
+          "displayName": "Brass Universal Joint Rod",
+          "shouldIgnore": false
+        },
+        "aeronautics_utility_objects:brass_universal_joint": {
+          "displayName": "Universal Joint Head",
+          "shouldIgnore": false
+        },
+        "simulated:directional_gearshift": {
+          "displayName": "Directional Gearshift",
+          "shouldIgnore": false
+        },
+        "simulated:torsion_spring": {
+          "displayName": "Torsion Spring",
+          "shouldIgnore": false
+        },
+        "copycats:copycat_box": {
+          "displayName": "Copycat Box",
+          "shouldIgnore": false
+        },
+        "simulated:linked_typewriter": {
+          "displayName": "Linked Typewriter",
+          "shouldIgnore": false
+        },
+        "copycats:copycat_board": {
+          "displayName": "Copycat Board",
+          "shouldIgnore": false
+        },
+        "copycats:copycat_door": {
+          "displayName": "Copycat Door",
+          "shouldIgnore": false
+        },
+        "copycats:copycat_sliding_door": {
+          "displayName": "Copycat Sliding Door",
+          "shouldIgnore": false
+        },
+        "create_connected:copycat_block": {
+          "displayName": "Copycat Block",
+          "shouldIgnore": false
+        },
+        "create:framed_glass": {
+          "displayName": "Framed Glass",
+          "shouldIgnore": false
+        },
+        "copycats:copycat_ghost_block": {
+          "displayName": "Copycat Ghost Block",
+          "shouldIgnore": false
+        },
+        "dndecor:gray_dark_metal_plating": {
+          "displayName": "Gray Dark Metal Plating",
+          "shouldIgnore": false
+        },
+        "supplementaries:soap_block": {
+          "displayName": "Soap Block",
+          "shouldIgnore": false
+        },
+        "copycats:copycat_block": {
+          "displayName": "Copycat Block",
+          "shouldIgnore": false
+        },
+        "minecraft:acacia_log": {
+          "displayName": "Acacia Log",
+          "shouldIgnore": false
+        },
+        "create:extendo_grip": {
+          "displayName": "Extendo Grip",
+          "shouldIgnore": false
+        },
+        "minecraft:netherite_leggings": {
+          "displayName": "Netherite Leggings",
+          "shouldIgnore": false
+        },
+        "simulated:gyroscopic_mechanism": {
+          "displayName": "Gyroscopic Mechanism",
+          "shouldIgnore": false
+        },
+        "minecraft:shears": {
+          "displayName": "Shears",
+          "shouldIgnore": false
+        },
+        "create:millstone": {
+          "displayName": "Millstone",
+          "shouldIgnore": false
+        },
+        "createaddition:electrum_nugget": {
+          "displayName": "Electrum Nugget",
+          "shouldIgnore": false
+        },
+        "minecraft:kelp": {
+          "displayName": "Kelp",
+          "shouldIgnore": false
+        },
+        "supplementaries:slidy_block": {
+          "displayName": "Sliding Block",
+          "shouldIgnore": false
+        },
+        "create:linked_controller": {
+          "displayName": "Linked Controller",
+          "shouldIgnore": false
+        },
+        "create_connected:fan_smoking_catalyst": {
+          "displayName": "Fan Smoking Catalyst",
+          "shouldIgnore": false
+        },
+        "minecraft:magma_block": {
+          "displayName": "Magma Block",
+          "shouldIgnore": false
+        },
+        "create_connected:fan_haunting_catalyst": {
+          "displayName": "Fan Haunting Catalyst",
+          "shouldIgnore": false
+        },
+        "create_dragons_plus:blaze_upgrade_smithing_template": {
+          "displayName": "Smithing Template",
+          "shouldIgnore": false
+        },
+        "minecraft:iron_block": {
+          "displayName": "Block of Iron",
+          "shouldIgnore": false
+        },
+        "sophisticatedbackpacks:copper_backpack": {
+          "displayName": "Copper Backpack",
+          "shouldIgnore": false
+        },
+        "minecraft:crying_obsidian": {
+          "displayName": "Crying Obsidian",
+          "shouldIgnore": false
+        },
+        "powergrid:wire": {
+          "displayName": "Copper Wire",
+          "shouldIgnore": false
+        },
+        "powergrid:generator_clutch": {
+          "displayName": "Generator Clutch",
+          "shouldIgnore": false
+        },
+        "powergrid:power_resistor": {
+          "displayName": "Power Resistor",
+          "shouldIgnore": false
+        },
+        "powergrid:generator_induction_rotor": {
+          "displayName": "Generator Induction Rotor",
+          "shouldIgnore": false
+        },
+        "powergrid:rheostat": {
+          "displayName": "Rheostat",
+          "shouldIgnore": false
+        },
+        "powergrid:generator_commutator": {
+          "displayName": "Generator Commutator",
+          "shouldIgnore": false
+        },
+        "powergrid:copper_coil": {
+          "displayName": "Copper Coil",
+          "shouldIgnore": false
+        },
+        "powergrid:generator_housing": {
+          "displayName": "Generator Housing",
+          "shouldIgnore": false
+        },
+        "powergrid:wire_connector": {
+          "displayName": "Wire Connector",
+          "shouldIgnore": false
+        },
+        "powergrid:device_connector": {
+          "displayName": "Device Connector",
+          "shouldIgnore": false
+        },
+        "powergrid:voltage_gauge": {
+          "displayName": "Voltage Gauge",
+          "shouldIgnore": false
+        },
+        "powergrid:wire_cutter": {
+          "displayName": "Wire Cutters",
+          "shouldIgnore": false
+        },
+        "create:copper_valve_handle": {
+          "displayName": "Copper Valve Handle",
+          "shouldIgnore": false
+        },
+        "powergrid:growth_lamp": {
+          "displayName": "Growth Lamp",
+          "shouldIgnore": false
+        },
+        "powergrid:light_fixture": {
+          "displayName": "Light Fixture",
+          "shouldIgnore": false
+        },
+        "powergrid:lv_light_bulb": {
+          "displayName": "LV Light Bulb",
+          "shouldIgnore": false
+        },
+        "minecraft:phantom_membrane": {
+          "displayName": "Phantom Membrane",
+          "shouldIgnore": false
+        },
+        "powergrid:current_gauge": {
+          "displayName": "Current Gauge",
+          "shouldIgnore": false
+        },
+        "minecraft:respawn_anchor": {
+          "displayName": "Respawn Anchor",
+          "shouldIgnore": false
+        },
+        "create:precision_mechanism": {
+          "displayName": "Precision Mechanism",
+          "shouldIgnore": false
+        },
+        "regions_unexplored:redwood_boat": {
+          "displayName": "Redwood Boat",
+          "shouldIgnore": false
+        },
+        "create_power_loader:empty_brass_chunk_loader": {
+          "displayName": "Empty Brass Chunk Loader",
+          "shouldIgnore": false
+        },
+        "powergrid:plotter": {
+          "displayName": "Plotter",
+          "shouldIgnore": false
+        },
+        "create:cart_assembler": {
+          "displayName": "Cart Assembler",
+          "shouldIgnore": false
+        },
+        "minecraft:rail": {
+          "displayName": "Rail",
+          "shouldIgnore": false
+        },
+        "minecraft:minecart": {
+          "displayName": "Minecart",
+          "shouldIgnore": false
+        },
+        "createpropulsion:stirling_engine": {
+          "displayName": "Stirling Engine",
+          "shouldIgnore": false
+        },
+        "powergrid:transformer_core": {
+          "displayName": "Transformer Core",
+          "shouldIgnore": false
+        },
+        "powergrid:multimeter": {
+          "displayName": "Multimeter",
+          "shouldIgnore": false
+        },
+        "powergrid:electric_motor": {
+          "displayName": "Electric Motor",
+          "shouldIgnore": false
+        },
+        "powergrid:light_bulb": {
+          "displayName": "Light Bulb",
+          "shouldIgnore": false
+        },
+        "powergrid:constant_speed_motor": {
+          "displayName": "Constant Speed Motor",
+          "shouldIgnore": false
+        },
+        "create:empty_blaze_burner": {
+          "displayName": "Empty Blaze Burner",
+          "shouldIgnore": false
+        },
+        "powergrid:electromagnet": {
+          "displayName": "Electromagnet",
+          "shouldIgnore": false
+        },
+        "create:gearshift": {
+          "displayName": "Gearshift",
+          "shouldIgnore": false
+        },
+        "powergrid:battery": {
+          "displayName": "Battery",
+          "shouldIgnore": false
+        },
+        "create:mechanical_bearing": {
+          "displayName": "Mechanical Bearing",
+          "shouldIgnore": false
+        },
+        "powergrid:integrated_circuit": {
+          "displayName": "Integrated Circuit",
+          "shouldIgnore": false
+        },
+        "createaddition:diamond_grit": {
+          "displayName": "Diamond Grit",
+          "shouldIgnore": false
+        },
+        "createaddition:diamond_grit_sandpaper": {
+          "displayName": "Diamond Grit Sandpaper",
+          "shouldIgnore": false
+        },
+        "create:electron_tube": {
+          "displayName": "Electron Tube",
+          "shouldIgnore": false
+        },
+        "powergrid:incomplete_electrical_gizmo": {
+          "displayName": "Incomplete Electrical Gizmo",
+          "shouldIgnore": false
+        },
+        "powergrid:iron_wire": {
+          "displayName": "Iron Wire",
+          "shouldIgnore": false
+        },
+        "powergrid:incomplete_battery": {
+          "displayName": "Incomplete Battery",
+          "shouldIgnore": false
+        },
+        "powergrid:cord_junction": {
+          "displayName": "Cord Junction",
+          "shouldIgnore": false
+        },
+        "powergrid:electrical_gizmo": {
+          "displayName": "Electrical Gizmo",
+          "shouldIgnore": false
+        },
+        "createaddition:rolling_mill": {
+          "displayName": "Rolling Mill",
+          "shouldIgnore": false
+        },
+        "createaddition:copper_wire": {
+          "displayName": "Copper Wire",
+          "shouldIgnore": false
+        },
+        "createaddition:copper_spool": {
+          "displayName": "Copper Spool",
+          "shouldIgnore": false
+        },
+        "createaddition:capacitor": {
+          "displayName": "Capacitor",
+          "shouldIgnore": false
+        },
+        "createaddition:iron_rod": {
+          "displayName": "Iron Rod",
+          "shouldIgnore": false
+        },
+        "create:brass_sheet": {
+          "displayName": "Brass Sheet",
+          "shouldIgnore": false
+        },
+        "createaddition:electric_motor": {
+          "displayName": "Electric Motor",
+          "shouldIgnore": false
+        },
+        "createaddition:alternator": {
+          "displayName": "Alternator",
+          "shouldIgnore": false
+        },
+        "createaddition:copper_rod": {
+          "displayName": "Copper Rod",
+          "shouldIgnore": false
+        },
+        "createaddition:electrum_rod": {
+          "displayName": "Electrum Rod",
+          "shouldIgnore": false
+        },
+        "createaddition:electrum_sheet": {
+          "displayName": "Electrum Sheet",
+          "shouldIgnore": false
+        },
+        "createaddition:modular_accumulator": {
+          "displayName": "Accumulator",
+          "shouldIgnore": false
+        },
+        "createaddition:large_connector": {
+          "displayName": "Large Connector",
+          "shouldIgnore": false
+        },
+        "createaddition:electrum_spool": {
+          "displayName": "Electrum Spool",
+          "shouldIgnore": false
+        },
+        "powergrid:magnet": {
+          "displayName": "Magnet",
+          "shouldIgnore": false
+        },
+        "powergrid:conductive_casing": {
+          "displayName": "Conductive Casing",
+          "shouldIgnore": false
+        },
+        "create:andesite_scaffolding": {
+          "displayName": "Andesite Scaffolding",
+          "shouldIgnore": false
+        },
+        "minecraft:sugar_cane": {
+          "displayName": "Sugar Cane",
+          "shouldIgnore": false
+        },
+        "create_power_loader:brass_chunk_loader": {
+          "displayName": "Brass Chunk Loader",
+          "shouldIgnore": false
+        },
+        "minecraft:acacia_wood": {
+          "displayName": "Acacia Wood",
+          "shouldIgnore": false
+        },
+        "create:mechanical_drill": {
+          "displayName": "Mechanical Drill",
+          "shouldIgnore": false
+        },
+        "create:rope_pulley": {
+          "displayName": "Rope Pulley",
+          "shouldIgnore": false
+        },
+        "minecraft:smooth_basalt": {
+          "displayName": "Smooth Basalt",
+          "shouldIgnore": false
+        },
+        "simulated:velocity_sensor": {
+          "displayName": "Velocity Sensor",
+          "shouldIgnore": false
+        },
+        "minecraft:armadillo_scute": {
+          "displayName": "Armadillo Scute",
+          "shouldIgnore": false
+        },
+        "create:brass_hand": {
+          "displayName": "Brass Hand",
+          "shouldIgnore": false
+        },
+        "regions_unexplored:elephant_ear": {
+          "displayName": "Elephant Ear",
+          "shouldIgnore": false
+        },
+        "minecraft:diamond_hoe": {
+          "displayName": "Diamond Hoe",
+          "shouldIgnore": false
+        },
+        "create:cut_scorchia": {
+          "displayName": "Cut Scorchia",
+          "shouldIgnore": false
+        },
+        "create_dragons_plus:yellow_dye_bucket": {
+          "displayName": "Yellow Dye Bucket",
+          "shouldIgnore": false
+        },
+        "simulated:yellow_portable_engine": {
+          "displayName": "Yellow Portable Engine",
+          "shouldIgnore": false
+        },
+        "offroad:wheel_mount": {
+          "displayName": "Wheel Mount",
+          "shouldIgnore": false
+        },
+        "minecraft:dried_kelp": {
+          "displayName": "Dried Kelp 祖",
+          "shouldIgnore": false
+        },
+        "offroad:large_tire": {
+          "displayName": "Large Tire",
+          "shouldIgnore": false
+        },
+        "create:item_drain": {
+          "displayName": "Item Drain",
+          "shouldIgnore": false
+        },
+        "powergrid:acid_bucket": {
+          "displayName": "Acid Bucket",
+          "shouldIgnore": false
+        },
+        "dndecor:dark_metal_brick_stairs": {
+          "displayName": "Dark Metal Brick Stairs",
+          "shouldIgnore": false
+        },
+        "create:industrial_iron_block": {
+          "displayName": "Block of Industrial Iron",
+          "shouldIgnore": false
+        },
+        "dndecor:dark_metal_block_stairs": {
+          "displayName": "Dark Metal Block Stairs",
+          "shouldIgnore": false
+        },
+        "minecraft:iron_bars": {
+          "displayName": "Iron Bars",
+          "shouldIgnore": false
+        },
+        "vista:cassette": {
+          "displayName": "Cassette",
+          "shouldIgnore": false
+        },
+        "vista:hollow_cassette": {
+          "displayName": "Hollow Cassette",
+          "shouldIgnore": false
+        },
+        "vista:television": {
+          "displayName": "Television",
+          "shouldIgnore": false
+        },
+        "vista:viewfinder": {
+          "displayName": "Viewfinder",
+          "shouldIgnore": false
+        },
+        "minecraft:netherite_scrap": {
+          "displayName": "Netherite Scrap",
+          "shouldIgnore": false
+        },
+        "waterframes:projector": {
+          "displayName": "Projector",
+          "shouldIgnore": false
+        },
+        "waterframes:remote": {
+          "displayName": "Remote Control",
+          "shouldIgnore": false
+        },
+        "create_radar:monitor": {
+          "displayName": "Monitor",
+          "shouldIgnore": false
+        },
+        "regions_unexplored:cobalt_earlight": {
+          "displayName": "Cobalt Earlight",
+          "shouldIgnore": false
+        },
+        "create_radar:radar_dish_block": {
+          "displayName": "Radar Dish",
+          "shouldIgnore": false
+        },
+        "createbigcannons:he_shell": {
+          "displayName": "High Explosive (HE) Shell",
+          "shouldIgnore": false
+        },
+        "createbigcannons:wired_fuze": {
+          "displayName": "Wired Fuze",
+          "shouldIgnore": false
+        },
+        "minecraft:lightning_rod": {
+          "displayName": "Lightning Rod",
+          "shouldIgnore": false
+        },
+        "create:schematicannon": {
+          "displayName": "Schematicannon",
+          "shouldIgnore": false
+        },
+        "minecraft:rooted_dirt": {
+          "displayName": "Rooted Dirt",
+          "shouldIgnore": false
+        },
+        "minecraft:coarse_dirt": {
+          "displayName": "Coarse Dirt",
+          "shouldIgnore": false
+        },
+        "create:adjustable_chain_gearshift": {
+          "displayName": "Adjustable Chain Gearshift",
+          "shouldIgnore": false
+        },
+        "create_vibrant_vaults:yellow_item_vault": {
+          "displayName": "Yellow Item Vault",
+          "shouldIgnore": false
+        },
+        "create_vibrant_vaults:yellow_vertical_item_vault": {
+          "displayName": "Yellow Vertical Item Vault",
+          "shouldIgnore": false
+        },
+        "simulated:auger_shaft": {
+          "displayName": "Auger Shaft",
+          "shouldIgnore": false
+        },
+        "create:mechanical_harvester": {
+          "displayName": "Mechanical Harvester",
+          "shouldIgnore": false
+        },
+        "minecraft:piston": {
+          "displayName": "Piston",
+          "shouldIgnore": false
+        },
+        "create:powered_toggle_latch": {
+          "displayName": "Powered Toggle Latch",
+          "shouldIgnore": false
+        },
+        "create:clutch": {
+          "displayName": "Clutch",
+          "shouldIgnore": false
+        },
+        "create_connected:inverted_clutch": {
+          "displayName": "Inverted Clutch",
+          "shouldIgnore": false
+        },
+        "minecraft:stonecutter": {
+          "displayName": "Stonecutter",
+          "shouldIgnore": false
+        },
+        "create:copycat_panel": {
+          "displayName": "Copycat Panel",
+          "shouldIgnore": false
+        },
+        "regions_unexplored:grass_sprouts": {
+          "displayName": "Grass Sprouts",
+          "shouldIgnore": false
+        },
+        "create_connected:fluid_vessel": {
+          "displayName": "Fluid Vessel",
+          "shouldIgnore": false
+        },
+        "minecraft:deepslate_bricks": {
+          "displayName": "Deepslate Bricks",
+          "shouldIgnore": false
+        },
+        "copycats:copycat_folding_door": {
+          "displayName": "Copycat Folding Door",
+          "shouldIgnore": false
+        },
+        "copycats:copycat_slope_layer": {
+          "displayName": "Copycat Slope Layer",
+          "shouldIgnore": false
+        },
+        "createcasing:zinc_fluid_tank": {
+          "displayName": "Zinc Fluid Tank",
+          "shouldIgnore": false
+        },
+        "createdieselgenerators:oil_scanner": {
+          "displayName": "Oil Scanner",
+          "shouldIgnore": false
+        },
+        "powergrid:incomplete_transformer_core": {
+          "displayName": "Incomplete Transformer Core",
+          "shouldIgnore": false
+        },
+        "minecraft:iron_door": {
+          "displayName": "Iron Door",
+          "shouldIgnore": false
+        },
+        "createdeco:mossy_pearl_bricks": {
+          "displayName": "Mossy Pearl Bricks",
+          "shouldIgnore": false
+        },
+        "minecraft:calcite": {
+          "displayName": "Calcite",
+          "shouldIgnore": false
+        },
+        "createdeco:iron_sheet_metal": {
+          "displayName": "Iron Sheet Metal",
+          "shouldIgnore": false
+        },
+        "createdeco:andesite_sheet_metal": {
+          "displayName": "Andesite Sheet Metal",
+          "shouldIgnore": false
+        },
+        "chipped:metal_barrel": {
+          "displayName": "Metal Barrel",
+          "shouldIgnore": false
+        },
+        "railways:white_slashed_locometal": {
+          "displayName": "White Slashed Locometal",
+          "shouldIgnore": false
+        },
+        "railways:white_brass_wrapped_locometal": {
+          "displayName": "White Brass Wrapped Locometal",
+          "shouldIgnore": false
+        },
+        "railways:white_flat_slashed_locometal": {
+          "displayName": "Flat White Slashed Locometal",
+          "shouldIgnore": false
+        },
+        "dndecor:white_dark_metal_block": {
+          "displayName": "White Dark Metal Block",
+          "shouldIgnore": false
+        },
+        "railways:limestone_iron_wrapped_locometal": {
+          "displayName": "Limestone Iron Wrapped Locometal",
+          "shouldIgnore": false
+        },
+        "create:blaze_cake": {
+          "displayName": "Blaze Cake",
+          "shouldIgnore": false
+        },
+        "create:cut_diorite": {
+          "displayName": "Cut Diorite",
+          "shouldIgnore": false
+        },
+        "createdeco:iron_catwalk_stairs": {
+          "displayName": "Iron Catwalk Stairs",
+          "shouldIgnore": false
+        },
+        "chipped:andesite_gravel": {
+          "displayName": "Andesite Gravel",
+          "shouldIgnore": false
+        },
+        "create:cut_calcite": {
+          "displayName": "Cut Calcite",
+          "shouldIgnore": false
+        },
+        "dndecor:metal_support": {
+          "displayName": "Metal Support",
+          "shouldIgnore": false
+        },
+        "dndecor:diagonal_metal_support": {
+          "displayName": "Diagonal Metal Support",
+          "shouldIgnore": false
+        },
+        "dndecor:black_large_metal_girder": {
+          "displayName": "Black Large Metal Girder",
+          "shouldIgnore": false
+        },
+        "create:polished_cut_calcite": {
+          "displayName": "Polished Cut Calcite",
+          "shouldIgnore": false
+        },
+        "minecraft:polished_diorite": {
+          "displayName": "Polished Diorite",
+          "shouldIgnore": false
+        },
+        "chipped:diorite_bricks": {
+          "displayName": "Diorite Bricks",
+          "shouldIgnore": false
+        },
+        "chipped:polished_diorite": {
+          "displayName": "Polished Diorite",
+          "shouldIgnore": false
+        },
+        "createcasing:andesite_fluid_tank": {
+          "displayName": "Andesite Fluid Tank",
+          "shouldIgnore": false
+        },
+        "create:polished_cut_diorite": {
+          "displayName": "Polished Cut Diorite",
+          "shouldIgnore": false
+        },
+        "dndecor:cut_basalt": {
+          "displayName": "Cut Basalt",
+          "shouldIgnore": false
+        },
+        "create:cut_andesite_bricks": {
+          "displayName": "Cut Andesite Bricks",
+          "shouldIgnore": false
+        },
+        "create:polished_cut_andesite": {
+          "displayName": "Polished Cut Andesite",
+          "shouldIgnore": false
+        },
+        "dndecor:cut_basalt_bricks": {
+          "displayName": "Cut Basalt Bricks",
+          "shouldIgnore": false
+        },
+        "dndecor:gray_display_board": {
+          "displayName": "Gray Display Board",
+          "shouldIgnore": false
+        },
+        "minecraft:copper_block": {
+          "displayName": "Block of Copper",
+          "shouldIgnore": false
+        },
+        "railways:white_riveted_locometal": {
+          "displayName": "White Riveted Locometal",
+          "shouldIgnore": false
+        },
+        "railways:white_locometal_pillar": {
+          "displayName": "White Locometal Pillar",
+          "shouldIgnore": false
+        },
+        "create:cut_calcite_bricks": {
+          "displayName": "Cut Calcite Bricks",
+          "shouldIgnore": false
+        },
+        "dndecor:layered_weathered_limestone": {
+          "displayName": "Layered Weathered Limestone",
+          "shouldIgnore": false
+        },
+        "create:cut_limestone_bricks": {
+          "displayName": "Cut Limestone Bricks",
+          "shouldIgnore": false
+        },
+        "dndecor:weathered_limestone": {
+          "displayName": "Weathered Limestone",
+          "shouldIgnore": false
+        },
+        "create:polished_cut_limestone": {
+          "displayName": "Polished Cut Limestone",
+          "shouldIgnore": false
+        },
+        "create:cut_limestone": {
+          "displayName": "Cut Limestone",
+          "shouldIgnore": false
+        },
+        "create_vibrant_vaults:white_item_vault": {
+          "displayName": "White Item Vault",
+          "shouldIgnore": false
+        },
+        "minecraft:chiseled_tuff": {
+          "displayName": "Chiseled Tuff",
+          "shouldIgnore": false
+        },
+        "chipped:chisel": {
+          "displayName": "Chisel",
+          "shouldIgnore": false
+        },
+        "createdeco:zinc_hull": {
+          "displayName": "Zinc Train Hull",
+          "shouldIgnore": false
+        },
+        "createdeco:brass_hull": {
+          "displayName": "Brass Train Hull",
+          "shouldIgnore": false
+        },
+        "railways:yellow_iron_wrapped_locometal_boiler": {
+          "displayName": "Yellow Iron Wrapped Locometal Boiler",
+          "shouldIgnore": false
+        },
+        "railways:diorite_locometal_boiler": {
+          "displayName": "Diorite Locometal Boiler",
+          "shouldIgnore": false
+        },
+        "dndecor:gold_boiler": {
+          "displayName": "Gold Boiler",
+          "shouldIgnore": false
+        },
+        "dndecor:iron_boiler": {
+          "displayName": "Iron Boiler",
+          "shouldIgnore": false
+        },
+        "railways:maroon_locometal_boiler": {
+          "displayName": "Maroon Locometal Boiler",
+          "shouldIgnore": false
+        },
+        "dndecor:brass_boiler": {
+          "displayName": "Brass Boiler",
+          "shouldIgnore": false
+        },
+        "dndecor:industrial_boiler": {
+          "displayName": "Industrial Boiler",
+          "shouldIgnore": false
+        },
+        "createdeco:iron_hull": {
+          "displayName": "Iron Train Hull",
+          "shouldIgnore": false
+        },
+        "minecraft:honeycomb": {
+          "displayName": "Honeycomb",
+          "shouldIgnore": false
+        },
+        "minecraft:exposed_copper": {
+          "displayName": "Exposed Copper",
+          "shouldIgnore": false
+        },
+        "createdeco:industrial_iron_support": {
+          "displayName": "Industrial Iron Support",
+          "shouldIgnore": false
+        },
+        "minecraft:waxed_copper_block": {
+          "displayName": "Waxed Block of Copper",
+          "shouldIgnore": false
+        },
+        "railways:smokestack_caboosestyle": {
+          "displayName": "Caboose Smokestack",
+          "shouldIgnore": false
+        },
+        "railways:smokestack_coalburner": {
+          "displayName": "Coalburner Smokestack",
+          "shouldIgnore": false
+        },
+        "railways:smokestack_long": {
+          "displayName": "Double Smokestack",
+          "shouldIgnore": false
+        },
+        "create:nixie_tube": {
+          "displayName": "Nixie Tube",
+          "shouldIgnore": false
+        },
+        "minecraft:tuff_bricks": {
+          "displayName": "Tuff Bricks",
+          "shouldIgnore": false
+        },
+        "create:cut_tuff_bricks": {
+          "displayName": "Cut Tuff Bricks",
+          "shouldIgnore": false
+        },
+        "copycats:copycat_pane": {
+          "displayName": "Copycat Pane",
+          "shouldIgnore": false
+        },
+        "railways:yellow_locometal_smokebox": {
+          "displayName": "Yellow Locometal Smokebox",
+          "shouldIgnore": false
+        },
+        "railways:lime_iron_wrapped_locometal_smokebox": {
+          "displayName": "Lime Iron Wrapped Locometal Smokebox",
+          "shouldIgnore": false
+        },
+        "minecraft:deepslate": {
+          "displayName": "Deepslate",
+          "shouldIgnore": false
+        },
+        "chipped:tuff_bricks": {
+          "displayName": "Tuff Bricks",
+          "shouldIgnore": false
+        },
+        "create:package_filter": {
+          "displayName": "Package Filter",
+          "shouldIgnore": false
+        },
+        "chipped:saw": {
+          "displayName": "Saw",
+          "shouldIgnore": false
+        },
+        "create:portable_storage_interface": {
+          "displayName": "Portable Storage Interface",
+          "shouldIgnore": false
+        },
+        "minecraft:wheat": {
+          "displayName": "Wheat",
+          "shouldIgnore": false
+        },
+        "create_connected:brass_chute": {
+          "displayName": "Brass Chute",
+          "shouldIgnore": false
+        },
+        "create:factory_gauge": {
+          "displayName": "Factory Gauge",
+          "shouldIgnore": false
+        },
+        "minecraft:sugar": {
+          "displayName": "Sugar",
+          "shouldIgnore": false
+        },
+        "createdieselgenerators:biodiesel_bucket": {
+          "displayName": "Biodiesel Bucket",
+          "shouldIgnore": false
+        },
+        "createpropulsion:platinum_ingot": {
+          "displayName": "Platinum Ingot",
+          "shouldIgnore": false
+        },
+        "createpropulsion:platinum_sheet": {
+          "displayName": "Platinum Sheet",
+          "shouldIgnore": false
+        },
+        "createpropulsion:platinum_fluid_tank": {
+          "displayName": "Platinum Fluid Tank",
+          "shouldIgnore": false
+        },
+        "sophisticatedbackpacks:stack_upgrade_tier_2": {
+          "displayName": "Stack Upgrade Tier 2",
+          "shouldIgnore": false
+        },
+        "create:copper_casing": {
+          "displayName": "Copper Casing",
+          "shouldIgnore": false
+        },
+        "createpropulsion:redstone_transmission": {
+          "displayName": "Redstone Transmission",
+          "shouldIgnore": false
+        },
+        "minecraft:grindstone": {
+          "displayName": "Grindstone",
+          "shouldIgnore": false
+        },
+        "simulated:auger_cog": {
+          "displayName": "Auger Cogwheel",
+          "shouldIgnore": false
+        },
+        "createpropulsion:auto_glue": {
+          "displayName": "Auto Glue",
+          "shouldIgnore": false
+        },
+        "createdieselgenerators:oil_barrel": {
+          "displayName": "Oil Barrel",
+          "shouldIgnore": false
+        },
+        "vsfluidlink:item_hose_connector": {
+          "displayName": "Item Hose Connector",
+          "shouldIgnore": false
+        },
+        "createcasing:creative_cogwheel": {
+          "displayName": "Creative Cogwheel",
+          "shouldIgnore": false
+        },
+        "aeroworks:lever_module": {
+          "displayName": "Lever Module",
+          "shouldIgnore": false
+        },
+        "tracks:suspension_key": {
+          "displayName": "Suspension Key",
+          "shouldIgnore": false
+        },
+        "offroad:small_tire": {
+          "displayName": "Small Tire",
+          "shouldIgnore": false
+        },
+        "create:sticker": {
+          "displayName": "Sticker",
+          "shouldIgnore": false
+        },
+        "create_connected:item_silo": {
+          "displayName": "Item Silo",
+          "shouldIgnore": false
+        },
+        "minecraft:spruce_slab": {
+          "displayName": "Spruce Slab",
+          "shouldIgnore": false
+        },
+        "creaturefeature:heavy_axe": {
+          "displayName": "Heavy Axe",
+          "shouldIgnore": false
+        },
+        "creaturefeature:flintlock": {
+          "displayName": "Flimsy Flintlock",
+          "shouldIgnore": false
+        },
+        "minecraft:cod": {
+          "displayName": "Raw Cod 祐",
+          "shouldIgnore": false
+        },
+        "minecraft:podzol": {
+          "displayName": "Podzol",
+          "shouldIgnore": false
+        },
+        "minecraft:grass_block": {
+          "displayName": "Grass Block",
+          "shouldIgnore": false
+        },
+        "minecraft:fern": {
+          "displayName": "Fern",
+          "shouldIgnore": false
+        },
+        "minecraft:stone_button": {
+          "displayName": "Stone Button",
+          "shouldIgnore": false
+        },
+        "minecraft:dead_bush": {
+          "displayName": "Dead Bush",
+          "shouldIgnore": false
+        },
+        "createpropulsion:creative_vector_thruster": {
+          "displayName": "Creative Vector Thruster",
+          "shouldIgnore": false
+        },
+        "minecraft:redstone_block": {
+          "displayName": "Block of Redstone",
+          "shouldIgnore": false
+        }
+      }
+    }
+  },
+  "showSettingsInSkinCustomization": false,
+  "settingsScreenLocation": "OPTIONS_SCREEN",
+  "inCombatUseDefaultModel": false,
+  "hiddenModelBehaviour": "KEEP",
+  "showShieldWhenBlocking": false,
+  "disableArmorHiderOnInvisibility": false,
+  "individualConfigurations": {},
+  "useGlobalOverrideForAllPlayers": false,
+  "irisDitheringScale": 16,
+  "irisDitherPhases": 32,
+  "irisDitherResCap": 8192,
+  "irisPartialTransparencyMode": "TEMPORAL_DITHERING",
+  "playerId": "7466991a-67dc-4218-ac19-41cd5748b71a",
+  "playerName": "Ryannah"
+}

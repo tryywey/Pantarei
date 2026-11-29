@@ -1,0 +1,80 @@
+#Master switch for river WORLD GENERATION.
+#  true  = carve streams into newly generated chunks (the normal mod).
+#  false = generate NO rivers, at ZERO terrain-sampling cost. The [water] tweaks still apply
+#          to existing water, so you can keep just those without touching terrain.
+#Only affects chunks generated while on; already-generated chunks are left as-is.
+generateRivers = true
+
+[planning]
+	watershedSize = "BLOCKS_768"
+	fastChunkLoading = true
+	terrainAccuracyLevel = "MEDIUM"
+	riverDrainageSize = 1
+
+	[planning.where]
+		connectRadius = -1
+		streamBiomeBlacklist = "terralith:yellowstone,terrestria:caldera"
+		connectNearbyWater = false
+
+#APPEARANCE -- how streams look. These shape the network and channels and do NOT meaningfully
+#affect speed. Anything that changes the network (most of these) applies to NEW chunks only.
+[appearance]
+
+	[appearance.channel]
+		baseWidth = 0.4
+		widthScale = 1.0
+		meanderStrength = 1.2
+		bankNoise = 0.21
+		containmentBerm = true
+		streamDepth = 0.34
+		maxWidth = 16.0
+
+	[appearance.network]
+		growDensity = 0.75
+		minStreamLength = 50
+		lakeMaxArea = 0.0
+		wetnessDryFloor = 0.02
+		lakeMinArea = 1024.0
+		wetnessMultiplier = 1.0
+
+	[appearance.banks]
+		biomeBoostPercent = 4
+		floraRadius = 5
+		vegetation = -1
+		allWaterFlora = -1
+		bankGrassPercent = 20
+		biomeBoostBlacklist = ""
+		underwaterFlora = -1
+		underwaterFloraBiomeBlacklist = ""
+		customBanks = true
+		allWaterBanks = -1
+		underwaterFloraPercent = 15
+
+	[appearance.biomes]
+		rebiomeLakes = 1
+		rebiomeStreams = 1
+
+[behavior]
+	boatsFloatOnFlowingWater = true
+	spillOverWater = true
+	vesselDriftSpeed = 30.0
+	waterMobsIgnoreFlow = true
+	flowVanillaRivers = true
+	itemDriftSpeed = 3.0
+	vanillaWaterFlow = true
+
+	[behavior.otherMods]
+		bakedFluidWhenFlowingFluids = true
+
+#WATER & BOATS -- runtime behaviour of water itself. These affect ALL water in the world, not
+#just this mod's streams, and apply LIVE (no regeneration needed).
+[water]
+	#
+	#When flowing streams collide (right-angle up to head-on) on one level, fuse the spot into a source
+	#block, so converging water backs up and fills basins instead of flickering. Self-limiting (ordinary
+	#flow never converts); will NOT flood flat ground.
+	#  EXPERIMENTAL (default OFF): tick-based, can add lag in very wet areas.  true = on.  false = off.
+	convergeSpills = false
+
+[misc]
+	welcomeMessage = true

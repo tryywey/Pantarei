@@ -1,0 +1,11 @@
+﻿.git/**
+.gitattributes
+.gitignore
+.packwizignore
+options.txt
+servers.dat
+saves/**
+logs/**
+crash-reports/**
+xaero/**
+journeymap/**

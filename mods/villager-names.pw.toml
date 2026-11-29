@@ -1,0 +1,13 @@
+name = "Villager Names"
+filename = "villagernames-1.21.1-8.9.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "320bbb0903cfba836f07ee2dd10ae2df36cfd01a"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9272144
+project-id = 345854

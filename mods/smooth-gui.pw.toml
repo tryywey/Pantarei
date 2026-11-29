@@ -1,0 +1,13 @@
+name = "Smooth Gui"
+filename = "smoothgui-neoforge-2.1.0+mc1.21.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "057986be2462471a855c3216f06e53c5a282448c"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9206443
+project-id = 956789

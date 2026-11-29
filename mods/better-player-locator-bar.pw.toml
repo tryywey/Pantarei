@@ -1,0 +1,13 @@
+name = "Better Player Locator Bar"
+filename = "better-player-locator-bar-1.1.1-fabric+1.21(.1)mc.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "0244d269beb2825ad190f9da9d4fc08581434252"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7152610
+project-id = 1222354

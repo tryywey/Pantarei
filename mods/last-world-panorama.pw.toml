@@ -1,0 +1,13 @@
+name = "Last World Panorama"
+filename = "last-world-panorama-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "1cf2df70ad92a0f5cdb8343f1849a67847d19a1e"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9506786
+project-id = 1643044

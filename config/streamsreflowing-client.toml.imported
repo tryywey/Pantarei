@@ -1,0 +1,12 @@
+[sound]
+	waterAmbience = 1.0
+
+[particles]
+	streamBubbles = 2
+	streamDebris = true
+	streamParticleScanRadius = 256
+	maxStreamParticlesPerTick = 3000
+	particlesOnVanillaWater = true
+
+[misc]
+	loadingNotice = true

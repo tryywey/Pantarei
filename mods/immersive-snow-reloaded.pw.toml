@@ -1,0 +1,13 @@
+name = "Immersive Snow Reloaded"
+filename = "immersive_snow_reloaded-neoforge-1.2.6+1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "a2d05a060edf903640201601ad314f2ed2115ac4"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8564206
+project-id = 1510803

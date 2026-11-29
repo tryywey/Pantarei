@@ -1,0 +1,13 @@
+name = "Armor Hider"
+filename = "armor-hider-neoforge-0.14.6+mc-1.21.0-1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "d356553916c159fe2152be7d5599aaebffcbf0f2"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9347542
+project-id = 1475841

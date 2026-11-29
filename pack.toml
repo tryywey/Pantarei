@@ -1,0 +1,13 @@
+name = "Pantarei"
+author = "tryywey"
+version = "0.5.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "a56b408981c5e8826eb3c50da73a6e56f369ad55dd7bdec5c5fcc8f6e685c007"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.265"

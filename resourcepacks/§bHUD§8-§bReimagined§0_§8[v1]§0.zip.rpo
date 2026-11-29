@@ -1,0 +1,6 @@
+{
+    armorIconStyle: "shield",
+    halfHeartStyle: "reimaginedStyle",
+    reimaginedHotbar: false,
+    reimaginedXpBar: true
+}

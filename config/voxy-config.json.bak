@@ -1,0 +1,16 @@
+{
+  "enabled": true,
+  "enable_rendering": true,
+  "ingest_enabled": true,
+  "section_render_distance": 7.875,
+  "service_threads": 5,
+  "sub_division_size": 64.0,
+  "sky_fog_distance": 15,
+  "fog_intensity": 1.0,
+  "fog_density": 1.0,
+  "adapt_cloud_distance": false,
+  "cloud_distance": 243,
+  "dont_use_sodium_builder_threads": false,
+  "ssao_mode": "auto",
+  "use_environmental_fog": true
+}

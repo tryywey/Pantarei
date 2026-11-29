@@ -1,0 +1,1109 @@
+{
+  "general": {
+    "modEnabled": true,
+    "bloodAmount": 100,
+    "particleBudget": 1500,
+    "menuButton": true,
+    "menuAnimations": true,
+    "sliderSounds": true,
+    "livePreviews": true,
+    "physicsModRagdolls": true,
+    "noBleedDamageTypes": [],
+    "bleedDamageTypes": []
+  },
+  "player": {
+    "playerBleed": true,
+    "clientPlayerBloodColor": 6685443,
+    "otherPlayersBloodColor": 6685443,
+    "colourFromSkins": true,
+    "skinColourAdopted": -1,
+    "clientPlayerBloodKind": "liquid",
+    "skinKindAdopted": ""
+  },
+  "particles": {
+    "hitBurst": true,
+    "deathBurst": true,
+    "lowHealthDrip": true,
+    "particleSize": 210,
+    "particleLifetime": 100,
+    "particleGravity": 100,
+    "particleDrag": 100,
+    "throwSpeed": 100,
+    "throwUp": 100
+  },
+  "surfaces": {
+    "enabled": true,
+    "resolution": 16,
+    "highlightMode": "block",
+    "amount": 100,
+    "opacity": 92,
+    "lifetimeSeconds": 60,
+    "maxTiles": 2048,
+    "renderDistance": 48,
+    "rainWashes": true,
+    "heatDries": true,
+    "wallsAndCeilings": true,
+    "detailedShapes": true,
+    "skipSwayingBlocks": true,
+    "footprints": true,
+    "footprintSteps": 6,
+    "mixing": true,
+    "marbling": 60,
+    "wading": true,
+    "wadeSplash": 100,
+    "wakes": true,
+    "trample": 100,
+    "viewBobSteps": true,
+    "corpsePools": true
+  },
+  "hitBurst": {
+    "burstIntensity": 100,
+    "burstDuration": 100,
+    "burstSpread": 100,
+    "damageCooldown": 100
+  },
+  "deathBurst": {
+    "deathIntensity": 100,
+    "deathSpread": 100
+  },
+  "lowHealth": {
+    "threshold": 50,
+    "dripFrequency": 100,
+    "dripIntensity": 100,
+    "dripDurationSeconds": 15
+  },
+  "audio": {
+    "soundEnabled": true,
+    "soundVolume": 100,
+    "soundPitch": 100,
+    "landingSounds": true,
+    "footstepSounds": true,
+    "hitVolume": 100,
+    "landingVolume": 100,
+    "ledgeDripVolume": 100,
+    "woundDripVolume": 100,
+    "slapVolume": 100,
+    "waterVolume": 100,
+    "heatVolume": 100,
+    "pieceVolume": 100,
+    "footstepVolume": 100,
+    "armorVolume": 100,
+    "tearVolume": 100,
+    "muted": []
+  },
+  "underwater": {
+    "transformToFog": true,
+    "fogLifetime": 100,
+    "fogOpacity": 100,
+    "fogSize": 100,
+    "shaderCloudOpacity": 100
+  },
+  "kinds": {
+    "boneAmount": 100,
+    "boneDustOpacity": 100,
+    "metalAmount": 100,
+    "metalGlint": true,
+    "woodAmount": 100,
+    "resinShare": 35,
+    "emberAmount": 100,
+    "emberSmoke": true,
+    "sparkAmount": 100,
+    "windAmount": 100,
+    "windOpacity": 100,
+    "pieceLifetime": 100,
+    "glow": true,
+    "glowCloudOpacity": 100
+  },
+  "physicsMod": {
+    "bleedSeconds": 8,
+    "drips": 100,
+    "splashes": 100,
+    "spurts": 100,
+    "bloodSupply": 100,
+    "stains": true,
+    "stainSize": 100,
+    "wholeRagdollStains": 35,
+    "smears": true,
+    "smearAmount": 100,
+    "pieces": true
+  },
+  "gore": {
+    "giblets": false,
+    "gibletAmount": 100,
+    "gibletTrails": true
+  },
+  "combat": {
+    "armorSparks": true,
+    "armorShards": true,
+    "armorClank": true,
+    "armorBleed": 50
+  },
+  "mobCoat": {
+    "enabled": false,
+    "amount": 100,
+    "lifetimeSeconds": 45,
+    "runs": true,
+    "drips": true
+  },
+  "directional": {
+    "enabled": true,
+    "share": 65,
+    "weaponFlavour": true,
+    "swordWound": "blade",
+    "axeWound": "axe",
+    "maceWound": "mace",
+    "arrowWound": "arrow",
+    "fistWound": "other",
+    "spearWound": "spear",
+    "itemWounds": {},
+    "entrySpatter": true
+  },
+  "vanillaEntities": {
+    "entities": {
+      "zombie_horse": {
+        "enabled": true,
+        "canDripAtLowHealth": true,
+        "transformToStains": true,
+        "bloodColor": 4854804,
+        "kind": "liquid",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "panda": {
+        "enabled": true,
+        "canDripAtLowHealth": true,
+        "transformToStains": true,
+        "bloodColor": 7999247,
+        "kind": "liquid",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "axolotl": {
+        "enabled": true,
+        "canDripAtLowHealth": true,
+        "transformToStains": true,
+        "bloodColor": 7999247,
+        "kind": "liquid",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "bee": {
+        "enabled": true,
+        "canDripAtLowHealth": true,
+        "transformToStains": true,
+        "bloodColor": 13211162,
+        "kind": "liquid",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "zoglin": {
+        "enabled": true,
+        "canDripAtLowHealth": true,
+        "transformToStains": true,
+        "bloodColor": 4854804,
+        "kind": "liquid",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "mannequin": {
+        "enabled": false,
+        "canDripAtLowHealth": false,
+        "transformToStains": false,
+        "bloodColor": 7999247,
+        "kind": "liquid",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "cow": {
+        "enabled": true,
+        "canDripAtLowHealth": true,
+        "transformToStains": true,
+        "bloodColor": 7999247,
+        "kind": "liquid",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "magma_cube": {
+        "enabled": true,
+        "canDripAtLowHealth": false,
+        "transformToStains": false,
+        "bloodColor": 13849610,
+        "kind": "ember",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "pig": {
+        "enabled": true,
+        "canDripAtLowHealth": true,
+        "transformToStains": true,
+        "bloodColor": 7999247,
+        "kind": "liquid",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "allay": {
+        "enabled": true,
+        "canDripAtLowHealth": false,
+        "transformToStains": false,
+        "bloodColor": 2932720,
+        "kind": "spirit",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "skeleton": {
+        "enabled": true,
+        "canDripAtLowHealth": false,
+        "transformToStains": false,
+        "bloodColor": 13222568,
+        "kind": "bone",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "llama": {
+        "enabled": true,
+        "canDripAtLowHealth": true,
+        "transformToStains": true,
+        "bloodColor": 7999247,
+        "kind": "liquid",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "mule": {
+        "enabled": true,
+        "canDripAtLowHealth": true,
+        "transformToStains": true,
+        "bloodColor": 7999247,
+        "kind": "liquid",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "husk": {
+        "enabled": true,
+        "canDripAtLowHealth": true,
+        "transformToStains": true,
+        "bloodColor": 4854804,
+        "kind": "liquid",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "bat": {
+        "enabled": true,
+        "canDripAtLowHealth": true,
+        "transformToStains": true,
+        "bloodColor": 7999247,
+        "kind": "liquid",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "frog": {
+        "enabled": true,
+        "canDripAtLowHealth": true,
+        "transformToStains": true,
+        "bloodColor": 7999247,
+        "kind": "liquid",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "hoglin": {
+        "enabled": true,
+        "canDripAtLowHealth": true,
+        "transformToStains": true,
+        "bloodColor": 9050650,
+        "kind": "liquid",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "camel": {
+        "enabled": true,
+        "canDripAtLowHealth": true,
+        "transformToStains": true,
+        "bloodColor": 7999247,
+        "kind": "liquid",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "armadillo": {
+        "enabled": true,
+        "canDripAtLowHealth": true,
+        "transformToStains": true,
+        "bloodColor": 7999247,
+        "kind": "liquid",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "rabbit": {
+        "enabled": true,
+        "canDripAtLowHealth": true,
+        "transformToStains": true,
+        "bloodColor": 7999247,
+        "kind": "liquid",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "silverfish": {
+        "enabled": true,
+        "canDripAtLowHealth": true,
+        "transformToStains": true,
+        "bloodColor": 9408384,
+        "kind": "liquid",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "giant": {
+        "enabled": true,
+        "canDripAtLowHealth": true,
+        "transformToStains": true,
+        "bloodColor": 4854804,
+        "kind": "liquid",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "happy_ghast": {
+        "enabled": true,
+        "canDripAtLowHealth": true,
+        "transformToStains": true,
+        "bloodColor": 15908825,
+        "kind": "liquid",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "armor_stand": {
+        "enabled": false,
+        "canDripAtLowHealth": false,
+        "transformToStains": false,
+        "bloodColor": 7999247,
+        "kind": "liquid",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "drowned": {
+        "enabled": true,
+        "canDripAtLowHealth": true,
+        "transformToStains": true,
+        "bloodColor": 4854804,
+        "kind": "liquid",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "creaking": {
+        "enabled": true,
+        "canDripAtLowHealth": false,
+        "transformToStains": true,
+        "bloodColor": 14256948,
+        "kind": "wood",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "dolphin": {
+        "enabled": true,
+        "canDripAtLowHealth": true,
+        "transformToStains": true,
+        "bloodColor": 7999247,
+        "kind": "liquid",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "stray": {
+        "enabled": true,
+        "canDripAtLowHealth": false,
+        "transformToStains": false,
+        "bloodColor": 13222568,
+        "kind": "bone",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "shulker": {
+        "enabled": true,
+        "canDripAtLowHealth": true,
+        "transformToStains": true,
+        "bloodColor": 9058976,
+        "kind": "liquid",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "turtle": {
+        "enabled": true,
+        "canDripAtLowHealth": true,
+        "transformToStains": true,
+        "bloodColor": 7999247,
+        "kind": "liquid",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "wither_skeleton": {
+        "enabled": true,
+        "canDripAtLowHealth": false,
+        "transformToStains": false,
+        "bloodColor": 4012602,
+        "kind": "bone",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "vex": {
+        "enabled": true,
+        "canDripAtLowHealth": false,
+        "transformToStains": false,
+        "bloodColor": 10467036,
+        "kind": "spirit",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "salmon": {
+        "enabled": true,
+        "canDripAtLowHealth": true,
+        "transformToStains": true,
+        "bloodColor": 7999247,
+        "kind": "liquid",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "wandering_trader": {
+        "enabled": true,
+        "canDripAtLowHealth": true,
+        "transformToStains": true,
+        "bloodColor": 7999247,
+        "kind": "liquid",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "piglin_brute": {
+        "enabled": true,
+        "canDripAtLowHealth": true,
+        "transformToStains": true,
+        "bloodColor": 9050650,
+        "kind": "liquid",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "breeze": {
+        "enabled": true,
+        "canDripAtLowHealth": false,
+        "transformToStains": false,
+        "bloodColor": 13167858,
+        "kind": "wind",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "goat": {
+        "enabled": true,
+        "canDripAtLowHealth": true,
+        "transformToStains": true,
+        "bloodColor": 7999247,
+        "kind": "liquid",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "nautilus": {
+        "enabled": true,
+        "canDripAtLowHealth": true,
+        "transformToStains": true,
+        "bloodColor": 1982330,
+        "kind": "liquid",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "ocelot": {
+        "enabled": true,
+        "canDripAtLowHealth": true,
+        "transformToStains": true,
+        "bloodColor": 7999247,
+        "kind": "liquid",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "killer_bunny": {
+        "enabled": true,
+        "canDripAtLowHealth": true,
+        "transformToStains": true,
+        "bloodColor": 7999247,
+        "kind": "liquid",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "horse": {
+        "enabled": true,
+        "canDripAtLowHealth": true,
+        "transformToStains": true,
+        "bloodColor": 7999247,
+        "kind": "liquid",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "vindicator": {
+        "enabled": true,
+        "canDripAtLowHealth": true,
+        "transformToStains": true,
+        "bloodColor": 7999247,
+        "kind": "liquid",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "phantom": {
+        "enabled": true,
+        "canDripAtLowHealth": true,
+        "transformToStains": true,
+        "bloodColor": 2766432,
+        "kind": "liquid",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "ender_dragon": {
+        "enabled": true,
+        "canDripAtLowHealth": true,
+        "transformToStains": true,
+        "bloodColor": 8004262,
+        "kind": "liquid",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "sulfur_cube": {
+        "enabled": true,
+        "canDripAtLowHealth": false,
+        "transformToStains": true,
+        "bloodColor": 14211466,
+        "kind": "liquid",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "evoker": {
+        "enabled": true,
+        "canDripAtLowHealth": true,
+        "transformToStains": true,
+        "bloodColor": 7999247,
+        "kind": "liquid",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "mooshroom": {
+        "enabled": true,
+        "canDripAtLowHealth": true,
+        "transformToStains": true,
+        "bloodColor": 7999247,
+        "kind": "liquid",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "warden": {
+        "enabled": true,
+        "canDripAtLowHealth": true,
+        "transformToStains": true,
+        "bloodColor": 1002328,
+        "kind": "liquid",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "glow_squid": {
+        "enabled": true,
+        "canDripAtLowHealth": true,
+        "transformToStains": true,
+        "bloodColor": 3125150,
+        "kind": "liquid",
+        "glows": true,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "squid": {
+        "enabled": true,
+        "canDripAtLowHealth": true,
+        "transformToStains": true,
+        "bloodColor": 1054760,
+        "kind": "liquid",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "parrot": {
+        "enabled": true,
+        "canDripAtLowHealth": true,
+        "transformToStains": true,
+        "bloodColor": 7999247,
+        "kind": "liquid",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "creeper": {
+        "enabled": true,
+        "canDripAtLowHealth": true,
+        "transformToStains": true,
+        "bloodColor": 3107614,
+        "kind": "liquid",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "enderman": {
+        "enabled": true,
+        "canDripAtLowHealth": true,
+        "transformToStains": true,
+        "bloodColor": 6167682,
+        "kind": "liquid",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "copper_golem": {
+        "enabled": true,
+        "canDripAtLowHealth": false,
+        "transformToStains": false,
+        "bloodColor": 12088115,
+        "kind": "metal",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "tadpole": {
+        "enabled": true,
+        "canDripAtLowHealth": true,
+        "transformToStains": true,
+        "bloodColor": 7999247,
+        "kind": "liquid",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "chicken": {
+        "enabled": true,
+        "canDripAtLowHealth": true,
+        "transformToStains": true,
+        "bloodColor": 7999247,
+        "kind": "liquid",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "sniffer": {
+        "enabled": true,
+        "canDripAtLowHealth": true,
+        "transformToStains": true,
+        "bloodColor": 7999247,
+        "kind": "liquid",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "ravager": {
+        "enabled": true,
+        "canDripAtLowHealth": true,
+        "transformToStains": true,
+        "bloodColor": 7999247,
+        "kind": "liquid",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "trader_llama": {
+        "enabled": true,
+        "canDripAtLowHealth": true,
+        "transformToStains": true,
+        "bloodColor": 7999247,
+        "kind": "liquid",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "donkey": {
+        "enabled": true,
+        "canDripAtLowHealth": true,
+        "transformToStains": true,
+        "bloodColor": 7999247,
+        "kind": "liquid",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "bogged": {
+        "enabled": true,
+        "canDripAtLowHealth": false,
+        "transformToStains": false,
+        "bloodColor": 13222568,
+        "kind": "bone",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "fox": {
+        "enabled": true,
+        "canDripAtLowHealth": true,
+        "transformToStains": true,
+        "bloodColor": 7999247,
+        "kind": "liquid",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "tropical_fish": {
+        "enabled": true,
+        "canDripAtLowHealth": true,
+        "transformToStains": true,
+        "bloodColor": 7999247,
+        "kind": "liquid",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "camel_husk": {
+        "enabled": true,
+        "canDripAtLowHealth": true,
+        "transformToStains": true,
+        "bloodColor": 4854804,
+        "kind": "liquid",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "slime": {
+        "enabled": true,
+        "canDripAtLowHealth": false,
+        "transformToStains": true,
+        "bloodColor": 8376142,
+        "kind": "liquid",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "parched": {
+        "enabled": true,
+        "canDripAtLowHealth": false,
+        "transformToStains": false,
+        "bloodColor": 10521710,
+        "kind": "bone",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "pillager": {
+        "enabled": true,
+        "canDripAtLowHealth": true,
+        "transformToStains": true,
+        "bloodColor": 7999247,
+        "kind": "liquid",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "iron_golem": {
+        "enabled": true,
+        "canDripAtLowHealth": false,
+        "transformToStains": false,
+        "bloodColor": 13223873,
+        "kind": "metal",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "zombified_piglin": {
+        "enabled": true,
+        "canDripAtLowHealth": true,
+        "transformToStains": true,
+        "bloodColor": 4854804,
+        "kind": "liquid",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "blaze": {
+        "enabled": true,
+        "canDripAtLowHealth": false,
+        "transformToStains": false,
+        "bloodColor": 16098851,
+        "kind": "ember",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "piglin": {
+        "enabled": true,
+        "canDripAtLowHealth": true,
+        "transformToStains": true,
+        "bloodColor": 9050650,
+        "kind": "liquid",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "endermite": {
+        "enabled": true,
+        "canDripAtLowHealth": true,
+        "transformToStains": true,
+        "bloodColor": 6167682,
+        "kind": "liquid",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "cat": {
+        "enabled": true,
+        "canDripAtLowHealth": true,
+        "transformToStains": true,
+        "bloodColor": 7999247,
+        "kind": "liquid",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "zombie": {
+        "enabled": true,
+        "canDripAtLowHealth": true,
+        "transformToStains": true,
+        "bloodColor": 4854804,
+        "kind": "liquid",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "guardian": {
+        "enabled": true,
+        "canDripAtLowHealth": true,
+        "transformToStains": true,
+        "bloodColor": 3047302,
+        "kind": "liquid",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "ghast": {
+        "enabled": true,
+        "canDripAtLowHealth": true,
+        "transformToStains": true,
+        "bloodColor": 13224409,
+        "kind": "liquid",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "sheep": {
+        "enabled": true,
+        "canDripAtLowHealth": true,
+        "transformToStains": true,
+        "bloodColor": 7999247,
+        "kind": "liquid",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "pufferfish": {
+        "enabled": true,
+        "canDripAtLowHealth": true,
+        "transformToStains": true,
+        "bloodColor": 7999247,
+        "kind": "liquid",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "illusioner": {
+        "enabled": true,
+        "canDripAtLowHealth": true,
+        "transformToStains": true,
+        "bloodColor": 7999247,
+        "kind": "liquid",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "creaking_transient": {
+        "enabled": true,
+        "canDripAtLowHealth": false,
+        "transformToStains": true,
+        "bloodColor": 14256948,
+        "kind": "wood",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "wolf": {
+        "enabled": true,
+        "canDripAtLowHealth": true,
+        "transformToStains": true,
+        "bloodColor": 7999247,
+        "kind": "liquid",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "villager": {
+        "enabled": true,
+        "canDripAtLowHealth": true,
+        "transformToStains": true,
+        "bloodColor": 7999247,
+        "kind": "liquid",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "zombie_nautilus": {
+        "enabled": true,
+        "canDripAtLowHealth": true,
+        "transformToStains": true,
+        "bloodColor": 4854804,
+        "kind": "liquid",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "skeleton_horse": {
+        "enabled": true,
+        "canDripAtLowHealth": false,
+        "transformToStains": false,
+        "bloodColor": 13222568,
+        "kind": "bone",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "zombie_villager": {
+        "enabled": true,
+        "canDripAtLowHealth": true,
+        "transformToStains": true,
+        "bloodColor": 4854804,
+        "kind": "liquid",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "elder_guardian": {
+        "enabled": true,
+        "canDripAtLowHealth": true,
+        "transformToStains": true,
+        "bloodColor": 3047302,
+        "kind": "liquid",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "strider": {
+        "enabled": true,
+        "canDripAtLowHealth": true,
+        "transformToStains": true,
+        "bloodColor": 13187610,
+        "kind": "liquid",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "polar_bear": {
+        "enabled": true,
+        "canDripAtLowHealth": true,
+        "transformToStains": true,
+        "bloodColor": 7999247,
+        "kind": "liquid",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "cave_spider": {
+        "enabled": true,
+        "canDripAtLowHealth": true,
+        "transformToStains": true,
+        "bloodColor": 3897898,
+        "kind": "liquid",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "snow_golem": {
+        "enabled": true,
+        "canDripAtLowHealth": false,
+        "transformToStains": true,
+        "bloodColor": 15594746,
+        "kind": "powder",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "cod": {
+        "enabled": true,
+        "canDripAtLowHealth": true,
+        "transformToStains": true,
+        "bloodColor": 7999247,
+        "kind": "liquid",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "witch": {
+        "enabled": true,
+        "canDripAtLowHealth": true,
+        "transformToStains": true,
+        "bloodColor": 7999247,
+        "kind": "liquid",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "wither": {
+        "enabled": true,
+        "canDripAtLowHealth": false,
+        "transformToStains": false,
+        "bloodColor": 1971750,
+        "kind": "bone",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      },
+      "spider": {
+        "enabled": true,
+        "canDripAtLowHealth": true,
+        "transformToStains": true,
+        "bloodColor": 3897898,
+        "kind": "liquid",
+        "glows": false,
+        "armor": "auto",
+        "giblets": "auto"
+      }
+    },
+    "version": 5
+  },
+  "moddedEntities": {
+    "customEntities": {}
+  }
+}

@@ -1,0 +1,13 @@
+name = "LibJF"
+filename = "libjf-3.17.7-forge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "0c7fb65f2e0d2c9e9888381df31e191d6a0e39f5"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9855414
+project-id = 482600

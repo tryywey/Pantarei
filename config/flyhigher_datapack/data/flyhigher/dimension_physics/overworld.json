@@ -1,0 +1,32 @@
+{
+  "dimension": "minecraft:overworld",
+  "priority": 2000,
+  "base_pressure": 1.0,
+  "pressure_function": [
+    {
+      "altitude": -64.0,
+      "value": 1.25,
+      "slope": -0.001969
+    },
+    {
+      "altitude": 63.0,
+      "value": 1.00,
+      "slope": -0.007018
+    },
+    {
+      "altitude": 120.0,
+      "value": 0.60,
+      "slope": -0.002083
+    },
+    {
+      "altitude": 312.0,
+      "value": 0.20,
+      "slope": -0.000792
+    },
+    {
+      "altitude": 552.0,
+      "value": 0.01,
+      "slope": 0.000000
+    }
+  ]
+}

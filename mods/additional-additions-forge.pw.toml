@@ -1,0 +1,13 @@
+name = "Additional Additions for NeoForge: Vanilla+ QoL, Sniffers, Music, Food"
+filename = "additionaladditions-neoforge-10.0.6.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "d3d421f8c6589dc2ee6c5d1f0db8adfa83cd3c75"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8771647
+project-id = 582387

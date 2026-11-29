@@ -1,0 +1,25 @@
+{
+  "pressureMultiplier": 1.0,
+  "nodes": [
+    {
+      "altitude": -64.0,
+      "basePressure": 1.25
+    },
+    {
+      "altitude": 63.0,
+      "basePressure": 1.0
+    },
+    {
+      "altitude": 120.0,
+      "basePressure": 0.6
+    },
+    {
+      "altitude": 312.0,
+      "basePressure": 0.2
+    },
+    {
+      "altitude": 552.0,
+      "basePressure": 0.01
+    }
+  ]
+}

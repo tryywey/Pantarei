@@ -1,0 +1,41 @@
+[
+  {
+    "user": {
+      "type": "player",
+      "name": "Ryannah",
+      "uniqueId": "7466991a-67dc-4218-ac19-41cd5748b71a"
+    },
+    "time": 1783170878398,
+    "type": "Profiler",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/RAKbpVjh2t"
+    }
+  },
+  {
+    "user": {
+      "type": "player",
+      "name": "Ryannah",
+      "uniqueId": "7466991a-67dc-4218-ac19-41cd5748b71a"
+    },
+    "time": 1782732084748,
+    "type": "Profiler",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/tkrgzanM0p"
+    }
+  },
+  {
+    "user": {
+      "type": "player",
+      "name": "Ryannah",
+      "uniqueId": "7466991a-67dc-4218-ac19-41cd5748b71a"
+    },
+    "time": 1782709144500,
+    "type": "Profiler",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/A7i6Qq6ZMS"
+    }
+  }
+]

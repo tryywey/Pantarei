@@ -1,0 +1,13 @@
+name = "Astrocraft: Lite"
+filename = "astrocraft_lite-neoforge-1.21-1.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "3027bed27950fc69aba746d9ef79adddabc61cd1"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8360017
+project-id = 1593808

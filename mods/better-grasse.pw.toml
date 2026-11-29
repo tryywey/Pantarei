@@ -1,0 +1,13 @@
+name = "Better Grasse"
+filename = "grassiergrass-neoforge-1.4.5+mc1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "679fa7d59ef34fc9a28534d6d9f2b227c9033719"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9006878
+project-id = 1717441

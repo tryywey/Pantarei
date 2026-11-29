@@ -1,0 +1,13 @@
+name = "Create: package tooltip"
+filename = "create_package_tooltip-1.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "0a3218543f0e7933183665b98f24b5141fe4e079"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8107989
+project-id = 1543097

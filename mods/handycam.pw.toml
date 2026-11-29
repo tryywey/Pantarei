@@ -1,0 +1,13 @@
+name = "Handycam"
+filename = "handycam-2.1.0-beta+1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "9ec1f14a7f89b41092bf15cdca1900ced1e06f7c"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9209566
+project-id = 1588734
