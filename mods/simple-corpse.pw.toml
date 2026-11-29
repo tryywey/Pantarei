@@ -1,0 +1,13 @@
+name = "Simple Corpse"
+filename = "simplecorpse-1.21.1-1.9.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "4882e72f53f5bbf49ecc4628ad2eb5324dacead8"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9884335
+project-id = 1096099
