@@ -380,16 +380,6 @@
         "armor": "auto",
         "giblets": "auto"
       },
-      "happy_ghast": {
-        "enabled": true,
-        "canDripAtLowHealth": true,
-        "transformToStains": true,
-        "bloodColor": 15908825,
-        "kind": "liquid",
-        "glows": false,
-        "armor": "auto",
-        "giblets": "auto"
-      },
       "armor_stand": {
         "enabled": false,
         "canDripAtLowHealth": false,
@@ -406,16 +396,6 @@
         "transformToStains": true,
         "bloodColor": 4854804,
         "kind": "liquid",
-        "glows": false,
-        "armor": "auto",
-        "giblets": "auto"
-      },
-      "creaking": {
-        "enabled": true,
-        "canDripAtLowHealth": false,
-        "transformToStains": true,
-        "bloodColor": 14256948,
-        "kind": "wood",
         "glows": false,
         "armor": "auto",
         "giblets": "auto"
@@ -530,27 +510,7 @@
         "armor": "auto",
         "giblets": "auto"
       },
-      "nautilus": {
-        "enabled": true,
-        "canDripAtLowHealth": true,
-        "transformToStains": true,
-        "bloodColor": 1982330,
-        "kind": "liquid",
-        "glows": false,
-        "armor": "auto",
-        "giblets": "auto"
-      },
       "ocelot": {
-        "enabled": true,
-        "canDripAtLowHealth": true,
-        "transformToStains": true,
-        "bloodColor": 7999247,
-        "kind": "liquid",
-        "glows": false,
-        "armor": "auto",
-        "giblets": "auto"
-      },
-      "killer_bunny": {
         "enabled": true,
         "canDripAtLowHealth": true,
         "transformToStains": true,
@@ -595,16 +555,6 @@
         "canDripAtLowHealth": true,
         "transformToStains": true,
         "bloodColor": 8004262,
-        "kind": "liquid",
-        "glows": false,
-        "armor": "auto",
-        "giblets": "auto"
-      },
-      "sulfur_cube": {
-        "enabled": true,
-        "canDripAtLowHealth": false,
-        "transformToStains": true,
-        "bloodColor": 14211466,
         "kind": "liquid",
         "glows": false,
         "armor": "auto",
@@ -686,16 +636,6 @@
         "transformToStains": true,
         "bloodColor": 6167682,
         "kind": "liquid",
-        "glows": false,
-        "armor": "auto",
-        "giblets": "auto"
-      },
-      "copper_golem": {
-        "enabled": true,
-        "canDripAtLowHealth": false,
-        "transformToStains": false,
-        "bloodColor": 12088115,
-        "kind": "metal",
         "glows": false,
         "armor": "auto",
         "giblets": "auto"
@@ -790,32 +730,12 @@
         "armor": "auto",
         "giblets": "auto"
       },
-      "camel_husk": {
-        "enabled": true,
-        "canDripAtLowHealth": true,
-        "transformToStains": true,
-        "bloodColor": 4854804,
-        "kind": "liquid",
-        "glows": false,
-        "armor": "auto",
-        "giblets": "auto"
-      },
       "slime": {
         "enabled": true,
         "canDripAtLowHealth": false,
         "transformToStains": true,
         "bloodColor": 8376142,
         "kind": "liquid",
-        "glows": false,
-        "armor": "auto",
-        "giblets": "auto"
-      },
-      "parched": {
-        "enabled": true,
-        "canDripAtLowHealth": false,
-        "transformToStains": false,
-        "bloodColor": 10521710,
-        "kind": "bone",
         "glows": false,
         "armor": "auto",
         "giblets": "auto"
@@ -950,16 +870,6 @@
         "armor": "auto",
         "giblets": "auto"
       },
-      "creaking_transient": {
-        "enabled": true,
-        "canDripAtLowHealth": false,
-        "transformToStains": true,
-        "bloodColor": 14256948,
-        "kind": "wood",
-        "glows": false,
-        "armor": "auto",
-        "giblets": "auto"
-      },
       "wolf": {
         "enabled": true,
         "canDripAtLowHealth": true,
@@ -975,16 +885,6 @@
         "canDripAtLowHealth": true,
         "transformToStains": true,
         "bloodColor": 7999247,
-        "kind": "liquid",
-        "glows": false,
-        "armor": "auto",
-        "giblets": "auto"
-      },
-      "zombie_nautilus": {
-        "enabled": true,
-        "canDripAtLowHealth": true,
-        "transformToStains": true,
-        "bloodColor": 4854804,
         "kind": "liquid",
         "glows": false,
         "armor": "auto",

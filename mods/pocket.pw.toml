@@ -1,0 +1,13 @@
+name = "Create: Pocket Sized"
+filename = "pocket-0.32.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c73d0b5706ec660a643983104935cbb852fb11b5"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9745097
+project-id = 1672138

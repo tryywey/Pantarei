@@ -61,6 +61,10 @@
         "create:goggles": {
           "displayName": "Engineer\u0027s Goggles",
           "shouldIgnore": false
+        },
+        "minecraft:shulker_shell": {
+          "displayName": "Shulker Shell",
+          "shouldIgnore": false
         }
       },
       "CHEST": {
@@ -305,89 +309,13 @@
         "minecraft:charcoal": {
           "displayName": "Charcoal",
           "shouldIgnore": false
+        },
+        "minecraft:firework_rocket": {
+          "displayName": "Firework Rocket",
+          "shouldIgnore": false
         }
       },
       "MAINHAND": {
-        "create:andesite_casing": {
-          "displayName": "Andesite Casing",
-          "shouldIgnore": false
-        },
-        "minecraft:acacia_sapling": {
-          "displayName": "Acacia Sapling",
-          "shouldIgnore": false
-        },
-        "regions_unexplored:socotra_sapling": {
-          "displayName": "Socotra Sapling",
-          "shouldIgnore": false
-        },
-        "regions_unexplored:socotra_planks": {
-          "displayName": "Socotra Planks",
-          "shouldIgnore": false
-        },
-        "regions_unexplored:socotra_boat": {
-          "displayName": "Socotra Boat",
-          "shouldIgnore": false
-        },
-        "chipped:polished_tuff": {
-          "displayName": "Polished Tuff",
-          "shouldIgnore": false
-        },
-        "minecraft:fire_charge": {
-          "displayName": "Fire Charge",
-          "shouldIgnore": false
-        },
-        "minecraft:birch_sapling": {
-          "displayName": "Birch Sapling",
-          "shouldIgnore": false
-        },
-        "supplementaries:ash": {
-          "displayName": "Ash",
-          "shouldIgnore": false
-        },
-        "minecraft:bee_nest": {
-          "displayName": "Bee Nest",
-          "shouldIgnore": false
-        },
-        "regions_unexplored:silt_grass_block": {
-          "displayName": "Silt Grass Block",
-          "shouldIgnore": false
-        },
-        "minecraft:pointed_dripstone": {
-          "displayName": "Pointed Dripstone",
-          "shouldIgnore": false
-        },
-        "minecraft:elytra": {
-          "displayName": "Elytra",
-          "shouldIgnore": false
-        },
-        "minecraft:moss_block": {
-          "displayName": "Moss Block",
-          "shouldIgnore": false
-        },
-        "regions_unexplored:mossy_stone": {
-          "displayName": "Mossy Stone",
-          "shouldIgnore": false
-        },
-        "minecraft:diamond_shovel": {
-          "displayName": "Diamond Shovel",
-          "shouldIgnore": false
-        },
-        "create:wrench": {
-          "displayName": "Wrench",
-          "shouldIgnore": false
-        },
-        "create:polished_rose_quartz": {
-          "displayName": "Polished Rose Quartz",
-          "shouldIgnore": false
-        },
-        "create:encased_chain_drive": {
-          "displayName": "Encased Chain Drive",
-          "shouldIgnore": false
-        },
-        "create:basin": {
-          "displayName": "Basin",
-          "shouldIgnore": false
-        },
         "create:iron_sheet": {
           "displayName": "Iron Sheet",
           "shouldIgnore": false
@@ -2354,6 +2282,86 @@
         },
         "minecraft:redstone_block": {
           "displayName": "Block of Redstone",
+          "shouldIgnore": false
+        },
+        "minecraft:oak_log": {
+          "displayName": "Oak Log",
+          "shouldIgnore": false
+        },
+        "minecraft:oak_planks": {
+          "displayName": "Oak Planks",
+          "shouldIgnore": false
+        },
+        "minecraft:crafting_table": {
+          "displayName": "Crafting Table",
+          "shouldIgnore": false
+        },
+        "minecraft:oak_sapling": {
+          "displayName": "Oak Sapling",
+          "shouldIgnore": false
+        },
+        "minecraft:stick": {
+          "displayName": "Stick",
+          "shouldIgnore": false
+        },
+        "minecraft:mutton": {
+          "displayName": "Raw Mutton",
+          "shouldIgnore": false
+        },
+        "minecraft:end_portal_frame": {
+          "displayName": "End Portal Frame",
+          "shouldIgnore": false
+        },
+        "minecraft:ender_eye": {
+          "displayName": "Eye of Ender",
+          "shouldIgnore": false
+        },
+        "the_beyond:guster": {
+          "displayName": "Guster",
+          "shouldIgnore": false
+        },
+        "minecraft:diamond_sword": {
+          "displayName": "Diamond Sword",
+          "shouldIgnore": false
+        },
+        "minecraft:ender_pearl": {
+          "displayName": "Ender Pearl",
+          "shouldIgnore": false
+        },
+        "the_beyond:auroracite": {
+          "displayName": "Auroracite",
+          "shouldIgnore": false
+        },
+        "minecraft:chorus_fruit": {
+          "displayName": "Chorus Fruit",
+          "shouldIgnore": false
+        },
+        "the_beyond:zymote": {
+          "displayName": "Zymote",
+          "shouldIgnore": false
+        },
+        "terrain_slabs:endstone_slab": {
+          "displayName": "End Stone Slab",
+          "shouldIgnore": false
+        },
+        "the_beyond:gauss_vent": {
+          "displayName": "Gauss Vent",
+          "shouldIgnore": false
+        },
+        "the_beyond:pearl": {
+          "displayName": "Pearl",
+          "shouldIgnore": false
+        },
+        "minecraft:potion": {
+          "displayName": "Potion of Healing",
+          "shouldIgnore": false
+        },
+        "minecraft:shulker_shell": {
+          "displayName": "Shulker Shell",
+          "shouldIgnore": false
+        },
+        "minecraft:firework_rocket": {
+          "displayName": "Firework Rocket",
           "shouldIgnore": false
         }
       }

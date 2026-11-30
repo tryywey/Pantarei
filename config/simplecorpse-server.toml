@@ -1,0 +1,17 @@
+#Hold right click on a corpse to pick it up and drag it around with physics. Once it comes to rest it becomes a corpse block again.
+corpsePhysics = true
+#Only the owner is allowed to break or retrieve the corpse.
+ownerOnlyLooting = false
+#A message will be sent to the player containing their death location as soon as they die.
+corpseLocationChatMessage = true
+#Shift right clicking a corpse will instantly remove it and give you whatever items you can hold and drop the rest at your feet.
+shiftClickToCollect = true
+#If shift click to collect is enabled this will put the items in the original slots assuming they are available.
+restoreOriginalSlots = true
+#What a corpse does with the XP of the player who died. Don't Store: it isn't saved, and drops as in vanilla. Capped: it's saved, capped at vanilla's 100. Uncapped: it's saved, following vanilla's formula but without the arbitrary 100 XP cap. Store All: all of the player's XP is saved, 1:1.
+#Allowed Values: DONT_STORE, CAPPED, UNCAPPED, STORE_ALL
+xpHandling = "UNCAPPED"
+#Creates a corpse when you die in lava. Prevents physics corpses from burning in lava.
+protectLavaDeaths = true
+#Creates a corpse when you die in the void. Prevents physics corpses from falling out of the world.
+protectVoidDeaths = true

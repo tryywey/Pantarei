@@ -122,7 +122,10 @@
     "com.beash.atmospherics.screen.AirHazeScreen": true,
     "com.beash.atmospherics.screen.BiomeListScreen": true,
     "com.beash.atmospherics.screen.FogConfigScreen$BulkApplyScreen": true,
-    "com.beash.atmospherics.screen.CelestialMenuScreen": true
+    "com.beash.atmospherics.screen.CelestialMenuScreen": true,
+    "dev.dyslexic.cinematic.client.SceneScreen": true,
+    "punchymoves.client.tutorial.TutorialScreen": true,
+    "punchymoves.client.emote.EmoteWheelScreen": true
   },
   "hideBackground": {
     "com.simibubi.create.content.schematics.client.SchematicPromptScreen": true,

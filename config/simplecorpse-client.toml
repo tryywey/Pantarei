@@ -1,0 +1,4 @@
+#Your corpses are drawn wearing the gear you died in: your armor and curios, each slot shown or hidden as you have it in Curios and Cosmetic Armor. Everyone sees all your corpses the way you have this set now.
+showGear = true
+#While you're dead, the camera looks at your corpse from behind, like third person view, following it as it falls. Only when your corpse is a physics ragdoll, which needs the server's Corpse Physics on.
+deathCamera = true

@@ -1,0 +1,13 @@
+name = "Quality Equipment"
+filename = "quality_equipment-2.0-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "68f42589ede5b0d9062fba94e358136cfc873617"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7323970
+project-id = 667174
