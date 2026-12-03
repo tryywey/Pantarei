@@ -5,9 +5,8 @@ side = "both"
 [download]
 hash-format = "sha1"
 hash = "ebd55d4a790628bc00c241c69756537217246479"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/PLAGcSFJ/versions/HVllSdtX/ParticleEffects-1.6.0%2B1.21.1%2Bneoforge.jar"
 
-[update]
-[update.curseforge]
-file-id = 8948428
-project-id = 1120746
+[update.modrinth]
+mod-id = "PLAGcSFJ"
+version = "HVllSdtX"

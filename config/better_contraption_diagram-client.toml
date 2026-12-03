@@ -38,3 +38,7 @@ comViewType = "F3_OR_HITBOX"
 maxDiagramDataStoredPreLevel = 1000
 #Show warning(only once) when using grid mode when enabled Enhanced Diagrams 
 showWargingWhenGrid = true
+#color of target center of mass
+# Default: 7967404
+# Range: > 0
+balanceCenterColor = 7967404

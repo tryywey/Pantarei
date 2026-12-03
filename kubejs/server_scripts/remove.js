@@ -1,11 +1,16 @@
-ServerEvents.recipes(event => {
-    // Xóa theo ID (chính xác)
-    event.remove({ id: 'waterframes:frame' });
-    event.remove({ id: 'waterframes:tv' });
-    event.remove({ id: 'waterframes:tv_box' });
-    event.remove({ id: 'waterframes:big_tv' });
+const REMOVED_ITEMS = [
+  'create_sa:andesite_jetpack_chestplate',
+  'create_sa:copper_jetpack_chestplate'
+]
 
-    // KHÔNG dùng event.remove({ type: 'waterframes:projector' }) 
-    // vì 'type' ở đây là loại công thức (ví dụ 'minecraft:crafting_shaped') chứ không phải tên item.
-    // Nếu muốn xóa projector, hãy dùng output hoặc id như trên.
-});
+ServerEvents.recipes(event => {
+  REMOVED_ITEMS.forEach(id => {
+    event.remove({ output: id })
+  })
+})
+
+ServerEvents.tags('item', event => {
+  REMOVED_ITEMS.forEach(id => {
+    event.removeAllTagsFrom(id)
+  })
+})

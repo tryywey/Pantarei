@@ -1,8 +1,7 @@
-﻿.DS_Store
+.DS_Store
 Thumbs.db
 desktop.ini
 mods/.index/**
-options.txt
 servers.dat
 saves/**
 logs/**
@@ -13,6 +12,12 @@ CustomSkinLoader/caches/**
 CustomSkinLoader/*.log
 CustomSkinLoader/CustomSkinAPIPlus-ClientID
 
-sync.ps1
 
-sync.ps1
+dist/
+.build/
+*.bak
+*.bak.*
+*.backup
+*.log
+**/cache/
+**/caches/

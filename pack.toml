@@ -1,12 +1,12 @@
 name = "Pantarei"
 author = "tryywey"
-version = "0.5.0"
+version = "0.5.1"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "4bf3d55c50fc3ea6031950cb81284bd6d08d6767ac57aa19ed41257168339422"
+hash = "73233303557670ec601bf370164f493a69f5509e6d174b472eebd2c7c4fd086b"
 
 [versions]
 minecraft = "1.21.1"

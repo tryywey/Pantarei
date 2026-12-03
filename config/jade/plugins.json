@@ -79,13 +79,15 @@
     "block_properties": false,
     "mod_name": true
   },
-  "quality_food": {
-    "quality": true
-  },
-  "corpse": {
-    "corpse": true
+  "createthrusters": {
+    "smart_battery_energy": true,
+    "thruster_resources": true
   },
   "balm": {
     "jade": true
+  },
+  "pocket": {
+    "case_name": true,
+    "dummy_host": true
   }
 }

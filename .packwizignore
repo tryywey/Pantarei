@@ -1,8 +1,7 @@
-﻿.git/**
+.git/**
 .gitattributes
 .gitignore
 .packwizignore
-options.txt
 servers.dat
 saves/**
 logs/**
@@ -11,3 +10,24 @@ xaero/**
 journeymap/**
 
 sync.ps1
+build-installer.ps1
+personal-configs.json
+download-policy.json
+README.md
+tests/**
+dist/**
+.build/**
+*.bak
+*.backup
+*.log
+**/*.bak
+**/*.bak.*
+**/*.backup
+**/*.log
+**/cache/**
+**/caches/**
+config/sodium-fingerprint.json
+config/BetterPlayerLocatorBar/players.json
+config/last-world-panorama/**
+config/last-world-panorama.json
+config/juxtui/panoramas/**

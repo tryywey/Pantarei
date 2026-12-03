@@ -1,0 +1,12 @@
+name = "Ragdoll Push"
+filename = "ragdollpushmod-1.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "ceca68d267456295fc693ef59b94e31cd5b9be3d"
+url = "https://cdn.modrinth.com/data/Iyfqcjwd/versions/3qvK5kxU/ragdollpushmod-1.1.jar"
+
+[update.modrinth]
+mod-id = "Iyfqcjwd"
+version = "3qvK5kxU"

@@ -53,7 +53,12 @@
     "create_aeronautics_toolgun:survival_structure_tool",
     "create_aeronautics_toolgun:creative_magnetic_gun",
     "create_aeronautics_toolgun:magnetic_gun",
-    "create:linked_controller"
+    "create:linked_controller",
+    "pocket:compression_gun",
+    "pocket:pearlescent_compression_gun",
+    "pocket:creative_shrink_ray",
+    "pocket:glue_gun",
+    "create:potato_cannon"
   ],
   "blacklistApplyDualHanded": {
     "sable_schematic_api:camera": true,
@@ -73,7 +78,12 @@
     "create_aeronautics_toolgun:survival_structure_tool": false,
     "create_aeronautics_toolgun:creative_magnetic_gun": false,
     "create_aeronautics_toolgun:magnetic_gun": false,
-    "create:linked_controller": false
+    "create:linked_controller": false,
+    "pocket:compression_gun": false,
+    "pocket:pearlescent_compression_gun": false,
+    "pocket:creative_shrink_ray": false,
+    "pocket:glue_gun": false,
+    "create:potato_cannon": false
   },
   "animationPackSelections": {},
   "animationPackTypeSelections": {},

@@ -5,9 +5,8 @@ side = "both"
 [download]
 hash-format = "sha1"
 hash = "71bd6de2b01441d92be1e109879b76b7750bd787"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/JIEwmDVI/versions/f3SxKzof/PresenceFootsteps-1.21.1-1.12.0-beta.1-1.21NeoForge.jar"
 
-[update]
-[update.curseforge]
-file-id = 7252696
-project-id = 1390302
+[update.modrinth]
+mod-id = "JIEwmDVI"
+version = "f3SxKzof"

@@ -1,0 +1,10 @@
+{
+  "speed": {
+    "max": 13.5,
+    "calculation": "HORIZONTAL"
+  },
+  "rocket": {
+    "strength": 0.5,
+    "duration": 1.0
+  }
+}

@@ -5,9 +5,8 @@ side = "both"
 [download]
 hash-format = "sha1"
 hash = "60fd4e9695b4cc3055ef728dc1023f0a335cfc32"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/6awFMFjR/versions/yx32Af0N/ragdoll_reactions-1.21.1-0.7.0.jar"
 
-[update]
-[update.curseforge]
-file-id = 8281400
-project-id = 1572496
+[update.modrinth]
+mod-id = "6awFMFjR"
+version = "yx32Af0N"

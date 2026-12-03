@@ -5,9 +5,8 @@ side = "both"
 [download]
 hash-format = "sha1"
 hash = "05deff142c1c9798c53a3339b6e47a66593479d5"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/qjlkcVfy/versions/cy8BkRZc/modefite-neoforge-1.0.1%2B1.21.1.jar"
 
-[update]
-[update.curseforge]
-file-id = 8480369
-project-id = 1382058
+[update.modrinth]
+mod-id = "qjlkcVfy"
+version = "cy8BkRZc"

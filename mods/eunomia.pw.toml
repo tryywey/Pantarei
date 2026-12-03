@@ -5,9 +5,8 @@ side = "both"
 [download]
 hash-format = "sha1"
 hash = "d9a548aa31006ffd08c1e69a358fbaf259dd8a7a"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/BvzQw4wL/versions/8WvssGZJ/eunomia-neoforge-0.3.15%2Bmc-1.21.0-1.jar"
 
-[update]
-[update.curseforge]
-file-id = 9347254
-project-id = 1654849
+[update.modrinth]
+mod-id = "BvzQw4wL"
+version = "8WvssGZJ"

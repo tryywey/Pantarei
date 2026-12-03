@@ -1,0 +1,25 @@
+{
+  "preferModrinth": [
+    "copycats-aeronautics-weight.pw.toml",
+    "create-aeronautics.pw.toml",
+    "create-design-n-decor.pw.toml",
+    "entityculling.pw.toml",
+    "eunomia.pw.toml",
+    "frogport-reworked.pw.toml",
+    "keybind-atlas.pw.toml",
+    "modefite-item-definition-backport.pw.toml",
+    "mossylib.pw.toml",
+    "particle-effects.pw.toml",
+    "patpat.pw.toml",
+    "presence-footsteps-neoforge.pw.toml",
+    "ragdoll-push.pw.toml",
+    "ragdoll-reactions.pw.toml",
+    "sable-cleanup.pw.toml",
+    "skin-layers-3d.pw.toml",
+    "skinrestorer.pw.toml",
+    "subtle-effects.pw.toml"
+  ],
+  "directJars": [
+    "atmospherics-*.jar"
+  ]
+}

@@ -5,9 +5,8 @@ side = "both"
 [download]
 hash-format = "sha1"
 hash = "ff5f0411a3d82e15d69b65617128f6d54e818e1b"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/x49wilh8/versions/uQsIRky8/Design-n-Decor-1.21.1-2.2b.jar"
 
-[update]
-[update.curseforge]
-file-id = 8156977
-project-id = 923238
+[update.modrinth]
+mod-id = "x49wilh8"
+version = "uQsIRky8"

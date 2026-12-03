@@ -1,0 +1,19 @@
+{
+  "preserve": [
+    "options.txt", "config/*-client.*", "config/*_client.*",
+    "config/jei/*", "config/jade/*", "config/xaero/*", "config/xaerohud.txt", "config/xaeropatreon.txt",
+    "config/betterf3.toml", "config/BetterPlayerLocatorBar/*", "config/MouseTweaks.cfg", "config/emi.css",
+    "config/exmi/*", "config/crosshairs/*", "config/juxtui/*", "config/invmove*",
+    "config/immersiveui.yaml", "config/raised.json", "config/smoothgui.json", "config/dynamiccrosshair.json5",
+    "config/iris.properties", "config/iris-excluded.json", "config/sodium-options.json",
+    "config/sodium-extra-options.json", "config/sodium-extra.properties", "config/reeses_sodium_options.json",
+    "config/DistantHorizons.toml", "config/voxy-config.json", "config/dynamic_fps.json",
+    "config/ambientfog/*", "config/ambientsounds-client.json", "config/sounds/*", "config/extrasounds.json",
+    "config/boss_music.json", "config/presencefootsteps/*", "config/respackopts/*", "config/resourcify.json",
+    "config/cameraoverhaul.toml", "config/handycam.json", "config/smooth_f5.json",
+    "config/punchy/*", "config/punchy_moves/*", "config/packed_packs/preferences.properties",
+    "config/packed_packs/profiles/*", "config/keybindatlas*", "config/keybind_atlas*",
+    "config/fancytoasts/*", "config/ping-it/*", "config/visuality/*", "config/subtle_effects/*",
+    "config/particle_effects.json5", "config/particlerain/*", "config/smoothloadingscreen.json"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "showLoadingBar": false,
+  "showLoadingText": true,
+  "loadingBarColor": 65280,
+  "titlePanorama": "LAST_WORLD",
+  "titleHoldSeconds": 3,
+  "panoramaSpeedPercent": 100
+}

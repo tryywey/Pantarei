@@ -1,0 +1,12 @@
+name = "Create: Frogport Reworked"
+filename = "create-frogport-reworked-1.0.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "e014c4219a7a1d96554a118215681f84b43ff877"
+url = "https://cdn.modrinth.com/data/R4vq7qIg/versions/VoV2MZoE/create-frogport-reworked-1.0.1.jar"
+
+[update.modrinth]
+mod-id = "R4vq7qIg"
+version = "VoV2MZoE"

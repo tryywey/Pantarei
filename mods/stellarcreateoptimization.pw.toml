@@ -1,0 +1,13 @@
+name = "StellarCreateOptimization"
+filename = "stellarcreateoptimization-neoforge-1.21.1-1.1.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "e4114af32db5530352f73433959dd25baa0d4a7a"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9926271
+project-id = 1637437
