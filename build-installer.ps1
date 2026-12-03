@@ -10,9 +10,12 @@ if ($pack -notmatch '(?m)^minecraft\s*=\s*"([^"]+)"') { throw 'Missing Minecraft
 $minecraft = $Matches[1]
 if ($pack -notmatch '(?m)^neoforge\s*=\s*"([^"]+)"') { throw 'Missing NeoForge version.' }
 $neoforge = $Matches[1]
+$iconPath = Join-Path $repo 'installer-assets\Pantarei.png'
+if (-not (Test-Path -LiteralPath $iconPath -PathType Leaf)) { throw 'Missing Pantarei instance icon.' }
 $stage = Join-Path $repo ('.build\installer-' + [guid]::NewGuid().ToString('N'))
 New-Item -ItemType Directory -Path "$stage\.minecraft" -Force | Out-Null
 try {
+Copy-Item -LiteralPath $iconPath -Destination "$stage\Pantarei.png"
 New-Item -ItemType Directory -Path "$repo\dist" -Force | Out-Null
 $bootstrapUrl = 'https://github.com/packwiz/packwiz-installer-bootstrap/releases/download/v0.0.3/packwiz-installer-bootstrap.jar'
 Invoke-WebRequest -Uri $bootstrapUrl -OutFile "$stage\.minecraft\packwiz-installer-bootstrap.jar"
@@ -32,7 +35,7 @@ $instance = @"
 [General]
 InstanceType=OneSix
 name=Pantarei
-iconKey=default
+iconKey=Pantarei
 OverrideCommands=true
 PreLaunchCommand="`$INST_JAVA" -jar packwiz-installer-bootstrap.jar $PackUrl
 PostExitCommand=

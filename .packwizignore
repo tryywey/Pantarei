@@ -11,6 +11,7 @@ journeymap/**
 
 sync.ps1
 build-installer.ps1
+installer-assets/**
 personal-configs.json
 download-policy.json
 README.md

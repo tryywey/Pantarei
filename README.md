@@ -5,7 +5,7 @@ Minecraft 1.21.1, NeoForge. Pack source: the author's PrismLauncher Pantarei ins
 ## For players
 
 Import `Pantarei-Installer.zip` using PrismLauncher → Add Instance → Import from ZIP, then press Play.
-The ZIP only contains the Prism instance definition and the official packwiz bootstrap JAR.
+The ZIP only contains the Prism instance definition, its Pantarei icon and the official packwiz bootstrap JAR.
 The first launch downloads Minecraft/NeoForge, the updater and the full pack. Subsequent launches check for updates.
 Java must be compatible with Minecraft 1.21.1 (Java 21). The instance allocates up to 6 GiB RAM.
 
