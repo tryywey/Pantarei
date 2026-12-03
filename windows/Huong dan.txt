@@ -1,0 +1,25 @@
+PANTAREI — BỘ CẬP NHẬT CHO WINDOWS
+
+LẦN ĐẦU
+1. Giải nén ZIP, mở Pantarei.cmd.
+2. Bộ cập nhật tự tạo thư mục game và tải pack.
+3. Trong Legacy/TLauncher, dùng Minecraft 1.21.1 + NeoForge 21.1.265,
+   Java 21 và chọn thư mục game:
+   %LOCALAPPDATA%\Pantarei\minecraft
+   Đường dẫn được chép sẵn để bạn dán bằng Ctrl+V khi tải pack xong.
+   Java/NeoForge chỉ cần cài một lần qua launcher.
+
+MỖI LẦN CHƠI
+Mở shortcut Pantarei trên Desktop → chờ báo cập nhật xong → mở launcher và Play.
+Đóng game trước khi cập nhật. Bấm Play trong launcher không tự chạy bộ cập nhật.
+
+Bộ này chỉ cập nhật pack; không tự cài Java, NeoForge hoặc mở launcher.
+Nếu không tìm thấy Java 21, nó hỏi chọn java.exe của Java 21 đã cài trên máy.
+Phím điều khiển/giao diện được bảo vệ; config gameplay nhận thay đổi từ pack.
+
+THƯ MỤC
+Bộ hỗ trợ: %LOCALAPPDATA%\Pantarei
+Game: %LOCALAPPDATA%\Pantarei\minecraft
+Có thể xóa ZIP và thư mục giải nén sau lần chạy đầu thành công.
+Giữ thư mục Pantarei trong LocalAppData: nó chứa game và dữ liệu cập nhật,
+không phải bản cài tạm. Những lần sau chỉ tải các file thay đổi.

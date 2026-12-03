@@ -18,6 +18,31 @@ If a mod changes its config filename or format, review the preservation policy d
 Players may add their own mods, but compatibility of those extra mods is not guaranteed.
 Prefer a separate Prism instance for experiments.
 
+## Legacy and TLauncher on Windows
+
+Distribute `dist/Pantarei-Windows.zip` to Windows 64-bit players who use Legacy Launcher or TLauncher.
+They extract it and run `Pantarei.cmd`. It creates `%LOCALAPPDATA%/Pantarei/minecraft`, downloads the
+small official packwiz bootstrap on first use, and installs/updates the pack. A Desktop shortcut named
+**Pantarei** runs subsequent updates. The extracted ZIP/folder can be removed after the first successful run.
+
+This is an updater only. It does not install Java, install NeoForge or open a launcher.
+Players configure Minecraft 1.21.1, NeoForge 21.1.265 and Java 21 once in their own launcher, using
+Pantarei's separate game folder. The updater finds existing Java 21 or asks for its `java.exe` once.
+Before playing: click **Pantarei**, wait for success, then open the launcher and press Play.
+Native Play inside Legacy/TLauncher does not itself run the updater.
+
+Gameplay/personal config preservation is the same as the Prism pack. The Java path, updater backend
+and pack manifest are retained for future updates. The update log is overwritten each time and partial
+bootstrap downloads are removed on failure. No duplicate full pack or Java runtime is downloaded.
+
+Build the Windows ZIP:
+
+```powershell
+.\build-windows-installer.ps1
+```
+
+The ZIP contains scripts, instructions and the icon. The updater backend downloads on first run.
+
 ## Prepare an update
 
 Close the author instance before syncing so Minecraft does not write config files during the copy.

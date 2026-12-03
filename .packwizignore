@@ -11,6 +11,8 @@ journeymap/**
 
 sync.ps1
 build-installer.ps1
+build-windows-installer.ps1
+windows/**
 installer-assets/**
 personal-configs.json
 download-policy.json
