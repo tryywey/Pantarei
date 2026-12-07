@@ -2876,10 +2876,6 @@ file = "kubejs/config/common.json"
 hash = "e00a67922942660d77c213379b5128a46c5abc894178b0be04006d325ff5f6b3"
 
 [[files]]
-file = "kubejs/config/web_server.json"
-hash = "03a1b560b9e30f7c5621ff9bfdc22a52cbad7fa3d082894c77fb18aae2cc3a22"
-
-[[files]]
 file = "kubejs/server_scripts/cca_straw_only.js"
 hash = "930ac71d2321fad6f5789d6bed48c13ef916ba9eac74d383555f2fe3ee9d871f"
 

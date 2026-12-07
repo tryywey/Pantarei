@@ -21,3 +21,7 @@ dist/
 *.log
 **/cache/
 **/caches/
+
+# Local KubeJS authentication must never be shared.
+kubejs/config/web_server.json
+release-approvals/
