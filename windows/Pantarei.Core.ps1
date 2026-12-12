@@ -50,7 +50,104 @@ function Invoke-JavaProcess([string]$Java,[string[]]$Arguments,[string]$WorkingD
     } finally { $process.Dispose() }
 }
 
-function Invoke-PackUpdate([string]$Java,[string]$Bootstrap,[string]$PackUrl,[string]$GameDirectory) {
-    $exitCode=Invoke-JavaProcess $Java @('-jar',$Bootstrap,'-s','client',$PackUrl) $GameDirectory (Join-Path (Split-Path $Bootstrap -Parent) 'update.log')
-    if ($exitCode -ne 0) { throw 'Cập nhật chưa hoàn tất. Hãy thử lại khi mạng ổn định. Chi tiết trong update.log.' }
+function Get-BytesHash([byte[]]$Bytes) {
+    $sha=[Security.Cryptography.SHA256]::Create()
+    try { return ([BitConverter]::ToString($sha.ComputeHash($Bytes))).Replace('-','').ToLowerInvariant() } finally { $sha.Dispose() }
+}
+function Get-RemoteBytes([string]$Url) {
+    $response=Invoke-WebRequest -UseBasicParsing -Uri $Url
+    return ,$response.RawContentStream.ToArray()
+}
+function Get-PackPlan([string]$PackUrl) {
+    if ($PackUrl -notmatch '^https://raw\.githubusercontent\.com/tryywey/Pantarei/(main|[a-f0-9]{40})/pack\.toml$') { throw 'Use an official Pantarei main or full commit-pinned pack URL.' }
+    $revision=$Matches[1]; $path='pack.toml'
+    if ($revision -eq 'main') { $revision=(Invoke-RestMethod -Uri 'https://api.github.com/repos/tryywey/Pantarei/branches/main').commit.sha }
+    if ($revision -notmatch '^[a-f0-9]{40}$') { throw 'Invalid release revision.' }
+    $tree=Invoke-RestMethod -Uri "https://api.github.com/repos/tryywey/Pantarei/git/trees/${revision}?recursive=1"
+    if ($tree.truncated -or @($tree.tree | Where-Object { $_.path -match '(?i)(^|/)web_server\.json($|\.)' }).Count) { throw 'Unsafe historical release: sensitive configuration path or incomplete tree. No credential was retrieved.' }
+    $pinned="https://raw.githubusercontent.com/tryywey/Pantarei/$revision/$path"
+    $pack=[Text.Encoding]::UTF8.GetString((Get-RemoteBytes $pinned))
+    if ($pack -notmatch '(?m)^minecraft\s*=\s*"([^"\r\n]+)"') { throw 'Missing Minecraft version.' }; $mc=$Matches[1]
+    if ($pack -notmatch '(?m)^neoforge\s*=\s*"([^"\r\n]+)"') { throw 'Missing NeoForge version.' }; $nf=$Matches[1]
+    if ($pack -notmatch '(?m)^hash\s*=\s*"([a-f0-9]{64})"') { throw 'Invalid index checksum.' }; $hash=$Matches[1]
+    if ($pack -notmatch '(?m)^file\s*=\s*"([^"\r\n]+)"') { throw 'Missing index path.' }
+    $indexUrl=([Uri]::new([Uri]$pinned,$Matches[1])).AbsoluteUri
+    if (-not $indexUrl.StartsWith("https://raw.githubusercontent.com/tryywey/Pantarei/$revision/",[StringComparison]::Ordinal)) { throw 'Index must stay in the pinned release.' }
+    $bytes=Get-RemoteBytes $indexUrl
+    if ((Get-BytesHash $bytes) -cne $hash) { throw 'Pack/index checksum mismatch.' }
+    $index=[Uri]::UnescapeDataString([Text.Encoding]::UTF8.GetString($bytes))
+    $index=[regex]::Replace($index,'\\u([a-fA-F0-9]{4})',{param($m) [char][Convert]::ToInt32($m.Groups[1].Value,16)})
+    if ($index -match '(?i)web_server\.json') { throw 'Sensitive configuration in release index; update/rollback rejected.' }
+    return [pscustomobject]@{PackUrl=$pinned; Commit=$revision; Minecraft=$mc; NeoForge=$nf}
+}
+function Enter-GameLease([string]$GameDirectory) {
+    return [IO.File]::Open((Join-Path $GameDirectory '.pantarei-session.lock'),[IO.FileMode]::OpenOrCreate,[IO.FileAccess]::ReadWrite,[IO.FileShare]::None)
+}
+function Get-MinecraftProcesses {
+    return @(Get-CimInstance Win32_Process -Filter "Name='java.exe' OR Name='javaw.exe'" -ErrorAction Stop)
+}
+function Assert-GameStopped([string]$GameDirectory) {
+    $target=[IO.Path]::GetFullPath($GameDirectory).TrimEnd('\','/')
+    foreach ($process in Get-MinecraftProcesses) {
+        $line=[string]$process.CommandLine
+        if (-not $line) { throw 'Cannot inspect a Java process. Close Java/Minecraft before updating.' }
+        if ($line -notmatch 'net\.minecraft|modlauncher|neoforged|fabricmc|quiltmc') { continue }
+        if ($line -match '--gameDir\s+(?:"([^"]+)"|(\S+))') {
+            $dir=if ($Matches[1]) {$Matches[1]} else {$Matches[2]}
+            if ([IO.Path]::GetFullPath($dir).TrimEnd('\','/') -ine $target) { continue }
+        }
+        throw 'Minecraft may be running for this installation. Close it before updating.'
+    }
+}
+function Assert-LoaderVersions($Plan,[string]$Minecraft,[string]$NeoForge,[string]$PrismManifest='') {
+    if ($PrismManifest) {
+        $mmc=Get-Content -LiteralPath $PrismManifest -Raw | ConvertFrom-Json
+        $Minecraft=(@($mmc.components | Where-Object uid -eq 'net.minecraft') | Select-Object -First 1).version
+        $NeoForge=(@($mmc.components | Where-Object uid -eq 'net.neoforged') | Select-Object -First 1).version
+    }
+    if ($Minecraft -cne $Plan.Minecraft -or $NeoForge -cne $Plan.NeoForge) { throw "Set launcher versions to Minecraft $($Plan.Minecraft) / NeoForge $($Plan.NeoForge), then retry. Pack files have not been updated." }
+}
+function Invoke-PackUpdate([string]$Java,[string]$Bootstrap,[string]$PackUrl,[string]$GameDirectory,[string]$Minecraft='1.21.1',[string]$NeoForge='21.1.265',[string]$PrismManifest='',[ValidateSet('client','server')][string]$Side='client',[switch]$RestartRelease) {
+    $lease=Enter-GameLease $GameDirectory
+    try {
+        Assert-GameStopped $GameDirectory
+        if (-not (Test-Java21 $Java)) { throw 'Select Java 21 before updating.' }
+        $pending=Join-Path $GameDirectory '.pantarei-pending-url.txt'
+        if (-not $RestartRelease -and (Test-Path -LiteralPath $pending)) { $PackUrl=[IO.File]::ReadAllText($pending).Trim() }
+        $plan=Get-PackPlan $PackUrl
+        Assert-LoaderVersions $plan $Minecraft $NeoForge $PrismManifest
+        $backend=Join-Path (Split-Path $Bootstrap -Parent) 'packwiz-installer-0.5.14.jar'
+        $backendHash='c9f646908d340d84773948a9a7d98bc1dae250d35e1016dc6e2b8459760b5598'
+        if (-not (Test-Path -LiteralPath $backend) -or (Get-FileHash -LiteralPath $backend -Algorithm SHA256).Hash -ine $backendHash) {
+            Save-VerifiedDownload 'https://github.com/packwiz/packwiz-installer/releases/download/v0.5.14/packwiz-installer.jar' $backend $backendHash
+        }
+        if (-not (Test-Path -LiteralPath $Bootstrap) -or (Get-FileHash -LiteralPath $Bootstrap -Algorithm SHA256).Hash -ine (Get-PantareiBootstrapSha256)) { throw 'Bootstrap checksum mismatch; reinstall the verified updater.' }
+        [IO.File]::WriteAllText($pending,$plan.PackUrl)
+        # Keep Packwiz's own manifest and recovery. Never mirror/delete the user's mods directory.
+        $exitCode=Invoke-JavaProcess $Java @('-jar',$Bootstrap,'--bootstrap-no-update','--bootstrap-main-jar',$backend,'-g','-s',$Side,$plan.PackUrl) $GameDirectory (Join-Path (Split-Path $Bootstrap -Parent) 'update.log')
+        if ($exitCode -ne 0) { throw 'Update incomplete. Keep Minecraft closed and retry the same pinned release; retain packwiz.json. See update.log.' }
+        Remove-Item -LiteralPath $pending -Force
+        return $plan
+    } finally { $lease.Dispose() }
+}
+function Invoke-GuardedGame([string]$GameDirectory,[string[]]$GameCommand) {
+    if ($GameCommand.Count -lt 1) { throw 'Missing Prism game command.' }
+    $lease=Enter-GameLease $GameDirectory
+    try {
+        Assert-GameStopped $GameDirectory
+        if (Test-Path -LiteralPath (Join-Path $GameDirectory '.pantarei-pending-url.txt')) { throw 'A Packwiz update is incomplete. Retry the updater successfully before launching.' }
+        $executable=$GameCommand[0]; $arguments=@($GameCommand | Select-Object -Skip 1)
+        $info=New-Object Diagnostics.ProcessStartInfo
+        $info.FileName=$executable; $info.WorkingDirectory=$GameDirectory
+        $info.Arguments=($arguments | ForEach-Object { Quote-WindowsArgument $_ }) -join ' '
+        $info.UseShellExecute=$false; $info.CreateNoWindow=$true
+        $process=New-Object Diagnostics.Process; $process.StartInfo=$info
+        try { $process.Start() | Out-Null; $process.WaitForExit(); return $process.ExitCode }
+        finally { $process.Dispose() }
+    } finally { $lease.Dispose() }
+}
+
+function Get-PantareiBootstrapSha256 { 'a8fbb24dc604278e97f4688e82d3d91a318b98efc08d5dbfcbcbcab6443d116c' }
+function Save-PantareiBootstrap([string]$Path) {
+    Save-VerifiedDownload 'https://github.com/packwiz/packwiz-installer-bootstrap/releases/download/v0.0.3/packwiz-installer-bootstrap.jar' $Path (Get-PantareiBootstrapSha256)
 }

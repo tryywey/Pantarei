@@ -23,6 +23,9 @@ dist/**
 *.bak
 *.backup
 *.log
+# Prism resource-pack sidecars must never enter the distribution.
+*.zip.rpo
+*.[zZ][iI][pP].[rR][pP][oO]
 **/*.bak
 **/*.bak.*
 **/*.backup
@@ -41,3 +44,8 @@ sync-candidate.ps1
 sync-safety.ps1
 release-approvals/**
 TASK-*.md
+dryrun-report.txt
+editions/**
+generated-editions/**
+releases/**
+CHANGELOG.md

@@ -12,6 +12,15 @@ LẦN ĐẦU
 MỖI LẦN CHƠI
 Mở shortcut Pantarei trên Desktop → chờ báo cập nhật xong → mở launcher và Play.
 Đóng game trước khi cập nhật. Bấm Play trong launcher không tự chạy bộ cập nhật.
+Không mở game trong lúc cập nhật. Nếu mất mạng/lỗi, chạy lại updater; giữ packwiz.json,
+không xóa manifest hay thư mục mods. Mod tự cài chỉ được giữ nếu tên file không thuộc pack quản lý.
+Flashback và bản vá tương thích là tùy chọn tự cài; không có Creator Edition.
+Nếu báo sai phiên bản loader, chỉnh launcher trước, rồi khai báo đúng cả hai:
+Pantarei.cmd -MinecraftVersion <phiên_bản> -NeoForgeVersion <phiên_bản>
+Rollback chỉ dùng SHA đầy đủ đã được kiểm tra an toàn:
+Pantarei.cmd -RollbackCommit <40_ký_tự_SHA>
+Quay lại kênh ổn định: Pantarei.cmd -FollowStable
+Không dùng commit chứa cấu hình KubeJS đã lộ; updater sẽ từ chối.
 
 Bộ này chỉ cập nhật pack; không tự cài Java, NeoForge hoặc mở launcher.
 Nếu không tìm thấy Java 21, nó hỏi chọn java.exe của Java 21 đã cài trên máy.
