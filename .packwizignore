@@ -49,3 +49,4 @@ editions/**
 generated-editions/**
 releases/**
 CHANGELOG.md
+config/almostunified/debug.json
