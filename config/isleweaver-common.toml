@@ -1,0 +1,15 @@
+#MES crashed megaships
+[mes_megaships]
+	#Min % of a crashed megaship's footprint that must sit over one island to spawn there, below it the island is too small and the ship would float. 0 = never skip
+	# Default: 45
+	# Range: 0 ~ 100
+	minIslandSupportPercent = 45
+	#Blocks the megaship's hull sinks into the island below it
+	# Default: 8
+	# Range: 0 ~ 64
+	sinkDepth = 8
+
+#End biomes in the Beyond's biome pool
+[end_biomes]
+	#Biomes kept out of new End chunks, by id ("betterend:megalake") or whole mod ("stellarity:*"). Better End's biome toggle and Biomes O' Plenty's biome config are respected on top of this list. Listing Beyond or vanilla End biomes can soft-lock Beyond progression
+	disabledBiomes = []

@@ -16,3 +16,11 @@
 	#Experimental Simurail support: train cars follow a resized track, and rail guides
 	#neither carry a resize nor get their limits scaled twice.
 	simurailSupport = false
+
+#Create: Loconautics trains.
+[loconautics]
+	#How far a train car's scale may differ from its track's scale and still run on it.
+	#0.1 means the larger of the two may be up to 10% bigger than the smaller. 0 means they must match exactly.
+	# Default: 0.1
+	# Range: 0.0 ~ 100.0
+	trackScaleTolerance = 0.1

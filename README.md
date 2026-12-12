@@ -54,9 +54,9 @@ If a release changes Minecraft/NeoForge, update the launcher components first. P
 `mmc-pack.json`; standalone Windows checks the owner-declared loader versions, updated with
 `Pantarei.cmd -MinecraftVersion <version> -NeoForgeVersion <version>`.
 
-The Edition Generator and release tooling are parked under `editions/` and are not part of the active
-Player workflow. They are retained for historical reference only; see [`editions/PARKED.md`](editions/PARKED.md).
-The active distribution is the repository-root `pack.toml`/`index.toml`.
+The edition generator under `editions/` reads the published repository directly and produces Player/Server
+candidates for Calagopus and other server hosts. It has no frozen inventory lock or manual approval manifest.
+See [`editions/README.md`](editions/README.md).
 
 ## Prepare an update
 
@@ -68,18 +68,32 @@ In PowerShell, from this repository:
 ```
 
 The dry run only hashes and reports changes; it makes no network requests or file/index changes.
-The default source is still the original Pantarei instance. Applying changes requires an explicit
-`-Source` and a reviewed `-Approval` JSON manifest binding the source path, inventory, content digest
-and baseline commit. See [TASK-015A-REPORT.md](TASK-015A-REPORT.md) for its format and review workflow.
-An approved apply prepares and validates an isolated candidate before changing this checkout:
+It prints added/removed/replaced mods, changed config/resource-pack files and stale `*.zip.rpo` sidecars.
+The default source is the original Pantarei Prism instance; `-Source` remains available for another instance.
+
+Apply with one command:
 
 ```powershell
-.\sync.ps1 -Source 'C:\path\to\approved-instance\minecraft' -Approval 'C:\path\to\reviewed-release.json'
+.\sync.ps1
 ```
 
-Hash-based mod comparison, CurseForge detection, exact policy-listed Modrinth metadata and
-personal-file preservation are retained. Backups, caches, local build tools and KubeJS web-server
-authentication configuration are excluded. No shared web-server credential is distributed.
+The sync builds an isolated staging candidate, mirrors the Prism instance, removes every `*.zip.rpo`
+sidecar from the candidate, preserves the files matched by `personal-configs.json`, runs `packwiz refresh`,
+validates the result, prints a short summary and asks `[Y/N]` before touching the repository. Use
+`-Yes` or `-Force` for unattended runs. A failed validation or apply rolls the repository files back from
+the staging backup. The Prism source is only read; it is never modified.
+
+`sync.ps1` never commits or pushes. Review the result with:
+
+```powershell
+git diff
+git status --short
+```
+
+Hash-based mod comparison, CurseForge detection, exact policy-listed Modrinth metadata and personal-file
+preservation are retained. Backups, caches, local build tools and KubeJS web-server authentication
+configuration are excluded. The credential path is handled by path only: its contents are never read,
+printed, hashed, backed up or committed, and the sync refuses to run if Git tracks it.
 
 `download-policy.json` routes mods that disallow CurseForge API downloads to an exact SHA-1 match on Modrinth.
 ATMOSPHERICS has no exact Modrinth match in this pack and is kept as a direct JAR in the repository,
@@ -87,24 +101,7 @@ alongside the pack's other direct JARs. It is downloaded from the pack host, not
 
 To intentionally remove an optional source folder, empty that folder rather than deleting it;
 an absent source folder is kept in the repository to avoid accidental deletion from a mistyped source.
-
-After an approved apply, review and publish manually:
-
-```powershell
-git diff
-git status --short
-# stage only the pack paths you reviewed
-git add -- mods config kubejs defaultconfigs resourcepacks shaderpacks pack.toml index.toml
-git commit -m "Describe the pack changes"
-git push
-```
-
-`sync.ps1` never commits or pushes. It stops before applying when the Git index already contains
-unrelated staged changes. The approval manifest binds the source path, inventory, content digest and
-baseline commit; any changed source content invalidates it. A failed validation leaves the repository
-files and Git index unchanged. `-SkipDetection` keeps new mods as size-limited direct JARs instead of
-detecting CurseForge metadata. Source files in the author instance are never modified. A dry run is
-not permission to apply.
+`-SkipDetection` keeps new mods as size-limited direct JARs instead of detecting CurseForge metadata.
 
 ## Build the small initial installer
 

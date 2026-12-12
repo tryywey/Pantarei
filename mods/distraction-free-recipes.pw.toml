@@ -1,13 +1,13 @@
 name = "Distraction Free Recipes (EMI / REI / JEI)"
-filename = "distraction_free_recipes-neoforge-1.2.1-1.21.1.jar"
-side = "both"
+filename = "distraction_free_recipes-2.0.0+1.21.1-neoforge.jar"
+side = "client"
 
 [download]
 hash-format = "sha1"
-hash = "ece9588b8c0f1825bac33c915378af761b6101ae"
+hash = "cac9e37cbc625de9e622618c9e637aa9acd8c7b2"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 6110175
+file-id = 10148828
 project-id = 1167848

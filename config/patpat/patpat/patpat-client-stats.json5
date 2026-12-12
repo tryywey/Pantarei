@@ -1,6 +1,19 @@
 {
   "totalPatsCounter": {
-    "pats": 0
+    "pats": 155
   },
-  "entities": {}
+  "entities": {
+    "minecraft:pig": {
+      "pats": 93
+    },
+    "minecraft:villager": {
+      "pats": 11
+    },
+    "minecraft:horse": {
+      "pats": 29
+    },
+    "minecraft:sheep": {
+      "pats": 18
+    }
+  }
 }

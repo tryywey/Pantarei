@@ -1,13 +1,13 @@
 name = "Sort It Out!"
-filename = "sort_it_out-neoforge-1.5.0+1.21.1.jar"
+filename = "sort_it_out-neoforge-1.5.1+1.21.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "142a3fcc699779337e934adb8ffa068fe94d8433"
+hash = "d50517807a45699143f39556b93c916a69ce7e36"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8487172
+file-id = 10162029
 project-id = 1215281

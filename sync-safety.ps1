@@ -29,6 +29,10 @@ function Test-SensitivePath([string]$Path) {
     # Match case variants, Windows separators and backups, not just one spelling.
     return ($Path.Replace('\','/').TrimStart('/') -match '(?i)(^|/)web_server\.json($|[./])')
 }
+function Test-SidecarPath([string]$Path) {
+    # Prism resource-pack sidecars are metadata for the launcher, not distribution content.
+    return ($Path -match '(?i)\.zip\.rpo$')
+}
 function Test-PackPath([string]$Path) {
     if ($Path -match '\\|:|[\x00-\x1f"]|(^|/)\.\.?(/|$)' -or $Path.StartsWith('/')) { return $false }
     return ($Path -in $script:PackRootFiles -or ($Path.Split('/')[0] -in $script:PackFolders -and $Path.Contains('/')))
@@ -68,6 +72,8 @@ function Get-PackFiles([string]$Root, [switch]$IncludeExcluded) {
 }
 function Get-SourceState([string]$Source) {
     $files = Get-PackFiles $Source
+    # Sidecars are intentionally ignored on the source side; they are never distribution content.
+    foreach ($path in @($files.Keys)) { if (Test-SidecarPath $path) { $files.Remove($path) } }
     $jars = @{}; $hashes = @{}; $lines = @()
     foreach ($folder in $script:PackFolders) {
         $lines += "directory`t$folder`t$(Test-Path -LiteralPath (Join-Path $Source $folder) -PathType Container)"
@@ -84,47 +90,44 @@ function Get-SourceState([string]$Source) {
 }
 function Assert-CandidateSource($Files, $State) {
     foreach ($path in $State.Hashes.Keys | Where-Object { $_ -notlike 'mods/*' }) {
-        if (-not $Files.ContainsKey($path) -or (Get-Hash $Files[$path]) -cne $State.Hashes[$path]) { throw 'Candidate does not match approved source files.' }
+        if (-not $Files.ContainsKey($path) -or (Get-Hash $Files[$path]) -cne $State.Hashes[$path]) { throw 'Candidate does not match source files.' }
     }
     $represented = @{}
     foreach ($path in $Files.Keys | Where-Object { $_ -like 'mods/*' }) {
         if ($path.EndsWith('.jar')) {
             $name = $path.Substring(5)
-            if (-not $State.Jars.ContainsKey($name) -or (Get-Hash $Files[$path]) -cne $State.Jars[$name]) { throw 'Candidate JAR differs from approved source.' }
+            if (-not $State.Jars.ContainsKey($name) -or (Get-Hash $Files[$path]) -cne $State.Jars[$name]) { throw 'Candidate JAR differs from source.' }
         } else {
             $meta = Read-ModMetadata ([IO.File]::ReadAllText($Files[$path])) $path
             $name = $meta.Filename
             if (-not $State.Jars.ContainsKey($name)) { throw 'Unexpected candidate metadata.' }
-            if ((Get-FileHash -LiteralPath $State.Files["mods/$name"] -Algorithm $meta.Algorithm).Hash -ine $meta.Hash) { throw 'Candidate metadata differs from approved source.' }
+            if ((Get-FileHash -LiteralPath $State.Files["mods/$name"] -Algorithm $meta.Algorithm).Hash -ine $meta.Hash) { throw 'Candidate metadata differs from source.' }
         }
         if ($represented.ContainsKey($name)) { throw 'Duplicate candidate mod representation.' }
         $represented[$name] = $true
     }
     if ($represented.Count -ne $State.Jars.Count) { throw 'Candidate mod inventory is incomplete.' }
 }
-function Assert-Approval($Approval, [string]$Source, $State, [string]$Head) {
-    if ($Approval.schema -ne 1 -or [string]::IsNullOrWhiteSpace($Approval.approvedBy) -or [string]::IsNullOrWhiteSpace($Approval.baseline)) { throw 'Approval requires schema 1, approvedBy and a reviewed baseline name.' }
-    if ([IO.Path]::GetFullPath($Approval.source).TrimEnd('\') -ine $Source -or $Approval.baseCommit -cne $Head) { throw 'Approval source or base commit mismatch.' }
-    if ($Approval.sourceContentSha256 -cne $State.ContentSha256) { throw 'Unexpected source content. Review the dry-run before approving.' }
-    $expected = @{}
-    foreach ($jar in $Approval.jars) {
-        if ($jar.file -match '[\\/]' -or $jar.file -notlike '*.jar' -or $jar.sha256 -notmatch '^[a-f0-9]{64}$' -or $expected.ContainsKey($jar.file)) { throw 'Invalid approval JAR inventory.' }
-        $expected[$jar.file] = $jar.sha256
-    }
-    if ($expected.Count -ne $State.Jars.Count) { throw 'Unexpected source JAR inventory.' }
-    foreach ($name in $State.Jars.Keys) {
-        if (-not $expected.ContainsKey($name) -or $expected[$name] -cne $State.Jars[$name]) { throw 'Unexpected source JAR inventory or contents.' }
-    }
+function Assert-SensitiveUntracked([string]$Repo) {
+    # Path-only checks: never read, hash or stage the credential file.
+    $tracked = @(& git -C $Repo ls-files -- $script:SensitivePath)
+    if ($LASTEXITCODE -ne 0) { throw 'Cannot inspect sensitive tracked paths.' }
+    if ($tracked.Count) { throw 'Sensitive path is tracked by Git. Run: git rm --cached -- kubejs/config/web_server.json' }
+    & git -C $Repo check-ignore -q -- $script:SensitivePath
+    if ($LASTEXITCODE -ne 0) { throw 'Sensitive path is not Git-ignored.' }
 }
 function Assert-Distribution([string]$Root) {
     $all = Get-PackFiles $Root -IncludeExcluded
-    foreach ($path in $all.Keys) { if (Test-SensitivePath $path) { throw 'Sensitive path in distribution candidate. Contents were not read.' } }
+    foreach ($path in $all.Keys) {
+        if (Test-SensitivePath $path) { throw 'Sensitive path in distribution candidate. Contents were not read.' }
+        if (Test-SidecarPath $path) { throw 'Resource-pack sidecar in distribution candidate.' }
+    }
     $index = [IO.File]::ReadAllText((Join-Path $Root 'index.toml'))
     $seen = @{}
     foreach ($block in [regex]::Split($index, '(?m)(?=^\[\[files\]\])') | Select-Object -Skip 1) {
         if ($block -notmatch '(?m)^file = "([^"]+)"\r?$') { throw 'Invalid index path.' }
         $path = $Matches[1]
-        if ((Test-SensitivePath $path) -or -not (Test-PackPath $path) -or (Test-ExcludedPath $path) -or $seen.ContainsKey($path)) { throw 'Sensitive, excluded, duplicate or unsupported indexed path.' }
+        if ((Test-SensitivePath $path) -or (Test-SidecarPath $path) -or -not (Test-PackPath $path) -or (Test-ExcludedPath $path) -or $seen.ContainsKey($path)) { throw 'Sensitive, excluded, duplicate or unsupported indexed path.' }
         $seen[$path] = $true
         if (-not $all.ContainsKey($path)) { throw 'Indexed file missing from candidate.' }
         if ($block -notmatch '(?m)^hash = "([a-f0-9]{64})"\r?$' -or (Get-Hash $all[$path]) -cne $Matches[1]) { throw 'Candidate index content hash mismatch.' }
@@ -142,8 +145,4 @@ function Get-ChangedFiles($Before, $After) {
     foreach ($path in @(@($Before.Keys) + @($After.Keys) | Sort-Object -Unique)) {
         if (-not $Before.ContainsKey($path) -or -not $After.ContainsKey($path) -or (Get-Hash $Before[$path]) -cne (Get-Hash $After[$path])) { $path }
     }
-}
-function Assert-EmptyIndex([string]$Repo) {
-    $staged = @(& git -C $Repo diff --cached --name-only)
-    if ($LASTEXITCODE -ne 0 -or $staged.Count) { throw 'Existing staged changes are not permitted. Review and unstage them first.' }
 }

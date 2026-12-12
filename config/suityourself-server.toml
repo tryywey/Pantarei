@@ -1,0 +1,5 @@
+[hatSeats]
+	#Smallest a hat's wearer may be relative to anyone riding a seat on that hat. 0.25 means a rider may be at most 4x the wearer's size. 0 means no limit.
+	# Default: 0.25
+	# Range: 0.0 ~ 1.0
+	minWearerToRiderScale = 0.25

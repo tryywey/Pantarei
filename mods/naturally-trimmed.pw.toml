@@ -1,0 +1,13 @@
+name = "Naturally Trimmed"
+filename = "naturally_trimmed-3.6.1+1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "7b921f28a534fabd8c16c7c0aafb7003b1d7fd91"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8992650
+project-id = 1005441

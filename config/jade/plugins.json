@@ -47,6 +47,7 @@
     "villager_profession": true,
     "mob_breeding": true,
     "entity_health.icons_per_line": 10,
+    "fluid_storage.potion_effects": "OFF",
     "total_enchantment_power": true,
     "potion_effects": true,
     "painting": true,
@@ -61,6 +62,9 @@
     "block": true,
     "entity": true,
     "entity_variant": true
+  },
+  "suityourself": {
+    "dummy_host": true
   },
   "create_package_tooltip": {
     "jade_tooltip": true
@@ -79,15 +83,10 @@
     "block_properties": false,
     "mod_name": true
   },
-  "createthrusters": {
-    "smart_battery_energy": true,
-    "thruster_resources": true
-  },
   "balm": {
     "jade": true
   },
   "pocket": {
-    "case_name": true,
-    "dummy_host": true
+    "case_name": true
   }
 }

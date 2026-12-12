@@ -1,0 +1,10 @@
+#When to draw weather particles before translucent blocks so that rain
+#stays visible through glass.
+#
+#AUTO   - enabled, unless a shader pack is active. Shader packs composite
+#         clouds and volumetric fog after the particle buffer, so early
+#         particles would fade out in front of clouds and ground fog.
+#ALWAYS - always enabled. Use this only if your shader pack handles it.
+#NEVER  - disabled, stock Particle Rain behaviour.
+#Allowed Values: AUTO, ALWAYS, NEVER
+glass_mode = "AUTO"

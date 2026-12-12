@@ -1,13 +1,13 @@
 name = "Loot Journal: Pickup Notifier 🧩 NeoForge"
-filename = "loot_journal-neoforge-1.21.1-6.2.2.jar"
+filename = "loot_journal-7.1.0+1.21.1-neoforge.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "9f6030dd1f081bc71f24e5c50ff83d58ce8e4cc4"
+hash = "9ee50167f4b99054a14f56ec15a44064e98ab2a2"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8922056
+file-id = 10174440
 project-id = 1120395

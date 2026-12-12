@@ -25,7 +25,7 @@
   },
   "packetHistoryMinutes": {
     "desc:": "Set the amount of minutes for which network packet history data is saved. Default = 5 minutes",
-    "packetHistoryMinutes": 5
+    "packetHistoryMinutes": 1
   },
   "malformedtraffic": {
     "desc:": "Detection and blocking of malformed and/or malicious traffic",

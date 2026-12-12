@@ -61,7 +61,7 @@
 		#Number of inventory slots in the backpack
 		# Default: 81
 		# Range: 1 ~ 144
-		inventorySlotCount = 81
+		inventorySlotCount = 63
 		#Number of upgrade slots in the backpack
 		# Default: 3
 		# Range: 0 ~ 10
@@ -72,7 +72,7 @@
 		#Number of inventory slots in the backpack
 		# Default: 108
 		# Range: 1 ~ 144
-		inventorySlotCount = 108
+		inventorySlotCount = 72
 		#Number of upgrade slots in the backpack
 		# Default: 5
 		# Range: 0 ~ 10
@@ -83,7 +83,7 @@
 		#Number of inventory slots in the backpack
 		# Default: 120
 		# Range: 1 ~ 144
-		inventorySlotCount = 120
+		inventorySlotCount = 93
 		#Number of upgrade slots in the backpack
 		# Default: 7
 		# Range: 0 ~ 10
@@ -445,11 +445,11 @@
 		#Capacity in mB the tank upgrade will have per row of storage slots
 		# Default: 4000
 		# Range: 500 ~ 20000
-		capacityPerSlotRow = 4000
+		capacityPerSlotRow = 1000
 		#Ratio that gets applied (multiplies) to inventory stack multiplier before this is applied to tank capacity. Value lower than 1 makes stack multiplier affect the capacity less, higher makes it affect the capacity more. 0 turns off stack multiplier affecting tank capacity
 		# Default: 1.0
 		# Range: 0.0 ~ 5.0
-		stackMultiplierRatio = 1.0
+		stackMultiplierRatio = 0.5
 		#Cooldown between fill/drain actions done on fluid containers in tank slots. Only fills/drains one bucket worth to/from container after this cooldown and then waits again.
 		# Default: 20
 		# Range: 1 ~ 100

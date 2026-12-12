@@ -1,0 +1,13 @@
+name = "Pym"
+filename = "pym-0.8.5.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "4c1275779a9e0f814fbaff8e96873702b8c7d926"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10238181
+project-id = 1716583

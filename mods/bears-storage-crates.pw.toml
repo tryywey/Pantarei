@@ -1,0 +1,13 @@
+name = "Bear's Storage Crates"
+filename = "bearsstoragecrates-neoforge-1.0.5.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "bfbc35f4a0724bdfca1f9fd087045143674f72e7"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10173502
+project-id = 1650227

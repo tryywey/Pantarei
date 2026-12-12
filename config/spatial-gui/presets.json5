@@ -1,0 +1,43 @@
+// Spatial GUI presets
+// Pick one in the config (General tab). Any key from spatial-gui.json5 works.
+// Switching resets the previous preset's keys to their defaults, then applies the new one.
+{
+  presets: {
+    default: {},
+    instant: {
+      enableCloseAnimation: false,
+      enableFadeAnimation: false,
+      enableScaleAnimation: false,
+      transitionSkipPercentage: 100,
+      disableThirdPersonParallax: true,
+      disableFirstPersonParallax: true
+    },
+    performance: {
+      blurWorldBackground: false,
+      worldEffect: "NONE",
+      renderPlayerInFront: false,
+      dropShadowEnabled: false,
+      hideHud: true,
+      renderScalePercent: 75
+    },
+    third_person_front: {
+      viewMode: "THIRD_PERSON",
+      thirdPersonFrontSpecialCase: false,
+      mirrorHeadMovement: true,
+      avatarBodyRotationOffset: 160,
+      avatarBaseYawOffset: -12
+    },
+    time_pause: {
+      worldEffect: "DIM",
+      blurWorldBackground: true,
+      renderPlayerInFront: true,
+      dropShadowEnabled: false,
+      hideHotbar: true,
+      overrideFov: true,
+      fovOverrideMode: "PERCENTAGE",
+      targetFovPercent: 80,
+      fovLerpSpeed: 16,
+      enableScaleAnimation: false
+    }
+  }
+}

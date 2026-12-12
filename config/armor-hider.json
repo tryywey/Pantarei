@@ -1,5 +1,5 @@
 {
-  "configVersion": 15,
+  "configVersion": 16,
   "helmetOpacity": 1.0,
   "chestOpacity": 0.0,
   "legsOpacity": 0.0,
@@ -2363,6 +2363,14 @@
         "minecraft:firework_rocket": {
           "displayName": "Firework Rocket",
           "shouldIgnore": false
+        },
+        "minecraft:zombified_piglin_spawn_egg": {
+          "displayName": "Zombified Piglin Spawn Egg",
+          "shouldIgnore": false
+        },
+        "minecraft:flint_and_steel": {
+          "displayName": "Flint and Steel",
+          "shouldIgnore": false
         }
       }
     }
@@ -2379,6 +2387,7 @@
   "irisDitherPhases": 32,
   "irisDitherResCap": 8192,
   "irisPartialTransparencyMode": "TEMPORAL_DITHERING",
+  "syncServerSettingsInSingleplayer": true,
   "playerId": "7466991a-67dc-4218-ac19-41cd5748b71a",
   "playerName": "Ryannah"
 }

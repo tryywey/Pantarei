@@ -1,0 +1,13 @@
+name = "Suit Yourself"
+filename = "suityourself-0.2.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "6dcaf2d743af9d151d2995f55abe5d39064a7221"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10238418
+project-id = 1826207

@@ -12,8 +12,12 @@
       "bootsGlint": true,
       "opacityAffectingHatOrSkull": true,
       "opacityAffectingElytra": true,
+      "elytraOpacity": 1.0,
+      "elytraGlint": true,
+      "elytraInFlight": true,
       "enableCombatDetection": false,
       "inCombatUseDefaultModel": false,
+      "hiddenModelBehaviour": "KEEP",
       "exclusionItems": {
         "items": {
           "HEAD": {
@@ -149,8 +153,12 @@
       "bootsGlint": true,
       "opacityAffectingHatOrSkull": true,
       "opacityAffectingElytra": true,
+      "elytraOpacity": 1.0,
+      "elytraGlint": true,
+      "elytraInFlight": true,
       "enableCombatDetection": false,
       "inCombatUseDefaultModel": false,
+      "hiddenModelBehaviour": "KEEP",
       "exclusionItems": {
         "items": {
           "HEAD": {
@@ -286,8 +294,12 @@
       "bootsGlint": true,
       "opacityAffectingHatOrSkull": true,
       "opacityAffectingElytra": true,
+      "elytraOpacity": 1.0,
+      "elytraGlint": true,
+      "elytraInFlight": true,
       "enableCombatDetection": false,
       "inCombatUseDefaultModel": false,
+      "hiddenModelBehaviour": "KEEP",
       "exclusionItems": {
         "items": {
           "HEAD": {
@@ -423,8 +435,12 @@
       "bootsGlint": true,
       "opacityAffectingHatOrSkull": true,
       "opacityAffectingElytra": true,
+      "elytraOpacity": 1.0,
+      "elytraGlint": true,
+      "elytraInFlight": true,
       "enableCombatDetection": false,
       "inCombatUseDefaultModel": false,
+      "hiddenModelBehaviour": "KEEP",
       "exclusionItems": {
         "items": {
           "HEAD": {
@@ -560,8 +576,12 @@
       "bootsGlint": true,
       "opacityAffectingHatOrSkull": true,
       "opacityAffectingElytra": true,
+      "elytraOpacity": 1.0,
+      "elytraGlint": true,
+      "elytraInFlight": true,
       "enableCombatDetection": false,
       "inCombatUseDefaultModel": false,
+      "hiddenModelBehaviour": "KEEP",
       "exclusionItems": {
         "items": {
           "HEAD": {
@@ -686,5 +706,9 @@
       }
     }
   ],
-  "activeIndex": -1
+  "activeIndex": -1,
+  "quickToggleA": 0,
+  "quickToggleB": 1,
+  "quickToggleKeyChecked": true,
+  "quickToggleNoticePending": false
 }

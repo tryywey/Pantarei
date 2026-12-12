@@ -12,6 +12,8 @@
 "Enable Item tooltips" = true
 #Changes the behaviour of Falling Blocks to be smarter by preventing them from getting stuck when landing on a block but their center has air below, or try to stack or move them when inside a block.
 "Enable Better falling blocks" = true
+#Adds a new `insanelib:off_ground_mining_speed` attribute to players, the multiplier applied to the mining speed when off ground (vanilla is 0.2, 1 means no penalty). Disabling this will prevent the attribute from working.
+"Enable Off ground mining speed" = true
 
 #Various fixes and improvements
 [Fixes]
@@ -29,6 +31,10 @@
 	"Fix enderman teleporting inside blocks" = true
 	#If true, status connections (server list pings) that fail, e.g. when reset by the other side, will no longer log an "Error sending packet clientbound/minecraft:disconnect" error in the console.
 	"Fix status disconnect error" = true
+	#In vanilla, Looting is read from the item the killer is holding when the mob dies, even if it was killed in another way (e.g. shooting an arrow and then swapping to a sword with Looting). If true, only the weapon that killed the mob counts: projectiles use the weapon that shot them, and mobs dying without an attacker (e.g. burning) use the weapon that hit them in the last 5 seconds. Looting no longer works with anything not caused by a weapon (e.g. TNT, potions, Thorns). Other mods can enable this regardless of this option.
+	"Fix looting weapon" = false
+	#If true, https://bugs.mojang.com/browse/MC-17876 will be fixed: when loading, health above the base max health (e.g. given by armor) is no longer lost, since the max health doesn't include the equipment's attribute modifiers yet.
+	"Fix health above max on load" = true
 
 	[Fixes."Fix air speed"]
 		#When affected by slowness the player can still jump really far away. When true, jumps length will be calculated based off player's movement speed.
@@ -55,6 +61,8 @@
 #Set and use some tags to get and set some mobs properties. E.g. cause fire explosion for mobs, or get current light level.
 ["Nbt tags"]
 	"Apply no ammo consumption to pillagers" = false
+	#If true, you can read the current entity's light level through commands
+	"Save light level into entities" = false
 
 #Allows modifying item data components via data packs
 ["Item components"]
@@ -63,3 +71,12 @@
 	"Disable shrink stack count" = false
 	#Vanilla limits max stack sizes to 99 for some reasons. This increases that limit to 1073741823 (half the max integer value, so that two stacks can be summed without overflowing). For items with stack > 99 the number showing the count is shrunk. Items with count > 999 will show 1k, 1m, 1b. Requires MC restart.
 	"Increase stack limit" = true
+
+#Living entities stay wet for a while after touching water, rain, or being hit by a Splash or Lingering Water Bottle. Being wet does nothing on its own, but other mods and data packs can use it.
+[Wetness]
+	#How many seconds living entities stay wet after they're no longer touching water. If 0, they're wet only while touching it, unless made wet by other mods or commands.
+	# Default: 5.0
+	# Range: 0.0 ~ 3600.0
+	Duration = 5.0
+	#If true, wet living entities drip water when no longer touching it. Client side only.
+	"Drip particles" = true

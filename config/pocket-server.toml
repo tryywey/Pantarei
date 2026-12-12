@@ -1,49 +1,3 @@
-#The smallest and largest scale each device can reach.
-#Defaults are Pym's well-tested band, 1/16 (0.0625) to 8, except the Creative Shrinkray and compression guns which reach 1/32 (0.03125)
-#and the Personal Subspace Compressor which reaches 1/64 (0.015625) to 16.
-#Wider values are allowed but less tested.
-[ranges]
-
-	[ranges.creativeShrinkRay]
-		#Creative Shrinkray: smallest scale.
-		# Default: 0.03125
-		# Range: 1.0E-6 ~ 1000000.0
-		min = 0.03125
-		#Creative Shrinkray: largest scale.
-		# Default: 8.0
-		# Range: 1.0E-6 ~ 1000000.0
-		max = 8.0
-
-	[ranges.compressionGun]
-		#Compression guns: smallest scale.
-		# Default: 0.03125
-		# Range: 1.0E-6 ~ 1000000.0
-		min = 0.03125
-		#Compression guns: largest scale.
-		# Default: 8.0
-		# Range: 1.0E-6 ~ 1000000.0
-		max = 8.0
-
-	[ranges.personalCompressor]
-		#Personal Subspace Compressor: smallest scale.
-		# Default: 0.015625
-		# Range: 1.0E-6 ~ 1000000.0
-		min = 0.015625
-		#Personal Subspace Compressor: largest scale.
-		# Default: 16.0
-		# Range: 1.0E-6 ~ 1000000.0
-		max = 16.0
-
-	[ranges.compressors]
-		#Static and Portable Subspace Compressors: smallest scale.
-		# Default: 0.0625
-		# Range: 1.0E-6 ~ 1000000.0
-		min = 0.0625
-		#Static and Portable Subspace Compressors: largest scale.
-		# Default: 8.0
-		# Range: 1.0E-6 ~ 1000000.0
-		max = 8.0
-
 #Controls whether players may resize other players.
 #ON: always allowed; OFF: always blocked; PERSONAL_ON/OFF: PSC owners choose, using that default.
 [pvpScaling]
@@ -69,3 +23,148 @@
 	# Default: 0.25
 	# Range: 0.0 ~ 1.0
 	minWearerToRiderScale = 0.25
+
+#The world's scaling limits: the smallest and largest scale anything can reach in survival play.
+#The Shrinkray Controls and every block they drive (Subspace Compressor Cores, Mounted Compression Cannons,
+#Portable Subspace Compressors, Shrinkpads) use exactly this range. Every other survival device stays inside it.
+#Defaults are 1/64 (0.015625) to 16. Pym's well-tested band is 1/16 (0.0625) to 8; wider values are less tested.
+[worldScaleLimits]
+	#World scaling limits: smallest scale.
+	# Default: 0.015625
+	# Range: 1.0E-6 ~ 1000000.0
+	min = 0.015625
+	#World scaling limits: largest scale.
+	# Default: 16.0
+	# Range: 1.0E-6 ~ 1000000.0
+	max = 16.0
+
+	#Compression guns: a narrower range for this device, always kept inside the world's limits.
+	[worldScaleLimits.compressionGun]
+		#Compression guns: smallest scale.
+		# Default: 0.0625
+		# Range: 1.0E-6 ~ 1000000.0
+		min = 0.0625
+		#Compression guns: largest scale.
+		# Default: 2.0
+		# Range: 1.0E-6 ~ 1000000.0
+		max = 2.0
+
+	#Personal Subspace Compressor: a narrower range for this device, always kept inside the world's limits.
+	[worldScaleLimits.personalCompressor]
+		#Personal Subspace Compressor: smallest scale.
+		# Default: 0.015625
+		# Range: 1.0E-6 ~ 1000000.0
+		min = 0.015625
+		#Personal Subspace Compressor: largest scale.
+		# Default: 16.0
+		# Range: 1.0E-6 ~ 1000000.0
+		max = 16.0
+
+	#Static Subspace Compressor: a narrower range for this device, always kept inside the world's limits.
+	[worldScaleLimits.staticCompressor]
+		#Static Subspace Compressor: smallest scale.
+		# Default: 0.0625
+		# Range: 1.0E-6 ~ 1000000.0
+		min = 0.0625
+		#Static Subspace Compressor: largest scale.
+		# Default: 8.0
+		# Range: 1.0E-6 ~ 1000000.0
+		max = 8.0
+
+#Creative tools ignore the world's limits. These ranges set their slider and scroll stops;
+#their number box accepts any scale.
+[creativeScaleLimits]
+
+	[creativeScaleLimits.creativeShrinkRay]
+		#Creative Shrinkray: smallest scale.
+		# Default: 0.03125
+		# Range: 1.0E-6 ~ 1000000.0
+		min = 0.03125
+		#Creative Shrinkray: largest scale.
+		# Default: 8.0
+		# Range: 1.0E-6 ~ 1000000.0
+		max = 8.0
+
+	[creativeScaleLimits.creativePsc]
+		#Creative PSC: smallest scale.
+		# Default: 0.015625
+		# Range: 1.0E-6 ~ 1000000.0
+		min = 0.015625
+		#Creative PSC: largest scale.
+		# Default: 16.0
+		# Range: 1.0E-6 ~ 1000000.0
+		max = 16.0
+
+#Mounted Compression Cannon behaviour.
+[mountedCompressionCannon]
+	#How far a Mounted Compression Cannon's lasso reaches, in the cannon's own blocks:
+	#on a craft scaled to 1/16 it reaches 1/16 as far in the world.
+	# Default: 128.0
+	# Range: 1.0 ~ 1024.0
+	maxTargetRange = 128.0
+	#How far a Mounted Compression Cannon's beam has fallen by full range, in the cannon's own blocks.
+	#The beam bends down along a gravity arc; 0 fires dead straight.
+	# Default: 16.0
+	# Range: 0.0 ~ 1024.0
+	beamDropAtMaxRange = 16.0
+
+#Where a filled Pocket Case runs its build live, so its preview shows machines and redstone working.
+#Anywhere switched off shows the build as it was last saved. Live cases are experimental.
+[liveCases]
+	#Cases in a player's main hand or offhand.
+	held = false
+	#Cases in a player's other hotbar slots.
+	hotbar = false
+	#Cases worn in a player's armour slots.
+	armor = false
+	#Cases sitting on a Create depot.
+	depots = false
+
+[playerScaleTimer]
+	enabled = true
+
+	[playerScaleTimer.drowning]
+		enabled = true
+		# Default: 10.0
+		# Range: 1.0 ~ 1000000.0
+		miniStartsAt = 10.0
+		# Default: 32.0
+		# Range: 1.0 ~ 1000000.0
+		miniFullAt = 32.0
+		# Default: 4.0
+		# Range: 1.0 ~ 1000000.0
+		wumboStartsAt = 4.0
+		# Default: 8.0
+		# Range: 1.0 ~ 1000000.0
+		wumboFullAt = 8.0
+		# Default: 300
+		# Range: 15 ~ 86400
+		breathSecondsAtStart = 300
+
+	[playerScaleTimer.mini]
+		# Default: 300
+		# Range: 1 ~ 86400
+		levelI = 300
+		# Default: 120
+		# Range: 1 ~ 86400
+		levelII = 120
+		# Default: 30
+		# Range: 1 ~ 86400
+		levelIII = 30
+		# Default: 10
+		# Range: 1 ~ 86400
+		levelIV = 10
+
+	[playerScaleTimer.wumbo]
+		# Default: 150
+		# Range: 1 ~ 86400
+		levelI = 150
+		# Default: 60
+		# Range: 1 ~ 86400
+		levelII = 60
+		# Default: 15
+		# Range: 1 ~ 86400
+		levelIII = 15
+		# Default: 5
+		# Range: 1 ~ 86400
+		levelIV = 5

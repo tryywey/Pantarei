@@ -1,0 +1,13 @@
+name = "Bathymetry"
+filename = "bathymetry-1.0.5+1.21.1+neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "40df4e15fd326f4260af7d04de88f4b1b75c2c1f"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9821638
+project-id = 1656052

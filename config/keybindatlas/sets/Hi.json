@@ -26,7 +26,7 @@
       "modifier": "NONE"
     },
     "create_mobile_packages.keyinfo.open_player_networks_screen": {
-      "key": "key.keyboard.p",
+      "key": "key.keyboard.h",
       "modifier": "NONE"
     },
     "create_mobile_packages.keyinfo.open_portable_stock_ticker": {
@@ -43,6 +43,18 @@
     },
     "createcasing.keyinfo.material_selector": {
       "key": "key.keyboard.left.alt",
+      "modifier": "NONE"
+    },
+    "dndesires.keyinfo.drill_active": {
+      "key": "key.keyboard.left.alt",
+      "modifier": "NONE"
+    },
+    "dndesires.keyinfo.saw_active": {
+      "key": "key.keyboard.left.alt",
+      "modifier": "NONE"
+    },
+    "gnetum.config.keyMapping": {
+      "key": "key.keyboard.end",
       "modifier": "NONE"
     },
     "gui.xaero_alternative_list_players": {
@@ -173,11 +185,19 @@
       "key": "key.keyboard.left.shift",
       "modifier": "NONE"
     },
+    "key.aileron.smokestack_boost": {
+      "key": "key.keyboard.space",
+      "modifier": "NONE"
+    },
     "key.armorhider.open_settings": {
       "key": "key.keyboard.unknown",
       "modifier": "NONE"
     },
     "key.armorhider.preset": {
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
+    "key.armorhider.preset_quick_toggle": {
       "key": "key.keyboard.unknown",
       "modifier": "NONE"
     },
@@ -210,7 +230,7 @@
       "modifier": "NONE"
     },
     "key.bridgingmod.toggle_bridging": {
-      "key": "key.keyboard.unknown",
+      "key": "key.keyboard.comma",
       "modifier": "NONE"
     },
     "key.carry.desc": {
@@ -222,7 +242,7 @@
       "modifier": "NONE"
     },
     "key.cinecreate.work": {
-      "key": "key.keyboard.h",
+      "key": "key.keyboard.u",
       "modifier": "NONE"
     },
     "key.cinematic.look": {
@@ -319,6 +339,10 @@
     },
     "key.do_a_barrel_roll.yaw_right": {
       "key": "key.keyboard.d",
+      "modifier": "NONE"
+    },
+    "key.dragonlib.overlay_interaction_mode": {
+      "key": "key.keyboard.unknown",
       "modifier": "NONE"
     },
     "key.drivebysable.channel_quick_select": {
@@ -418,7 +442,7 @@
       "modifier": "NONE"
     },
     "key.jade.show_details": {
-      "key": "key.keyboard.unknown",
+      "key": "key.keyboard.left.shift",
       "modifier": "NONE"
     },
     "key.jade.show_overlay": {
@@ -446,7 +470,7 @@
       "modifier": "SHIFT"
     },
     "key.jei.cheatItemStack2": {
-      "key": "key.mouse.middle",
+      "key": "key.keyboard.unknown",
       "modifier": "NONE"
     },
     "key.jei.cheatItemStackToInventory": {
@@ -530,7 +554,7 @@
       "modifier": "SHIFT"
     },
     "key.jei.recipeBack": {
-      "key": "key.keyboard.backspace",
+      "key": "key.keyboard.unknown",
       "modifier": "NONE"
     },
     "key.jei.recipeForward": {
@@ -606,19 +630,19 @@
       "modifier": "NONE"
     },
     "key.keybindatlas.cycle_sets": {
-      "key": "key.keyboard.k",
-      "modifier": "ALT"
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
     },
     "key.keybindatlas.open_controller": {
       "key": "key.keyboard.unknown",
       "modifier": "NONE"
     },
     "key.keybindatlas.open_keyboard": {
-      "key": "key.keyboard.k",
+      "key": "key.keyboard.unknown",
       "modifier": "NONE"
     },
     "key.kubejs.kubedex": {
-      "key": "key.keyboard.k",
+      "key": "key.keyboard.unknown",
       "modifier": "NONE"
     },
     "key.left": {
@@ -627,6 +651,18 @@
     },
     "key.loadToolbarActivator": {
       "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
+    "key.loconautics.casing_picker": {
+      "key": "key.keyboard.v",
+      "modifier": "NONE"
+    },
+    "key.loconautics.grab_rotate": {
+      "key": "key.keyboard.tab",
+      "modifier": "NONE"
+    },
+    "key.loconautics.variant_picker": {
+      "key": "key.keyboard.left.alt",
       "modifier": "NONE"
     },
     "key.metki.hide_pings": {
@@ -647,6 +683,10 @@
     },
     "key.pickItem": {
       "key": "key.mouse.middle",
+      "modifier": "NONE"
+    },
+    "key.pipeorgans.midi_config": {
+      "key": "key.keyboard.semicolon",
       "modifier": "NONE"
     },
     "key.playerlist": {
@@ -702,19 +742,19 @@
       "modifier": "NONE"
     },
     "key.punchy_moves.emote.cool_emote": {
-      "key": "key.keyboard.unknown",
+      "key": "key.keyboard.k",
       "modifier": "NONE"
     },
     "key.punchy_moves.emote.hello": {
-      "key": "key.keyboard.unknown",
+      "key": "key.keyboard.h",
       "modifier": "NONE"
     },
     "key.punchy_moves.emote.hello_b": {
-      "key": "key.keyboard.unknown",
+      "key": "key.keyboard.j",
       "modifier": "NONE"
     },
     "key.punchy_moves.emote.shuuba_dance": {
-      "key": "key.keyboard.unknown",
+      "key": "key.keyboard.l",
       "modifier": "NONE"
     },
     "key.punchy_moves.emote_menu": {
@@ -726,7 +766,7 @@
       "modifier": "NONE"
     },
     "key.ragdollpushmod.push": {
-      "key": "key.mouse.middle",
+      "key": "key.keyboard.v",
       "modifier": "NONE"
     },
     "key.raised.options": {
@@ -751,6 +791,10 @@
     },
     "key.sablecleanup.open_list": {
       "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
+    "key.sablecleanup.remote_turn": {
+      "key": "key.keyboard.tab",
       "modifier": "NONE"
     },
     "key.saveToolbarActivator": {
@@ -778,7 +822,7 @@
       "modifier": "NONE"
     },
     "key.sophisticatedbackpacks.inventory_interaction": {
-      "key": "key.keyboard.c",
+      "key": "key.keyboard.unknown",
       "modifier": "NONE"
     },
     "key.sophisticatedbackpacks.open_backpack": {
@@ -814,15 +858,35 @@
       "modifier": "NONE"
     },
     "key.sophisticatedcore.transfer_to_inventory": {
-      "key": "key.keyboard.right.bracket",
+      "key": "key.keyboard.unknown",
       "modifier": "NONE"
     },
     "key.sophisticatedcore.transfer_to_storage": {
-      "key": "key.keyboard.left.bracket",
+      "key": "key.keyboard.unknown",
       "modifier": "NONE"
     },
     "key.sort_it_out.sort": {
-      "key": "key.keyboard.i",
+      "key": "key.mouse.middle",
+      "modifier": "NONE"
+    },
+    "key.spatial-gui.open_config": {
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
+    "key.spatial-gui.open_editor": {
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
+    "key.spatial-gui.open_profile_picker": {
+      "key": "key.keyboard.grave.accent",
+      "modifier": "NONE"
+    },
+    "key.spatial-gui.reload_profiles": {
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
+    "key.spatial-gui.toggle_mouse_free": {
+      "key": "key.keyboard.left.alt",
       "modifier": "NONE"
     },
     "key.spectatorOutlines": {

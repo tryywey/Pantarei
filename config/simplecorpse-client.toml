@@ -2,3 +2,7 @@
 showGear = true
 #While you're dead, the camera looks at your corpse from behind, like third person view, following it as it falls. Only when your corpse is a physics ragdoll, which needs the server's Corpse Physics on.
 deathCamera = true
+#Corpses' outer skin layer (hat, jacket, sleeves and pants) is drawn with depth at its edges, the way held items are. Only changes what you see.
+skinLayers3d = false
+#When the server has Restore Original Slots on, collecting your corpse always puts each item back in the exact slot it was in. Anything in the way goes elsewhere in your inventory, topping up matching stacks first, or drops on the floor if there's no room.
+forceOriginalSlots = false

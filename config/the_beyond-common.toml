@@ -34,7 +34,7 @@
 	#the lowered sea instead of voiding out. Default: 2
 	# Default: 2
 	# Range: -64 ~ 256
-	voidSeaOffsetAboveFloor = 2
+	voidSeaOffsetAboveFloor = 5
 
 #Gameplay
 [gameplay]
@@ -56,3 +56,14 @@
 	OcarinaMaxTrinkets = 0
 	#Enadrakes follow mobGriefing like vanilla mobs: with it off they stop taking items, planting, harvesting and building refuges
 	EnadrakesRespectMobGriefing = false
+
+#End world generation
+[worldgen]
+	#EXPERIMENTAL. How wide the End biomes are: 1.0 is the Beyond's original size, 2.0 twice as wide. 0 chooses for you: the original size, or twice it when Isleweaver is installed. Only new worlds use it, existing worlds keep their size
+	# Default: 0.0
+	# Range: 0.0 ~ 8.0
+	biomeWidthMultiplier = 0.0
+	#EXPERIMENTAL. How tall the End biomes are: 1.0 is the Beyond's original size, 2.0 twice as tall, so stacked islands share the same biome more often. 0 chooses for you: the original size, or twice it when Isleweaver is installed. Only new worlds use it, existing worlds keep their size
+	# Default: 0.0
+	# Range: 0.0 ~ 8.0
+	biomeHeightMultiplier = 0.0

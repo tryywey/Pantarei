@@ -126,7 +126,11 @@
     "dev.dyslexic.cinematic.client.SceneScreen": true,
     "punchymoves.client.tutorial.TutorialScreen": true,
     "punchymoves.client.emote.EmoteWheelScreen": true,
-    "com.zelaux.betterdiagram.feature.balloon_volume_calculator.BalloonVolumeCalculatorScreen": true
+    "com.zelaux.betterdiagram.feature.balloon_volume_calculator.BalloonVolumeCalculatorScreen": true,
+    "com.swigbox.sablecleanup.client.remote.RemoteHandScreen": true,
+    "com.swigbox.sablecleanup.client.SableListScreen": true,
+    "bearpolice.bearsstoragecrates.client.screen.StorageCrateScreen": true,
+    "com.beash.atmospherics.screen.WeatherConfigScreen": true
   },
   "hideBackground": {
     "com.simibubi.create.content.schematics.client.SchematicPromptScreen": true,
@@ -148,6 +152,7 @@
     "com.simibubi.create.content.equipment.clipboard.ClipboardScreen": true,
     "dev.simulated_team.simulated.content.blocks.nameplate.NameplateScreen": true,
     "com.simibubi.create.content.logistics.factoryBoard.FactoryPanelScreen": true,
-    "com.zelaux.betterdiagram.feature.balloon_volume_calculator.BalloonVolumeCalculatorScreen": true
+    "com.zelaux.betterdiagram.feature.balloon_volume_calculator.BalloonVolumeCalculatorScreen": true,
+    "com.swigbox.sablecleanup.client.SableListScreen": true
   }
 }

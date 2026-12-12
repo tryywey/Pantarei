@@ -1,13 +1,13 @@
 name = "Not Enough Recipe Book [NERB]"
-filename = "nerb-neoforge-0.6+1.21.1.jar"
-side = "both"
+filename = "nerb-neoforge-0.6.2.1+1.21.1.jar"
+side = "client"
 
 [download]
 hash-format = "sha1"
-hash = "85aa00bbd6e13605d261c9919c710e4dfc597561"
+hash = "4cbe7bc85a2dc12820c6e88355dd3eed7dfeaea8"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9478855
+file-id = 10118579
 project-id = 738663

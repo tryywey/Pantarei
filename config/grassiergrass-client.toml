@@ -6,7 +6,7 @@
 	#Fraction of blades removed from clump rims inward. 0 keeps all; 1 removes all.
 	# Default: 0.1
 	# Range: 0.0 ~ 1.0
-	grassSparsity = 0.35
+	grassSparsity = 0.3499999940395355
 	#Height of the grass blades.
 	# Default: 0.3
 	# Range: 0.1 ~ 1.3
@@ -14,15 +14,15 @@
 	#Scales the built-in blade height variation. 1.0 is the default look; 0 makes blades uniform.
 	# Default: 1.35
 	# Range: 0.0 ~ 5.0
-	heightVariation = 1.7
+	heightVariation = 1.2999999523162842
 	#Width multiplier for grass blades.
 	# Default: 0.95
 	# Range: 0.25 ~ 2.0
-	bladeWidth = 0.9
+	bladeWidth = 0.8999999761581421
 	#How far (in blocks) grass renders around you. Cached per chunk, so distance is cheap.
 	# Default: 160
 	# Range: 16 ~ 160
-	renderRadius = 80
+	renderRadius = 100
 	#Blade look: TAPERED (smooth gradient) or SEGMENTED (vanilla-like banded blades).
 	#Allowed Values: TAPERED, SEGMENTED
 	grassStyle = "SEGMENTED"
@@ -47,15 +47,15 @@
 	#Brightness multiplier at the base of each grass blade.
 	# Default: 0.8
 	# Range: 0.25 ~ 2.0
-	bladeGradientBottom = 0.7
+	bladeGradientBottom = 0.699999988079071
 	#Brightness multiplier at the tip of each grass blade.
 	# Default: 1.0
 	# Range: 0.25 ~ 2.0
-	bladeGradientTop = 1.35
+	bladeGradientTop = 1.350000023841858
 	#Blade gradient response curve. 1.0 is linear.
 	# Default: 1.9
 	# Range: 0.1 ~ 4.0
-	bladeGradientCurve = 1.55
+	bladeGradientCurve = 1.5499999523162842
 	#Wind speed API value. 100 preserves the original wind behavior.
 	# Default: 100
 	# Range: 0 ~ 500
