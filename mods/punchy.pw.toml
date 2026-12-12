@@ -1,6 +1,6 @@
 name = "Punchy! - First person animations"
 filename = "punchy-3.2c-neoforge-1.21.1.jar"
-side = "both"
+side = "client"
 
 [download]
 hash-format = "sha1"

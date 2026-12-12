@@ -1,6 +1,6 @@
 name = "InvMove"
 filename = "InvMove-0.9.3+1.21.1-NeoForge.jar"
-side = "both"
+side = "client"
 
 [download]
 hash-format = "sha1"

@@ -3150,7 +3150,7 @@ metafile = true
 
 [[files]]
 file = "mods/appleskin.pw.toml"
-hash = "3f910a2722d6884203aba5eee8f5c129ea3c2e0b78bc683b2d7b5604fec755f5"
+hash = "d7059efc26b419ddfc43aeef8a3ceddf098edafe0cfbcde611f30bf3e2973de8"
 metafile = true
 
 [[files]]
@@ -3272,7 +3272,7 @@ metafile = true
 
 [[files]]
 file = "mods/betterf3.pw.toml"
-hash = "c495c19a48e96ad7d32d8738a9209539968f7f41db7a5f8d20eed1b0f477fcad"
+hash = "3330f934f8dd4d6fa0c188d96cae55449dc8e9b27458ba73cceb801f1a81e082"
 metafile = true
 
 [[files]]
@@ -3385,7 +3385,7 @@ hash = "ca70b57df3a7a4e8d211fea7ff3ae77e768482af374f26bf953ff5fd755564f0"
 
 [[files]]
 file = "mods/continuity.pw.toml"
-hash = "9920b3cadb064073516f8d678e09c0d13a146bc3058725d036323852e5e18f15"
+hash = "4099d70bb7e8bfd3b1e526a7eb151090e7b652f51942d7d927d8910d853a93fe"
 metafile = true
 
 [[files]]
@@ -3673,7 +3673,7 @@ metafile = true
 
 [[files]]
 file = "mods/dynamic-fps.pw.toml"
-hash = "e2a3aca8101a179153b92e99000a10d06e4b5d285d358fbe457a53690d12dab5"
+hash = "8bc57beb0d3d0c34a2ac8c50d70490623dd350ce62d0ccde9a16a1b000a514b1"
 metafile = true
 
 [[files]]
@@ -3825,7 +3825,7 @@ metafile = true
 
 [[files]]
 file = "mods/handycam.pw.toml"
-hash = "a6f36b4fae62d4f8cfbd6459b31cae92bc5fb1a14d21256f6debf6297d2be546"
+hash = "129780a7246f2f76b430862c00490470f702a4bad0e4e3fd6e91a7c5a911aff1"
 metafile = true
 
 [[files]]
@@ -3855,7 +3855,7 @@ metafile = true
 
 [[files]]
 file = "mods/invmove.pw.toml"
-hash = "7f490cefaf85f70b2c0ef3b3ecf73fec1d357ac6786e593298e0240541b34f05"
+hash = "00b9ca0f3ee15ceac1a6ff0c73a1cf273c56f719f01aa5d0134c3ec7b7c31b47"
 metafile = true
 
 [[files]]
@@ -3865,7 +3865,7 @@ metafile = true
 
 [[files]]
 file = "mods/item-borders.pw.toml"
-hash = "2241c6df8b8f363310fb243490a7185d4800659c7d1ff4fc173248a41e9ed3eb"
+hash = "333715a212cb64c13b8a6e5a2d944c50a5b0e4e970ea41b23567282815fc2b56"
 metafile = true
 
 [[files]]
@@ -3928,7 +3928,7 @@ metafile = true
 
 [[files]]
 file = "mods/legendary-tooltips.pw.toml"
-hash = "90884d8e75897120ad7e7a6fc4ad3ab2a08bcf050286a98cac27c7412e043a68"
+hash = "0004f14a9f41e930775229f57d22b2df5e09f43b138f8dcedd4429161e00c377"
 metafile = true
 
 [[files]]
@@ -4046,7 +4046,7 @@ metafile = true
 
 [[files]]
 file = "mods/mouse-tweaks.pw.toml"
-hash = "2bdee19bd39b4bd411d7c858a7978ca9d2bdda41c1cf15920ea6be0014663f79"
+hash = "057044d2179d9e10b616ef8fa4cc870ad350842fc5c325ce0b3766160852cd13"
 metafile = true
 
 [[files]]
@@ -4159,12 +4159,12 @@ metafile = true
 
 [[files]]
 file = "mods/punchy-moves.pw.toml"
-hash = "b801e21a3c32adc2789b5dfa00b02dede08d080c205ccd5f3cac453c7fe8b93c"
+hash = "f3946c888639401d4ce6bbada4c7f50e23c5d4c1f1bfe1f557450e842cdb5daa"
 metafile = true
 
 [[files]]
 file = "mods/punchy.pw.toml"
-hash = "49151df20b86a1949467d72bc26b0220707831ae3ebb28113fb4c44546fe59cd"
+hash = "a123cb1563d7147920c37fb39021ec27e9e04d7ad2bf9e645dedd6fc162a8de3"
 metafile = true
 
 [[files]]
@@ -4330,7 +4330,7 @@ hash = "b2015c3f138e3942e1c6ab354470df07887d69bf55293a94ee672194abc5379e"
 
 [[files]]
 file = "mods/sodium.pw.toml"
-hash = "617ec6e9893d59905035a510fe336addd46a97b6fd28fad88b70713ebf8e69e3"
+hash = "3fc6fd4a464740bd6cfe89571517cfda837dbad69f0218ef1159b527b1be45d6"
 metafile = true
 
 [[files]]
@@ -4467,12 +4467,12 @@ metafile = true
 
 [[files]]
 file = "mods/visuality-reforged.pw.toml"
-hash = "ee64c404ff16f99eff1a2488f0c424aac3b1447f4b1d1687b25367c76d1f9950"
+hash = "6c16cc2db95f2d965494434a2548125de5b7c89b91ba7bcea6ad97192380b5a9"
 metafile = true
 
 [[files]]
 file = "mods/wakes-reforged.pw.toml"
-hash = "b73faa408a975d34fc050005b5d019c7b2331e651267832a952bd79bc571954f"
+hash = "dbf15e1654a0574c2a3eb7973c3e060a911648a8214630a0a74f863497c19e5e"
 metafile = true
 
 [[files]]
